@@ -26,7 +26,7 @@ Nobody is watching; do not ask questions. You have about {{HOURS}} hours of wall
 * Smoke-test first: `KRYPTOS_SMOKE=/tmp/swarm_smoke_{{ID}} python3 attacks/{{ID}}_<name>.py`. Fix it until the planted
   answers are found.
 * Run the full version through the CPU queue so the swarm does not overload the machine:
-  `python3 swarm/swarm.py slot -- python3 attacks/{{ID}}_<name>.py > /tmp/idea_{{ID}}.log 2>&1`
+  `{{SWARM}} slot -- python3 attacks/{{ID}}_<name>.py > /tmp/idea_{{ID}}.log 2>&1`
   Design the full run to finish within about 30 minutes; cut the scope and say so rather than run for hours.
 * Write `tests/test_idea_{{ID}}.py`: a fast planted test (under 10 seconds) in the style of `tests/test_round11.py`,
   ending with `if __name__ == "__main__": _runner.run(globals())`.

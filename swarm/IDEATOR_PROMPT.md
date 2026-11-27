@@ -99,7 +99,7 @@ At most two ideas in the batch may be of the "key stream + letter shift" shape.
 For each one run (from this directory):
 
 ```
-python3 swarm/swarm.py propose --title "<under 90 characters>" --clue "<territory: one or two words, e.g. mirror, clock, tableau-overlay>" --why "<the clue, the territory it opens, why it is simple for a human; 1-3 sentences>" --plan "<what to enumerate, how a hit is judged (exact or readable), controls, planted test; 3-8 sentences>"
+{{SWARM}} propose --title "<under 90 characters>" --clue "<territory: one or two words, e.g. mirror, clock, tableau-overlay>" --why "<the clue, the territory it opens, why it is simple for a human; 1-3 sentences>" --plan "<what to enumerate, how a hit is judged (exact or readable), controls, planted test; 3-8 sentences>"
 ```
 
 The command refuses exact repeats of a queued title; a refused idea does not count. When you have added {{N}} ideas,

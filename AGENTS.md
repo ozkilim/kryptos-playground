@@ -87,6 +87,7 @@ Say what was ruled out *and* its exact scope (keys, lengths, alphabets), so the 
 
 ## Running many sessions at once
 
-`swarm/swarm.py` runs this loop with several headless sessions in parallel: a shared idea queue with claims, one git
-worktree per worker, a separate idea-generator, and a merger that brings finished ideas into `main`. If you are a
+The [swarmlab](https://github.com/ozkilim/swarmlab) harness runs this loop with several headless sessions in parallel
+(a shared idea queue with claims, one git worktree per worker, an idea generator, and a merger that brings finished
+ideas into `main`). It plugs in through `swarm.toml`; the K4-specific parts are in `swarm/`. If you are a
 swarm worker, follow the prompt you were given: touch only your idea's files and never commit. See `swarm/README.md`.

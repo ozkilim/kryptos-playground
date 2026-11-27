@@ -1,0 +1,34 @@
+# The handshake between Kryptos K4 and the swarmlab harness (github.com/ozkilim/swarmlab).
+# Run from this directory:  swarm up --setup classic --workers 3 --agent fable --slots 2
+[problem]
+name = "kryptos-k4"
+description = "Find the method and plaintext of Kryptos K4 (97 letters; clues EASTNORTHEAST and BERLINCLOCK)."
+
+[prompts]
+worker = "swarm/WORKER_PROMPT.md"
+ideator = "swarm/IDEATOR_PROMPT.md"
+
+[ideas]
+seed = "swarm/seed_ideas.json"
+id_globs = ["attacks/[0-9]*_*.py"]     # never reuse an attack script's number
+
+[result]
+card = "campaign/swarm/{id}.json"
+required = ["id", "title", "verdict", "k4_result", "controls", "planted", "tested", "scope_limits", "negative"]
+verdicts = ["dead", "dead-in-scope", "no-signal", "signal", "duplicate", "untestable"]
+alert = ["signal"]
+no_code = ["duplicate", "untestable"]
+needs = ["attacks/{id}_*.py"]
+allowed = ["attacks/{id}_*.py", "tests/test_idea_{id}.py", "campaign/swarm/{id}.json", "campaign/swarm/{id}.md",
+           "kryptos/idea{id}_*.py", "experiments/ledger.csv"]
+
+[commands]
+check = "{python} swarm/check_card.py {card}"
+test = "test ! -f tests/test_idea_{id}.py || {python} tests/test_idea_{id}.py"
+record = "{python} swarm/record.py {id}"
+full_test = "make test"
+selftest = "make test"
+
+[git]
+name = "Oz Kilim"
+email = "ozkilim@hotmail.co.uk"
