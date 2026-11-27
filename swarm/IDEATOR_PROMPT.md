@@ -56,6 +56,26 @@ Your job is to be the most imaginative person who ever looked at K4 and still pr
 * **Anything else.** Physical, visual, numerical, linguistic or artistic. If it is simple enough for one person to
   do by hand and it would produce flat-looking letters like K4's, it is in scope. Silly-sounding is fine.
 
+## Change the METHOD, not just the key
+
+The last batch was more imaginative, but most of it was still one shape: "a new source for the key, then shift
+each letter by it" (a recited list, a clock hand, a sorted alphabet, a fold). That shape is the most searched
+ground there is, and the 24 clue letters kill it within minutes. This batch, most ideas must change what is done
+to the letters themselves, for example:
+
+* the letters are **moved, not replaced** (or moved and replaced): a route on the carved rows, a wound strip, a
+  folded or cut-and-restacked sheet, a grille, a reading order the sculpture itself suggests;
+* **not every letter carries the message**: nulls, every n-th letter, letters marked by position on the copper,
+  a short message hidden inside filler, the message and its key interleaved;
+* the cipher letters are **not one-to-one** with the plain letters: two letters for one, a letter for a group,
+  numbers spelled out, a code word list, a language other than English somewhere in the process;
+* the **text was written by a person** making it look flat: deliberate errors, a habit, a word-by-word code,
+  a second message laid over the first (PALIMPSEST);
+* something we have **not thought of at all**. Before writing each idea, ask: would this idea still be alive if
+  K4 were a plain letter shift? If it would be killed or decided by the same test, it is not new enough.
+
+At most two ideas in the batch may be of the "key stream + letter shift" shape.
+
 ## What makes a good idea now
 
 * **New territory.** All your ideas but at most one must use a mechanism or a source of the key that no
