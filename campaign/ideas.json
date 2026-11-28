@@ -1077,5 +1077,12 @@
   "script": "attacks/178_panel_as_chart.py",
   "est_min": 7,
   "why": "On the copper the tableau's row letters A-Z stand at the same heights as cipher-panel rows 1-26, so the K1-K3 ciphertext is a ready 26-row chart that is not a shifted alphabet (Sanborn: 'matrix codes' plus his own 'visual systems'; 'instructions in the earlier text refer to later text'). Earlier ideas searched the panel for a letter and stepped from it (160) or slid an overlay; none used the plain letter as a ROW label with the column given by place. By hand: go to the row named by the plain letter, count along to the column, copy the letter."
+ },
+ {
+  "id": "179",
+  "title": "Window smear: cipher letter = weighted total of up to 6 neighbouring plain letters with free coefficients (any offset), the reverse direction, 2-D worksheet windows, and the running total with a hidden numbering; 666,993 keyword alphabets",
+  "script": "attacks/179_window_smear.py",
+  "est_min": 11,
+  "why": "Scheidt 'masked the English language' and said it is 'not mathematical', 'simple, can be remembered': a running total over a short window (add the new letter, drop the one that left) flattens English completely and needs no key at all, or only a width. Earlier ideas used one fed letter plus a key (autokey) or linear rules on the KEY or the CIPHER (110, 121); a free-coefficient sum over several PLAIN letters was never solved. The letters are blended, not shifted, so letter-shift tests do not decide it."
  }
 ]
