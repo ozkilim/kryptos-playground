@@ -1,0 +1,21 @@
+{
+  "id": 176,
+  "title": "Periodic bifid (row digits then column digits per block) on a free 2x13..6x5 grid, block length 2-98, every block start, with and without '?' as a cell",
+  "verdict": "dead-in-scope",
+  "k4_result": "0 of 67,892 settings (block length 2..98 x every block start x 8 shapes for the 97 letters, 6 shapes with '?' as first cell) fit ANY grid. Every setting has all 48 digit checks (20-23 carved letters with both feeders known), so none is undecided. Every setting dies on the shape-free test: the clue letters force two different letters into one cell (at least 21 clashing letter pairs in the mildest setting, L=51 start 17). Text-free, without clues: all settings on 2x13, 13x2, 3x9, 9x3, 4x7, 7x4 are also dead because more carved letters are confined to the small corner than it has cells. Nothing survived, so no dictionary grid was filled and there is no decryption to read.",
+  "controls": "50 shuffled K4s through the same solver: 0 of 50 have any surviving setting, 0 undecided. Fewest clashing pairs per control: 7 to 32, median 17 (K4: 21), so K4 is ordinary. The test kills random text everywhere and passes true bifid text (planted, soundness).",
+  "planted": "7/7 (natural English with K4's clue words on 6x5 and 5x6 keyword grids at period 9, 10 with a short first block, and 97; adjusted texts on 3x9 with '?' as 27th cell at period 7 and 11, 9x3 with '?' first and as first text cell, 4x7 with '?'). Each: true setting is the only one alive among L=2..40, keyword grid found among 220,318 alphabets, text read back 97/97. Soundness: of 300 random-grid encryptions 297 judged feasible, 3 undecided (search budget), 0 wrongly judged infeasible.",
+  "tested": 3462492,
+  "scope_limits": "One grid, one cell per symbol, 26 letters (+ '?'); rows digits first then column digits (columns first is the transposed grid, also covered); blocks of fixed length L=2..98 with an optional short first block; clue positions taken as exact; no transposition before or after; no second grid (conjugated bifid), no trifid, no variable block lengths. The planted texts on 3x9 / 9x3 / 4x7 are NOT natural English: 18-28 of 97 letters had to be changed, because on those shapes a natural English text cannot be enciphered at all (0 of 2000 on random grids). The solver left 3 of 300 feasible planted cases undecided on 3x9 within its budget; this never happened for K4 or the controls (all die before the search).",
+  "negative": {
+    "family": "fractionation / periodic bifid, free grid",
+    "hypothesis": "K4 is periodic bifid on a hidden 26-30 cell rectangle, so a carved letter may take both digits from the rows of two other plain letters.",
+    "scope": "Block length 2..98, every block start, 97 letters and '?'+97; grids 2x13 13x2 3x9 9x3 4x7 7x4 5x6 6x5 with completely free letter placing, rows and columns in one shared value space; exact any-grid decision from the 24 clue letters (48 digit equalities per setting); 67,892 settings on K4 and on each of 50 shuffled K4s.",
+    "outcome": "Dead: 0 of 67,892 settings fit any grid; in every setting the clue letters force two letters into one cell, which rules out a grid of any shape or size, not only the eight tested (controls: 0 of 50 shuffled K4s have a survivor; planted 7/7; 0 of 300 true encryptions wrongly rejected).",
+    "confidence": "solid"
+  },
+  "follow_ups": [
+    "Conjugated bifid with two free grids (one grid to write digits, another to read them): the one-cell clash no longer applies because cipher and plain letters sit in different grids; decide it with the two-grid placing solver of idea 139.",
+    "Free-cube trifid with '?' as 27th symbol and period 2..98: the same digit-equality union-find gives a shape-free clash test (three digits per letter); the logged trifid negative says 'a few hundred configurations remain feasible'."
+  ]
+}
