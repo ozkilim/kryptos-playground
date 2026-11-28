@@ -1126,5 +1126,12 @@
   "script": "attacks/161_sine_clock_hand_key.py",
   "est_min": 68,
   "why": "ABSCISSA (the x-coordinate) is the K2 key word, the plaintext says BERLIN CLOCK, and the copper screen itself is an S-curve. The x-coordinate of the tip of a clock hand as it turns one step per letter is a sine wave: draw a circle or wave on graph paper over the alphabet strip and read off where it stands at each letter. The key is then smooth but swings across the whole alphabet, which the slow-dial test (idea 32) and the linear formula mining (54, 92) do not cover."
+ },
+ {
+  "id": "184",
+  "title": "One hidden letter grid, fixed king-move step, rows or columns re-stacked every 1-8 letters (Phillips style): exact any-grid test",
+  "script": "attacks/184_shifting_rows.py",
+  "est_min": 6,
+  "why": "Scheidt taught Sanborn 'shifting matrices' and Sanborn used 'matrix codes Ed gave me'. In the old Phillips hand cipher one letter grid is used as a plain one-letter code (write the letter one step diagonally down-right), and after every block of letters one ROW of the grid is moved down a place; no earlier idea moved the rows of a single grid (ideas 103/139/162/176 used fixed grids, pairs or coordinates). One sheet of graph paper and scissors."
  }
 ]
