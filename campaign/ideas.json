@@ -1084,5 +1084,12 @@
   "script": "attacks/179_window_smear.py",
   "est_min": 11,
   "why": "Scheidt 'masked the English language' and said it is 'not mathematical', 'simple, can be remembered': a running total over a short window (add the new letter, drop the one that left) flattens English completely and needs no key at all, or only a width. Earlier ideas used one fed letter plus a key (autokey) or linear rules on the KEY or the CIPHER (110, 121); a free-coefficient sum over several PLAIN letters was never solved. The letters are blended, not shifted, so letter-shift tests do not decide it."
+ },
+ {
+  "id": "180",
+  "title": "Hole mask: a visible property of a carved letter (closed loop, straight strokes only, mirror letter; of the K4 letter, the tableau cell behind it or the letter above it) picks one of two repeating-key keyword-tableau systems, key 1-10 counted over all letters or over the class's own letters",
+  "script": "attacks/180_hole_mask_two_systems.py",
+  "est_min": 10,
+  "why": "Sanborn said the lower half uses 'two separate systems' and that he added his own 'visual systems'; the letters are cut through copper, and letters with an enclosed island (A, B, D, O, P, Q, R) are visibly different stencil letters. A mask the reader can SEE on the cipher text tells him which system each letter used, with no key needed for the choice. Earlier two-system ideas switched by parity, by an outside sequence or by free choice (87); none let a visible property of the carved letter (or the cell behind it) pick the system."
  }
 ]
