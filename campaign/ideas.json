@@ -1021,5 +1021,12 @@
   "script": "attacks/172_clock_codebook.py",
   "est_min": 5,
   "why": "Sanborn: 'You'd better delve into that particular clock', and the theme is 'delivering a message'. All earlier clock ideas turned the clock into a shift key (city names, offsets, hands). Here the clock is a look-up table with no arithmetic ('who says it is even a math solution', 'just to be able to read'): walk round the 24 facets one per letter, and the carved letter picks one of the cities cut on that facet (by its initial); the plain letter is read off that city or its neighbour. It needs only the plates in data/weltzeituhr_1989.json and uses all 97 cipher letters, not just the clues."
+ },
+ {
+  "id": "173",
+  "title": "Key that steps only at descents of the message (finger reading forward on an alphabet strip): progressive key and key word advanced per step, known and hidden alphabets",
+  "script": "attacks/173_descent_step_key.py",
+  "est_min": 14,
+  "why": "A person using a printed tableau or a long strip like a book keeps a finger on it and reads forward; when the next letter needed is already behind the finger, they drop to the next line. The key then steps only at 'descents' of the message (next letter earlier in the chart's order than the last one), which gives no period and flat text, is 'simple, can be remembered', and fits paper 'coding charts'. No earlier idea steps the key by an order comparison of two neighbouring letters: interrupted keys (56) used trigger letters or words, 88 used spaces, 83 moved the state by one letter's hidden value. This is the batch's second key-plus-shift idea; the stepping rule is the new part."
  }
 ]
