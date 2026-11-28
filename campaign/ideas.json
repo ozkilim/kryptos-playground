@@ -979,5 +979,12 @@
   "script": "attacks/162_coordinate_slip.py",
   "est_min": 16,
   "why": "Sanborn: matrix codes Ed gave me; Scheidt taught shifting matrices and spoke of a different math base. By hand: write each letter as two grid digits, one above the other (the bifid worksheet), slide the lower line of digits a few places along, and turn the columns back into letters. Every cipher letter still sits over its own plain letter (N decodes to B as far as the row goes), yet English is masked. Idea 39 ADDED wheels to coordinates and ideas 103/139 took letters in separate pairs; no test let a coordinate come from a neighbouring letter."
+ },
+ {
+  "id": "168",
+  "title": "Clock dial of n marks geared against the 26-letter ring: fractional-step progressive key floor/round/ceil(phase + i*26m/n), one and two hands, known and hidden alphabets, plus reverse gearing",
+  "script": "attacks/168_clock_gearing.py",
+  "est_min": 13,
+  "why": "Sanborn: you had better delve into that particular clock; the World Clock has 24 facets and an hour ring of 24 turning against them. Put a dial of n marks (24 hours, 12 hours, 60 minutes) inside the 26-letter alphabet ring: each tick moves the pointer 26/n letters, so the key is a ramp with a fractional step, rounded. It is a progressive key that hiccups at regular places, which neither the integer progressive tests nor the sine wave of idea 161 cover, and a hand does it with two paper discs."
  }
 ]
