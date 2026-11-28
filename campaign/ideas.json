@@ -1035,5 +1035,19 @@
   "script": "attacks/175_braille_dots.py",
   "est_min": 20,
   "why": "K1 reads 'between subtle shading and the absence of light', the copper is pierced so light passes through, and Sanborn's method is 'visual'. In Braille each letter is a 2x3 cell of dots; covering, adding or sliding dots turns one letter into another by eye, with no alphabet order involved. A->K (place 32) is exactly 'add dot 3' and N->Q is 'add dot 2'. Idea 30 tried semaphore and Morse, idea 76 five-bit codes, idea 159 pen strokes; six-dot cells were never tried and their changes are not shifts on any alphabet."
+ },
+ {
+  "id": "176",
+  "title": "Periodic bifid (row digits then column digits per block) on a free 2x13..6x5 grid, block length 2-98, every block start, with and without '?' as a cell",
+  "script": "attacks/176_periodic_bifid_free_grid.py",
+  "est_min": 24,
+  "why": "Scheidt: 'I could have moved to a different math base' and 'shifting matrices'; Sanborn: 'matrix codes'. This is the one worker follow-up in the batch (from idea 162). Idea 162 killed the coordinate slip because every carved letter kept one coordinate of its own plain letter, which chains 21 letters into one row. In true periodic bifid the row digits of a block are written first and the column digits after, so a carved letter can take both digits from two other letters and that proof does not apply. The old bifid negatives are 5x5/6x6 only, and 'infeasible' rather than decided; the letters here are not one-to-one with the plain letters."
+ },
+ {
+  "id": "177",
+  "title": "Morse marks added or cut: the 24 clue pairs compared as International Morse strings under three pre-fixed relations (subsequence, one edit, one edit after reversal or dot/dash swap); exact test and Viterbi reading of all 97 letters",
+  "script": "attacks/177_morse_edit.py",
+  "est_min": 11,
+  "why": "The site has carved Morse slabs, and the clue pairs look odd in Morse: K->K, S->S, R->P (twice) and O->Q are all 'insert one mark in the middle' or palindromes, and about 16 of 24 pairs are one code contained in the other. No earlier idea compared plain and cipher letters as Morse strings (Morse was only used as a key, an alphabet order or a switch). Simple by hand: tap the letter, add or drop a dot or dash, write the letter you get."
  }
 ]
