@@ -993,5 +993,12 @@
   "script": "attacks/157_unrelated_strips.py",
   "est_min": 16,
   "why": "Scheidt: a cipher like those given to agents or pilots, simple, run with the correct key word/s; the lot held coding CHARTS (plural). In a strip device every strip is its own mixed alphabet, not a shift of one alphabet, which no tableau test here covers. K4 clue letters allow unrelated alphabets at periods 8, 11, 12, 13, 16, 18-20, 22-24, 26 (8 = ABSCISSA). Also: W stands just before EASTNORTHEAST (21) and just after BERLINCLOCK (75), and if strips restart after each W the two R->P land on the same strip (place 6)."
+ },
+ {
+  "id": "164",
+  "title": "Key drawn as a picture on the worksheet: rings (Euclid), diamonds, square frames, edge distance, key word repeated outward (3-12), and mirror / point / four-fold symmetry round every cell, corner and edge mid-point; widths 4-49",
+  "script": "attacks/164_drawn_pattern_key.py",
+  "est_min": 16,
+  "why": "Sanborn spoke of his own visual systems and the site has a compass rose, a lodestone and a pool; a pair of compasses on graph paper draws rings round a point. Territory: the key depends only on where a cell lies in a drawn symmetric pattern (its distance from a centre, or its mirror image), not on a word running along the lines. Formula mining used row and column linearly; distance and mirror symmetry are not linear, and no idea has tested them. By hand: write the message in a grid, draw rings round one cell, give each ring one key letter."
  }
 ]
