@@ -1140,5 +1140,12 @@
   "script": "attacks/183_route_feedback.py",
   "est_min": 13,
   "why": "K2 ends 'LAYER TWO' and K3 is a double grid rotation: lay the rotated sheet over the unrotated one and combine the letter pairs on the tableau, 'two separate systems' in one move. Feedback so far was only straight (a fixed number of letters back or ahead); a partner cell given by a ROUTE (rotation, column reading, decimation of the 97 or 98 cells) was not tested with the cipher as the feed, and with all 97 cipher letters known every such route is decided by the 24 clues exactly. Second and last key-and-shift idea of the batch."
+ },
+ {
+  "id": "185",
+  "title": "Flip the stencil: two hidden letter charts, the see-through one flipped or turned per letter (rectangles with 4 positions, 6x6 with 8): exact any-chart test, plus keyword charts read by Viterbi",
+  "script": "attacks/185_flip_the_stencil.py",
+  "est_min": 7,
+  "why": "The cipher panel is cut right through the copper, so from the back every letter is mirror-reversed; Sanborn spoke of his own 'visual systems'. A see-through chart laid on a second chart can be flipped left-right, flipped top-bottom or turned half round (a square one also quarter-turned): the plain letter on the top sheet shows the cipher letter beneath it. No earlier idea used the symmetries of a chart as the key (123/141 were neighbour steps, 162/176 coordinates)."
  }
 ]
