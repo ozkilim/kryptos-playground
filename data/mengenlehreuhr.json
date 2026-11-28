@@ -1,0 +1,327 @@
+{
+ "_about": "Mengenlehreuhr / Berlin-Uhr ('set-theory clock', West Berlin). Compiled 2026-11-27. Every fact carries sources and a confidence tag: HIGH = primary or several independent sources agree, MED = one decent source, LOW = weak/secondary. 'not found' = no source located; nothing here is filled from memory.",
+ "names": {
+  "value": [
+   "Berlin-Uhr",
+   "Mengenlehreuhr",
+   "Berlin Clock",
+   "Set Theory Clock"
+  ],
+  "sources": [
+   "https://de.wikipedia.org/wiki/Berlin-Uhr",
+   "https://en.wikipedia.org/wiki/Mengenlehreuhr"
+  ],
+  "confidence": "HIGH"
+ },
+ "lamp_rows_top_to_bottom": [
+  {
+   "row": 0,
+   "role": "seconds",
+   "lamps": 1,
+   "shape": "round",
+   "unit_seconds": 1,
+   "colours": [
+    "not found"
+   ],
+   "behaviour": "changes state once per second; shows only that the clock runs, not the seconds count",
+   "sources": [
+    "https://de.wikipedia.org/wiki/Berlin-Uhr",
+    "https://en.wikipedia.org/wiki/Mengenlehreuhr",
+    "https://europa-center-berlin.de/en/information/sights/"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "row": 1,
+   "role": "hours_x5",
+   "lamps": 4,
+   "unit_hours": 5,
+   "colours": [
+    "red",
+    "red",
+    "red",
+    "red"
+   ],
+   "lit_count": "hour // 5",
+   "sources": [
+    "https://de.wikipedia.org/wiki/Berlin-Uhr",
+    "https://en.wikipedia.org/wiki/Mengenlehreuhr",
+    "https://europa-center-berlin.de/en/information/sights/"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "row": 2,
+   "role": "hours_x1",
+   "lamps": 4,
+   "unit_hours": 1,
+   "colours": [
+    "red",
+    "red",
+    "red",
+    "red"
+   ],
+   "lit_count": "hour % 5",
+   "sources": [
+    "https://de.wikipedia.org/wiki/Berlin-Uhr",
+    "https://en.wikipedia.org/wiki/Mengenlehreuhr",
+    "https://europa-center-berlin.de/en/information/sights/"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "row": 3,
+   "role": "minutes_x5",
+   "lamps": 11,
+   "unit_minutes": 5,
+   "colours": [
+    "yellow",
+    "yellow",
+    "red",
+    "yellow",
+    "yellow",
+    "red",
+    "yellow",
+    "yellow",
+    "red",
+    "yellow",
+    "yellow"
+   ],
+   "red_positions_1_indexed": [
+    3,
+    6,
+    9
+   ],
+   "red_marks_minutes": [
+    15,
+    30,
+    45
+   ],
+   "lit_count": "minute // 5",
+   "note": "Sources state that the 15-, 30- and 45-minute lamps are red; positions 3, 6, 9 follow from the 5-minute step.",
+   "sources": [
+    "https://de.wikipedia.org/wiki/Berlin-Uhr",
+    "https://en.wikipedia.org/wiki/Mengenlehreuhr",
+    "https://europa-center-berlin.de/en/information/sights/"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "row": 4,
+   "role": "minutes_x1",
+   "lamps": 4,
+   "unit_minutes": 1,
+   "colours": [
+    "yellow",
+    "yellow",
+    "yellow",
+    "yellow"
+   ],
+   "lit_count": "minute % 5",
+   "sources": [
+    "https://de.wikipedia.org/wiki/Berlin-Uhr",
+    "https://en.wikipedia.org/wiki/Mengenlehreuhr",
+    "https://europa-center-berlin.de/en/information/sights/"
+   ],
+   "confidence": "HIGH"
+  }
+ ],
+ "lamp_totals": {
+  "time_lamps": 23,
+  "with_seconds_lamp": 24,
+  "red_lamps": 11,
+  "yellow_lamps_excluding_seconds": 12,
+  "row_pattern": [
+   1,
+   4,
+   4,
+   11,
+   4
+  ],
+  "note": "red = 4 + 4 + 3; yellow = 8 + 4. Counts derived from the row table.",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Berlin-Uhr",
+   "https://en.wikipedia.org/wiki/Mengenlehreuhr"
+  ],
+  "confidence": "HIGH"
+ },
+ "bulbs": {
+  "value": "108 incandescent bulbs in the large clock (several bulbs behind each field)",
+  "sources": [
+   "https://taz.de/Eine-ganz-besondere-Berliner-Uhr/!5581742"
+  ],
+  "confidence": "MED",
+  "note": "Not a conflict with 24 light fields: fields vs. bulbs. The 'several per field' reading is an inference; taz gives only the number 108."
+ },
+ "reading_rule": {
+  "read_order": "top to bottom",
+  "hours": "5 * lit(row1) + lit(row2), range 0-23 (24 is never shown)",
+  "minutes": "5 * lit(row3) + lit(row4), range 0-59",
+  "lamps_light_from_left": "not stated explicitly in the sources fetched",
+  "number_system": "place-value system to base 5; despite the name it has nothing to do with set theory",
+  "example": {
+   "time": "12:32",
+   "row1_lit": 2,
+   "row2_lit": 2,
+   "row3_lit": 6,
+   "row4_lit": 2
+  },
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mengenlehreuhr",
+   "https://de.wikipedia.org/wiki/Berlin-Uhr",
+   "https://europa-center-berlin.de/en/information/sights/"
+  ],
+  "confidence": "HIGH"
+ },
+ "seconds_lamp_phase": {
+  "value": "OFF on even seconds, ON on odd seconds",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mengenlehreuhr"
+  ],
+  "confidence": "LOW",
+  "note": "Only the English Wikipedia states a phase, uncited. German Wikipedia and the Europa-Center page say only that it switches every second. Treat the phase as unverified."
+ },
+ "states": {
+  "distinct_hour_minute_displays": 1440,
+  "note": "Each of the 24*60 times has exactly one lamp pattern if lamps fill from one end (derived)."
+ },
+ "inventor": {
+  "value": "Dieter Binninger (electronics inventor, Berlin-Wedding)",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Berlin-Uhr",
+   "https://en.wikipedia.org/wiki/Mengenlehreuhr",
+   "https://taz.de/Eine-ganz-besondere-Berliner-Uhr/!5581742",
+   "https://europa-center-berlin.de/en/information/sights/"
+  ],
+  "confidence": "HIGH"
+ },
+ "commissioned_by": {
+  "value": "Senate of (West) Berlin",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Berlin-Uhr",
+   "https://en.wikipedia.org/wiki/Mengenlehreuhr"
+  ],
+  "confidence": "HIGH"
+ },
+ "installed": {
+  "date": "1975-06-17",
+  "place": "central reservation of the Kurfuerstendamm at the corner of Uhlandstrasse, Berlin-Charlottenburg (West Berlin)",
+  "coordinates": "not found",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Berlin-Uhr",
+   "https://en.wikipedia.org/wiki/Mengenlehreuhr"
+  ],
+  "confidence": "HIGH"
+ },
+ "location_1975_1995": {
+  "value": "Kurfuerstendamm / Uhlandstrasse; i.e. this is where it stood in 1989-1990",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Berlin-Uhr",
+   "https://en.wikipedia.org/wiki/Mengenlehreuhr",
+   "https://europa-center-berlin.de/en/information/sights/",
+   "https://taz.de/Eine-ganz-besondere-Berliner-Uhr/!5581742"
+  ],
+  "confidence": "HIGH"
+ },
+ "shut_down": {
+  "year": 1995,
+  "reason": "after Binninger's death neither the city nor the Charlottenburg district would pay for operation",
+  "conflict": "English Wikipedia: decommissioned by the Senate. taz: Binninger's widow had sold it to the city, which would not fund it. German Wikipedia: Binninger GmbH had borne all costs (about 5,000 euros a year, converted).",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Berlin-Uhr",
+   "https://en.wikipedia.org/wiki/Mengenlehreuhr",
+   "https://taz.de/Eine-ganz-besondere-Berliner-Uhr/!5581742"
+  ],
+  "confidence": "HIGH"
+ },
+ "reinstalled": {
+  "year": 1996,
+  "place": "Budapester Strasse, in front of the tourist information at the Europa-Center, on the initiative of local business people",
+  "coordinates_dms": "52 30 17.8 N, 13 20 18.3 E",
+  "coordinates_decimal": [
+   52.505153,
+   13.338878
+  ],
+  "sources": [
+   "https://de.wikipedia.org/wiki/Berlin-Uhr",
+   "https://en.wikipedia.org/wiki/Mengenlehreuhr",
+   "https://europa-center-berlin.de/en/information/sights/",
+   "https://taz.de/Eine-ganz-besondere-Berliner-Uhr/!5581742"
+  ],
+  "confidence": "HIGH",
+  "note": "DMS from English Wikipedia, decimal from German Wikipedia; they agree to within a few metres."
+ },
+ "renovated": {
+  "year": 2007,
+  "value": "completely renewed; switching now by relay",
+  "sources": [
+   "https://taz.de/Eine-ganz-besondere-Berliner-Uhr/!5581742"
+  ],
+  "confidence": "MED"
+ },
+ "dimensions": {
+  "total_height_m": 7,
+  "includes": "mast",
+  "width": "not found",
+  "weight": "not found",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Berlin-Uhr",
+   "https://taz.de/Eine-ganz-besondere-Berliner-Uhr/!5581742"
+  ],
+  "confidence": "HIGH"
+ },
+ "record": {
+  "value": "entered in the Guinness Book of Records as the first clock in the world to show the time with illuminated coloured fields",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Berlin-Uhr",
+   "https://en.wikipedia.org/wiki/Mengenlehreuhr",
+   "https://taz.de/Eine-ganz-besondere-Berliner-Uhr/!5581742"
+  ],
+  "confidence": "HIGH"
+ },
+ "binninger_death": {
+  "year": 1991,
+  "cause": "plane crash near Helmstedt",
+  "exact_date": "not found",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Berlin-Uhr",
+   "https://taz.de/Eine-ganz-besondere-Berliner-Uhr/!5581742"
+  ],
+  "confidence": "MED"
+ },
+ "table_models": {
+  "value": "table and wall replicas sold as souvenirs; built around a Texas Instruments TMS1000 microprocessor",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Berlin-Uhr"
+  ],
+  "confidence": "MED"
+ },
+ "relation_to_kryptos": {
+  "2014": {
+   "value": "When CLOCK was released (New York Times, 20 Nov 2014) Sanborn was asked whether BERLIN CLOCK meant this clock. Reported reply: 'You'd better delve into that particular clock', and that Berlin has 'several really interesting clocks'. He did not confirm it.",
+   "sources": [
+    "https://www.nytimes.com/2014/11/21/us/another-kryptos-clue-is-offered-in-a-24-year-old-mystery-at-the-cia.html",
+    "https://en.wikipedia.org/wiki/Mengenlehreuhr",
+    "https://en.wikipedia.org/wiki/Kryptos"
+   ],
+   "confidence": "HIGH",
+   "note": "The New York Times page itself could not be fetched; wording is taken from the two Wikipedia articles that cite it."
+  },
+  "2025": {
+   "value": "In his open letter of 12 Nov 2025 Sanborn said the Berlin Clock of K4 is Berlin's World Clock (Weltzeituhr, Alexanderplatz), the gathering place of the crowds that brought down the Wall. So the Mengenlehreuhr is NOT the clock he says he meant.",
+   "sources": [
+    "https://www.documentcloud.org/documents/26229389-adobe-scan-nov-12-2025/",
+    "https://www.numberworld.blog/2025/11/jim-sanborn-open-letter.html",
+    "https://www.scientificamerican.com/article/cia-kryptos-puzzle-creator-releases-final-clues/"
+   ],
+   "confidence": "HIGH"
+  },
+  "taz_remark": {
+   "value": "taz describes the Kurfuerstendamm clock as built as a counterpart to the Weltzeituhr on Alexanderplatz",
+   "sources": [
+    "https://taz.de/Eine-ganz-besondere-Berliner-Uhr/!5581742"
+   ],
+   "confidence": "LOW"
+  }
+ }
+}
