@@ -1,0 +1,20 @@
+{
+  "id": 173,
+  "title": "Key that steps only at descents of the message (finger reading forward on an alphabet strip): progressive key and key word advanced per step, known and hidden alphabets",
+  "verdict": "dead-in-scope",
+  "k4_result": "0 fits. Known alphabets: 0 of 640,312,384 settings keep the key constant between steps on the clue letters (0 with all equalities, 0 with exactly one broken equality, at any number of equalities), so nothing to decode. Hidden alphabet, progressive key: 0 of 159,765 key patterns x 6 layouts fit with distinct places.",
+  "controls": "20 shuffled K4s, identical run: 0 fits and 0 one-off near misses on every one (known alphabets); 0 hidden-alphabet fits on every one. K4 is the same as the controls.",
+  "planted": "5/5 (progressive on plain descents on a keyword tableau: found and read back; 7-letter word advanced on descents in the tableau's own order, Beaufort: found and read back; cipher-driven on the 30-cell KRYPTOS row: found and read back; two random hidden alphabets, plain-driven and cipher-driven: found, cipher-driven one partly read with no wrong letter)",
+  "tested": 640472149,
+  "scope_limits": "Tableaux: A-Z, KRYPTOS and 666,993 dictionary keyword alphabets (plain keyword form plus two transposition-mixed forms), five layouts, Vigenere/Beaufort/variant. Finger strips: A-Z, KRYPTOS, the tableau alphabet; forwards or backwards; 26 cells or 30 cells (first four letters twice); repeated letter steps or not; driven by plain or cipher letters; step acting on the same or the next letter. The known-alphabet test (key constant between steps) covers every key rule that is a function of the step count alone, so progressive keys of any step and key words of any length are both dead there. Not covered: a key that also moves between steps (e.g. a running periodic key with extra skips at descents); strips other than the three alphabets (e.g. a book line or other text as the strip); order comparison on a hidden alphabet; hidden alphabet with a key word advanced per step (the clue letters cannot decide it: more unknowns than equations); hidden alphabet with strips other than A-Z/KRYPTOS; any transposition before or after.",
+  "negative": {
+    "family": "Descent-stepped key (key moves only when the next letter lies behind the finger)",
+    "hypothesis": "K4's key (tableau row, or a key word's letter) advances one step only when the next plain or cipher letter comes earlier on an alphabet strip than the previous one, so the key is a function of the number of descents so far.",
+    "scope": "Exact on the 24 clue letters: key constant between steps, for strips A-Z / KRYPTOS / tableau alphabet (forwards, backwards, 26 or 30 cells, ties step or not, plain- or cipher-driven, lag 0 or 1), on A-Z, KRYPTOS and 666,993 dictionary keyword alphabets incl. mixed forms, 5 layouts, Vigenere/Beaufort/variant (640M settings); plus one hidden alphabet in 6 layouts with a progressive key step 1..25 on A-Z/KRYPTOS strips, distinct places required (160k key patterns).",
+    "outcome": "Dead: 0 fits and 0 one-off near misses on K4 (20 shuffled K4s: 0 on every one); hidden alphabet 0 fits on K4 and on all 20 controls; planted descent keys found 5/5, the three on known alphabets read back in full.",
+    "confidence": "solid"
+  },
+  "follow_ups": [
+    "Descent stepping on top of a normally running periodic key (the key word runs one letter per message letter and skips one extra at each descent): not a function of the step count alone, so this run does not cover it; the clue letters give exact tests for periods up to about 8."
+  ]
+}
