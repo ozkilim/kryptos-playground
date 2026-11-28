@@ -1049,5 +1049,12 @@
   "script": "attacks/177_morse_edit.py",
   "est_min": 11,
   "why": "The site has carved Morse slabs, and the clue pairs look odd in Morse: K->K, S->S, R->P (twice) and O->Q are all 'insert one mark in the middle' or palindromes, and about 16 of 24 pairs are one code contained in the other. No earlier idea compared plain and cipher letters as Morse strings (Morse was only used as a key, an alphabet order or a switch). Simple by hand: tap the letter, add or drop a dot or dash, write the letter you get."
+ },
+ {
+  "id": "169",
+  "title": "Stretched alphabet strip C = round(a * x(P) + k[i]) with neighbours merging: 277 scales x 3 strip ends x 1,600 alphabet pairs x repeating / row / progressive keys, exact key-interval test",
+  "script": "attacks/169_stretched_strip.py",
+  "est_min": 46,
+  "why": "Clue facts: plain N,O give Q,Q at 26-27 and plain S,T give S,S at 33-34, both times two NEIGHBOURING letters landing on one cipher letter. That is what happens when one alphabet strip is drawn at a different scale from the other (a projected or enlarged copy, Sanborn's own craft with projected text and screen layouts): several plain letters face one cipher letter and the reader settles it by reading, which fits Scheidt's masked English and Sanborn's you only need to be able to read. Every test so far assumed a one-to-one alphabet at each position; a many-to-one scale is new ground."
  }
 ]
