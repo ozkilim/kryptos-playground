@@ -1,0 +1,20 @@
+{
+  "id": 179,
+  "title": "Window smear: cipher letter = weighted total of up to 6 neighbouring plain letters with free coefficients (any offset), the reverse direction, 2-D worksheet windows, and the running total with a hidden numbering; 666,993 keyword alphabets",
+  "verdict": "dead-in-scope",
+  "k4_result": "0 solutions. 44,021,494 linear systems (666,993 alphabets x 3 numberings x 22 tap layouts): 942,997 consistent mod 2, 4,827 also consistent mod 13, all of them the 2-D width-7 plain-window layout that has only 2 spare equations; 0 survive back-substitution from the first clue block to the second (0 read, 0 partial). The 1-D layouts (the idea as stated, w = 1..5 at any offset): 87,014 pass mod 2, 0 pass mod 13. Pure moving total (all coefficients 1) on A-Z/KRYPTOS: at best 4 of 18 clue equations agree on one constant. Hidden numbering C[i] = C[i-1] + x(P[i]) - x(P[i-w]), w = 1..4 (10, 8, 6, 5 independent checks): 0 of 666,993 cipher alphabets consistent at any w.",
+  "controls": "50 shuffled K4s on A-Z, KRYPTOS and every 20th alphabet (2,201,122 systems each): 0 survivors in all 50; stage-1 passes 200-443 (K4 on the same subset: 240), mod-2 passes 41,429-75,663 (K4 47,211). Pure total: 3-5 of the equations agree (K4 4). Hidden numbering: 0 survivors in all 50 at every w.",
+  "planted": "7/7 (free-coefficient w=3 on a keyword alphabet 97/97 letters; pure total of 3 on A-Z 97/97; centred w=5 with split alphabets 97/97; 2-D width 7 97/97; reverse direction w=4 92/97; reverse 2-D width 21 76/97, the most that layout can reach; hidden numbering w=3 flagged)",
+  "tested": 46689466,
+  "scope_limits": "Linear totals mod 26 only, one fixed set of coefficients for the whole text, positions as carved (no transposition before or after, no nulls). Windows of at most 6 letters in 1-D. 2-D windows with plain letters feeding the cipher are decided only for width 7 (taps: the letter, its neighbour, the three letters in the next row); for widths 14, 21 and 31 no window lies inside a clue block, so the clue letters give 0-1 equations and those are NOT tested. Alphabets: A-Z, KRYPTOS and 666,993 dictionary keyword alphabets with their two mixed forms, the same on both sides or one side A-Z; two different keyword alphabets are not covered. The reverse direction (plain = total of cipher letters) overlaps idea 121. Hidden numbering: only the plain running total (all weights 1), w <= 4, cipher letters on a keyword alphabet. Controls ran on a twentieth of the alphabets.",
+  "negative": {
+    "family": "Moving total / window smear of plain letters (linear, free coefficients)",
+    "hypothesis": "Each K4 cipher letter is a fixed weighted total, mod 26, of a short window of plain letters (the plain moving total is all weights 1), with letters numbered on A-Z, KRYPTOS or a keyword alphabet.",
+    "scope": "C[i] = sum a_j P[i+s-j] + e with free a_j and e, windows of up to 6 letters at all 6 offsets; the reverse P from C; 2-D windows (lags 0, 1, W-1, W, W+1 and mirror) for P-from-C at W = 7, 14, 21, 31 and C-from-P at W = 7; 666,993 alphabets x (same / plain A-Z / cipher A-Z); exact mod 2 and mod 13, then back-substitution from the clues; plus the running total with a hidden plain numbering, w = 1..4.",
+    "outcome": "Dead in scope: 0 of 44,021,494 systems survive (4,827 pass the 2-spare-equation width-7 layout and all fail back-substitution; no 1-D layout passes mod 13), 0 of 2,667,972 hidden-numbering tests (controls: 50 shuffled K4s, 0 survivors each; planted 7/7 found and read back).",
+    "confidence": "solid"
+  },
+  "follow_ups": [
+    "2-D plain windows on sheets of width 14, 21 or 31 are undecided by the clue letters; with fixed small weights (all 1, or +1/-1) they could be tested by a quadgram search over the unknown rows, though the idea has no support from the widths that were decidable."
+  ]
+}
