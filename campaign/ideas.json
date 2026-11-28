@@ -1000,5 +1000,12 @@
   "script": "attacks/164_drawn_pattern_key.py",
   "est_min": 16,
   "why": "Sanborn spoke of his own visual systems and the site has a compass rose, a lodestone and a pool; a pair of compasses on graph paper draws rings round a point. Territory: the key depends only on where a cell lies in a drawn symmetric pattern (its distance from a centre, or its mirror image), not on a word running along the lines. Formula mining used row and column linearly; distance and mirror symmetry are not linear, and no idea has tested them. By hand: write the message in a grid, draw rings round one cell, give each ring one key letter."
+ },
+ {
+  "id": "165",
+  "title": "Message written as a pyramid (705 triangular layouts): one key letter per upright column or slanted line, and column letter plus a free letter per line; no-alphabet test, then exact on 220,318 keyword tableaux x 5 tableau layouts, Vigenere/Beaufort/variant",
+  "script": "attacks/165_pyramid_columns.py",
+  "est_min": 20,
+  "why": "Sanborn (Nov 2025): his 1986 trip to Egypt figures in the solution, and K3 is the opening of the tomb. Every worksheet tested so far has lines of equal length. In a pyramid (lines of 1, 3, 5, ... or 1, 2, 3, ... letters, centred) the letter under a given letter is a growing distance away, so a key word written across the base and carried up the columns gives a key that never repeats with a fixed period. 97 fits: 1+3+...+19 = 100 with three cells over, and 1+2+...+13 = 91 with a short last line. Easy by hand on graph paper."
  }
 ]
