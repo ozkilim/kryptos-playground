@@ -1105,5 +1105,12 @@
   "script": "attacks/182_key_restarts_each_word.py",
   "est_min": 7,
   "why": "Sanborn (Nov 2025): K5 'shares coded words with K4 in the same positions', and R->P happens exactly twice, both times with R as the THIRD letter of its word (NORTHEAST, BERLIN). A word-by-word code where the n-th letter of every word gets the n-th key letter (and each word moves the whole key on by its number or by a free amount) is what a person coding word by word would do; Ragbaby (shift = word number + place) is one special case and was only closed in its textbook form. This is one of the batch's two key-and-shift ideas."
+ },
+ {
+  "id": "167",
+  "title": "As simple as ABC: a sorted key that only moves forward (stretched alphabet or sorted text), on 807,745 known tableaux and by constraint search on hidden alphabets",
+  "script": "attacks/167_sorted_key.py",
+  "est_min": 57,
+  "why": "docs/CLUES.md: PALIMPSEST and ABSCISSA anagram to P.S. It is as simple as ABC. The simplest long key of all is the alphabet stretched under the message (each letter a few times, or the letters of a text or of the message sorted into ABC order): the key never goes back. The slow-dial test assumed a steady rate on plain alphabets; nobody has asked the cheap exact question whether on SOME tableau the 24 forced key letters are in non-decreasing order, which chance almost never allows."
  }
 ]
