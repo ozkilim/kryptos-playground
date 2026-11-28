@@ -1,0 +1,1007 @@
+{
+ "meta": {
+  "gathered": "2026-11-27",
+  "confidence_scale": {
+   "HIGH": "primary source or several independent sources agree",
+   "MED": "one credible secondary source",
+   "LOW": "single fan source, speculation or unverifiable"
+  },
+  "note": "Prose findings and conflicts are in site_and_physical.md. null means not found in any source.",
+  "sources": {
+   "RUMKIN": "https://rumkin.com/reference/kryptos/k0/",
+   "TKP": "https://thekryptosproject.com/kryptos/k0-k5/k0.php",
+   "WILSON": "https://scirealm.org/KryptosDetails.html",
+   "R12": "https://web.archive.org/web/2012/http://realmoftwelve.kryptos.info/observation/morse.html",
+   "KFAN": "https://kryptosfan.wordpress.com/morse-code/",
+   "DAW": "https://www.elonka.com/kryptos/mirrors/daw/MorseCode.txt",
+   "WIKI": "https://en.wikipedia.org/wiki/Kryptos",
+   "AERIAL": "https://elonka.com/kryptos/KryptosAerial.html",
+   "FAQ": "https://elonka.com/kryptos/faq.html",
+   "MAIN": "https://elonka.com/kryptos/",
+   "K2": "https://elonka.com/kryptos/CorrectedK2Announcement.html",
+   "GILLOGLY": "http://www.voynich.net/Kryptos/",
+   "CIA": "https://www.cia.gov/legacy/headquarters/kryptos-sculpture/",
+   "GSA": "https://art.gsa.gov/objects/23717/kryptos",
+   "LETTER": "https://thekryptosproject.com/kryptos/cia/letter.php",
+   "STRATA": "https://thekryptosproject.com/kryptos/pok/strata.php",
+   "STONES": "https://thekryptosproject.com/kryptos/pok/stones.php",
+   "WHIRL": "https://thekryptosproject.com/kryptos/pok/whirlpool.php",
+   "GRASS": "https://thekryptosproject.com/kryptos/pok/grasses.php",
+   "SCREEN": "https://thekryptosproject.com/kryptos/pok/copper_screen.php",
+   "TKPCOMPASS": "https://thekryptosproject.com/tjp/observations/compass.php",
+   "COPPER": "https://web.archive.org/web/2020/https://www.copper.org/consumers/arts/2011/march/Artist_Jim_Sanborn_Cracking_Code_Copper_Art.html",
+   "LAFAYETTE": "https://news.lafayette.edu/?p=135805",
+   "ARCTICUS": "http://kryptos.arcticus.com/coords.html",
+   "HOER": "https://kryptos.hoerenberg.com/index.php?cat=Kryptos+K4&page=DYAHR",
+   "MONET": "https://web.archive.org/web/2012/http://www.sfu.ca/~nicolea/kryptos/observationsOriginal.htm",
+   "THONKY": "https://thonky.com/kryptos/elements",
+   "SOLVEK": "https://solvekryptos.com/about",
+   "REPO": "data/sculpture_layout.json"
+  }
+ },
+ "morse": {
+  "code": "International Morse",
+  "setting": "copper plate 'seam' between 12-inch granite slabs of the entrance outcropping; top edge of the plate perforated",
+  "reading_convention": "accepted readings are taken facing south (Wikipedia); Rumkin reads from the rock outward",
+  "slab_assignment": null,
+  "stray_E_count": {
+   "value": 25,
+   "with_doubtful_E_after_POSITION": 26,
+   "source": [
+    "https://scirealm.org/KryptosDetails.html",
+    "https://thekryptosproject.com/kryptos/k0-k5/k0.php"
+   ],
+   "confidence": "MED"
+  },
+  "palindrome_note": {
+   "text": "Wilson and Hall: written without letter spaces the dot-dash stream is a chain of palindromic runs; reversed reading needs a Morse mirror-pair substitution table.",
+   "source": "https://www.elonka.com/kryptos/mirrors/daw/MorseCode.txt",
+   "confidence": "MED"
+  },
+  "realm_of_twelve_letters": [
+   "e e v i r t u a l l y e",
+   "e e e e e e i n v i s i b l e",
+   "d i g e _ t a l e e e",
+   "i n t e r p r e t a t i _ u",
+   "e e s h a d o w e e",
+   "f o r c e s e e e e e",
+   "l u c i d e e e",
+   "m e m o r y e",
+   "t _ i s y o u r",
+   "p o s i t i o n",
+   "s o s",
+   "r q"
+  ],
+  "realm_of_twelve_source": [
+   "https://web.archive.org/web/2012/http://realmoftwelve.kryptos.info/observation/morse.html",
+   "https://kryptosfan.wordpress.com/morse-code/"
+  ],
+  "sheets": [
+   {
+    "id": "virtually_invisible",
+    "accepted_reading": "VIRTUALLY INVISIBLE",
+    "location": "entrance outcropping, New Headquarters Building walkway (north side per Dunin); specific slab not found",
+    "transcription_tkp_wilson": {
+     "dot_dash_lines": [
+      ". . ...- .. .-. - ..- .- .-.. .-.. -.-- .",
+      ". . . . . . .. -. ...- .. ... .. -... .-.. ."
+     ],
+     "letters_as_carved": [
+      "E E VIRTUALLY E",
+      "E E E E E E INVISIBLE"
+     ],
+     "source": [
+      "https://thekryptosproject.com/kryptos/k0-k5/k0.php",
+      "https://scirealm.org/KryptosDetails.html"
+     ]
+    },
+    "transcription_rumkin": {
+     "dot_dash_lines": [
+      ". / . / ...- .. .-. - ..- .- | .-.. .-.. -.-- .",
+      ". / . / . / . / . / .. -. ...- .. ..|. .. -... .-.. . /"
+     ],
+     "letters_as_carved": [
+      "E E VIRTUA|LLYE",
+      "E E E E E INVIS|IBLE"
+     ],
+     "reads_other_direction": [
+      "EQFF|NDTRID E E",
+      "EFVIE|IIBAI E E E E E"
+     ],
+     "notation": "space=letter gap, /=word gap, |=gap between two copper plates; read from the rock to the plate edge",
+     "source": "https://rumkin.com/reference/kryptos/k0/"
+    },
+    "notes": [
+     "Cut across two plates with a gap; the only message that reads toward the rock (Rumkin).",
+     "Conflict: six E's before INVISIBLE (TKP, Wikipedia, Realm of Twelve) vs five (Rumkin).",
+     "Rumkin: no word gap before the E after VIRTUALLY, so VIRTUALLYE; the S of INVISIBLE spans the plate gap."
+    ],
+    "source": [
+     "https://thekryptosproject.com/kryptos/k0-k5/k0.php",
+     "https://rumkin.com/reference/kryptos/k0/",
+     "https://en.wikipedia.org/wiki/Kryptos",
+     "https://elonka.com/kryptos/faq.html"
+    ],
+    "confidence": "MED"
+   },
+   {
+    "id": "digetal_interpretatu",
+    "accepted_reading": "DIGETAL INTERPRETATU (also read INTERPRETATIT, INTERPRETATI-, INTERPRETATIO[N])",
+    "location": "entrance outcropping, New Headquarters Building walkway (north side per Dunin); specific slab not found",
+    "transcription_tkp_wilson": {
+     "dot_dash_lines": [
+      "-.. .. --. . - .- .-.. . . .",
+      ".. -. - . .-. .--. .-. . - .- - .. -(cut)"
+     ],
+     "letters_as_carved": [
+      "DIGETAL E E E",
+      "INTERPRETATI + cut-off dash"
+     ],
+     "source": [
+      "https://thekryptosproject.com/kryptos/k0-k5/k0.php",
+      "https://scirealm.org/KryptosDetails.html"
+     ]
+    },
+    "transcription_rumkin": {
+     "dot_dash_lines": [
+      ". / -.. .. --. . / - .- .-.. / . / . / .",
+      ".. -. - . .-. .--. .-. . - .- - ..- (as printed; prose says INTERPRETATI then cut off)"
+     ],
+     "letters_as_carved": [
+      "E DIGE TAL E E E",
+      "INTERPRETATU as printed / INTERPRETATI(cut) per prose"
+     ],
+     "reads_other_direction": [
+      "E E E FNT EWIU E",
+      "TITNTERPRETAI"
+     ],
+     "notation": "space=letter gap, /=word gap, |=gap between two copper plates; read from the rock to the plate edge",
+     "source": "https://rumkin.com/reference/kryptos/k0/"
+    },
+    "notes": [
+     "DIGE TAL: a gap follows the single dot where a second dot would make I (DIGITAL); Realm of Twelve calls it a Morse misspelling.",
+     "Conflict on the last letters: I + cut dash (TKP, Wilson, Wikipedia) vs U (Dunin FAQ, Realm of Twelve, kryptosfan table).",
+     "Conflict: Rumkin has a leading E before DIGE; TKP does not."
+    ],
+    "source": [
+     "https://thekryptosproject.com/kryptos/k0-k5/k0.php",
+     "https://rumkin.com/reference/kryptos/k0/",
+     "https://en.wikipedia.org/wiki/Kryptos",
+     "https://elonka.com/kryptos/faq.html"
+    ],
+    "confidence": "MED"
+   },
+   {
+    "id": "shadow_forces",
+    "accepted_reading": "SHADOW FORCES",
+    "location": "entrance outcropping, New Headquarters Building walkway (north side per Dunin); specific slab not found",
+    "transcription_tkp_wilson": {
+     "dot_dash_lines": [
+      ". . ... .... .- -.. --- .-- . .",
+      "..-. --- .-. -.-. . ... . . . . ."
+     ],
+     "letters_as_carved": [
+      "E E SHADOW E E",
+      "FORCES E E E E E"
+     ],
+     "source": [
+      "https://thekryptosproject.com/kryptos/k0-k5/k0.php",
+      "https://scirealm.org/KryptosDetails.html"
+     ]
+    },
+    "transcription_rumkin": {
+     "dot_dash_lines": [
+      ". / . / ... .... .- -.. --- .-- / . / .",
+      "..-. --- .-. -.-. . ... / . / . / . / . / ."
+     ],
+     "letters_as_carved": [
+      "E E SHADOW E E",
+      "FORCES E E E E E"
+     ],
+     "reads_other_direction": [
+      "E E GOUNHS E E",
+      "E E E E E SE(.-.-)ROL"
+     ],
+     "notation": "space=letter gap, /=word gap, |=gap between two copper plates; read from the rock to the plate edge",
+     "source": "https://rumkin.com/reference/kryptos/k0/"
+    },
+    "notes": [
+     "Both transcriptions agree."
+    ],
+    "source": [
+     "https://thekryptosproject.com/kryptos/k0-k5/k0.php",
+     "https://rumkin.com/reference/kryptos/k0/",
+     "https://en.wikipedia.org/wiki/Kryptos",
+     "https://elonka.com/kryptos/faq.html"
+    ],
+    "confidence": "HIGH"
+   },
+   {
+    "id": "lucid_memory",
+    "accepted_reading": "LUCID MEMORY",
+    "location": "entrance outcropping, New Headquarters Building walkway (north side per Dunin); specific slab not found",
+    "transcription_tkp_wilson": {
+     "dot_dash_lines": [
+      ".-.. ..- -.-. .. -.. . . .",
+      "-- . -- --- .-. -.-- ."
+     ],
+     "letters_as_carved": [
+      "LUCID E E E",
+      "MEMORY E"
+     ],
+     "source": [
+      "https://thekryptosproject.com/kryptos/k0-k5/k0.php",
+      "https://scirealm.org/KryptosDetails.html"
+     ]
+    },
+    "transcription_rumkin": {
+     "dot_dash_lines": [
+      ".-.. ..- -.-. .. -.. / . / . / .",
+      "/ -- . -- --- .-. -.-- / . /"
+     ],
+     "letters_as_carved": [
+      "LUCID E E E",
+      "MEMORY E"
+     ],
+     "reads_other_direction": [
+      "E E E UI(.-.-)DF",
+      "E QROMEM"
+     ],
+     "notation": "space=letter gap, /=word gap, |=gap between two copper plates; read from the rock to the plate edge",
+     "source": "https://rumkin.com/reference/kryptos/k0/"
+    },
+    "notes": [
+     "Both transcriptions agree. The L sits very close to the rock (Rumkin)."
+    ],
+    "source": [
+     "https://thekryptosproject.com/kryptos/k0-k5/k0.php",
+     "https://rumkin.com/reference/kryptos/k0/",
+     "https://en.wikipedia.org/wiki/Kryptos",
+     "https://elonka.com/kryptos/faq.html"
+    ],
+    "confidence": "HIGH"
+   },
+   {
+    "id": "t_is_your_position",
+    "accepted_reading": "T IS YOUR POSITION (often taken as [WHA]T IS YOUR POSITION)",
+    "location": "entrance outcropping, New Headquarters Building walkway (north side per Dunin); specific slab not found",
+    "transcription_tkp_wilson": {
+     "dot_dash_lines": [
+      "- .. ... -.-- --- ..- .-.",
+      ".--. --- ... .. - .. --- -. (.)?"
+     ],
+     "letters_as_carved": [
+      "T IS YOUR",
+      "POSITION (E)?"
+     ],
+     "source": [
+      "https://thekryptosproject.com/kryptos/k0-k5/k0.php",
+      "https://scirealm.org/KryptosDetails.html"
+     ]
+    },
+    "transcription_rumkin": {
+     "dot_dash_lines": [
+      "- / .. ... / -.-- --- ..- .-.",
+      ".--. --- ... .. - .. --- -. / ."
+     ],
+     "letters_as_carved": [
+      "T IS YOUR",
+      "POSITION E"
+     ],
+     "reads_other_direction": [
+      "RWOQ SI T",
+      "E AOITISOP"
+     ],
+     "notation": "space=letter gap, /=word gap, |=gap between two copper plates; read from the rock to the plate edge",
+     "source": "https://rumkin.com/reference/kryptos/k0/"
+    },
+    "notes": [
+     "Rumkin's page prints --. (G) for the U of YOUR; corrected here to ..- to match its own prose and the other sources.",
+     "The leading T may be the end of a letter hidden under the stone; some of the text may continue under the granite (Dunin FAQ).",
+     "Last dash of the first O and first dot of S in POSITION are covered by rock (Rumkin).",
+     "Trailing E: present but trimmed (Rumkin); doubtful (TKP); absent (Realm of Twelve)."
+    ],
+    "source": [
+     "https://thekryptosproject.com/kryptos/k0-k5/k0.php",
+     "https://rumkin.com/reference/kryptos/k0/",
+     "https://en.wikipedia.org/wiki/Kryptos",
+     "https://elonka.com/kryptos/faq.html"
+    ],
+    "confidence": "MED"
+   },
+   {
+    "id": "sos",
+    "accepted_reading": "SOS",
+    "location": "entrance outcropping, New Headquarters Building walkway (north side per Dunin); specific slab not found",
+    "transcription_tkp_wilson": {
+     "dot_dash_lines": [
+      "... --- ..."
+     ],
+     "letters_as_carved": [
+      "SOS"
+     ],
+     "source": [
+      "https://thekryptosproject.com/kryptos/k0-k5/k0.php",
+      "https://scirealm.org/KryptosDetails.html"
+     ]
+    },
+    "transcription_rumkin": {
+     "dot_dash_lines": [
+      "...---..."
+     ],
+     "letters_as_carved": [
+      "SOS (prosign, no letter gaps)"
+     ],
+     "reads_other_direction": [
+      "SOS"
+     ],
+     "notation": "space=letter gap, /=word gap, |=gap between two copper plates; read from the rock to the plate edge",
+     "source": "https://rumkin.com/reference/kryptos/k0/"
+    },
+    "notes": [
+     "Same in both directions. The left dot barely shows under the stone and is missed by some transcribers (Rumkin).",
+     "Wilson: the SOS sits next to a small breach in the rock slab."
+    ],
+    "source": [
+     "https://thekryptosproject.com/kryptos/k0-k5/k0.php",
+     "https://rumkin.com/reference/kryptos/k0/",
+     "https://en.wikipedia.org/wiki/Kryptos",
+     "https://elonka.com/kryptos/faq.html"
+    ],
+    "confidence": "HIGH"
+   },
+   {
+    "id": "rq",
+    "accepted_reading": "RQ (YR from the other side)",
+    "location": "entrance outcropping, New Headquarters Building walkway (north side per Dunin); specific slab not found",
+    "transcription_tkp_wilson": {
+     "dot_dash_lines": [
+      ".-. --.-"
+     ],
+     "letters_as_carved": [
+      "RQ"
+     ],
+     "source": [
+      "https://thekryptosproject.com/kryptos/k0-k5/k0.php",
+      "https://scirealm.org/KryptosDetails.html"
+     ]
+    },
+    "transcription_rumkin": {
+     "dot_dash_lines": [
+      ".-. --.-"
+     ],
+     "letters_as_carved": [
+      "RQ"
+     ],
+     "reads_other_direction": [
+      "-.-- .- = YR"
+     ],
+     "notation": "space=letter gap, /=word gap, |=gap between two copper plates; read from the rock to the plate edge",
+     "source": "https://rumkin.com/reference/kryptos/k0/"
+    },
+    "notes": [
+     "The Q is at the plate edge and could be the start of a longer code (Rumkin)."
+    ],
+    "source": [
+     "https://thekryptosproject.com/kryptos/k0-k5/k0.php",
+     "https://rumkin.com/reference/kryptos/k0/",
+     "https://en.wikipedia.org/wiki/Kryptos",
+     "https://elonka.com/kryptos/faq.html"
+    ],
+    "confidence": "HIGH"
+   }
+  ]
+ },
+ "compass_rose": {
+  "description": "compass rose engraved on top of a granite slab; its needle points at a nearby blackish lodestone on the slab's second level",
+  "location": "entrance, south side of the walkway (exact spot unconfirmed)",
+  "engraved_text": null,
+  "sanborn_statement": "dial is not oriented north-south; it is offset",
+  "bearing_claims": [
+   {
+    "claim": "north on the rose points about 220 degrees (south-south-west), not exact",
+    "source": "https://elonka.com/kryptos/KryptosAerial.html",
+    "confidence": "MED"
+   },
+   {
+    "claim": "south point of the needle points 15 to 30 degrees north of east",
+    "source": "https://scirealm.org/KryptosDetails.html",
+    "confidence": "LOW"
+   },
+   {
+    "claim": "needle roughly parallel to the front sidewalk (photo overlaid on aerial)",
+    "source": "https://thekryptosproject.com/tjp/observations/compass.php",
+    "confidence": "LOW"
+   },
+   {
+    "claim": "needle deflected toward west-south-west; rose placed in the courtyard (contradicts all other sources)",
+    "source": "https://solvekryptos.com/about",
+    "confidence": "LOW"
+   }
+  ],
+  "measured_bearing_deg": null,
+  "related_works": [
+   "Invisible Forces (Arlington)",
+   "Find the Lodestone (Bethesda)"
+  ],
+  "source": [
+   "https://www.cia.gov/legacy/headquarters/kryptos-sculpture/",
+   "http://www.voynich.net/Kryptos/",
+   "https://elonka.com/kryptos/KryptosAerial.html",
+   "https://scirealm.org/KryptosDetails.html",
+   "https://thekryptosproject.com/kryptos/pok/strata.php",
+   "https://web.archive.org/web/2012/http://www.sfu.ca/~nicolea/kryptos/observationsOriginal.htm"
+  ],
+  "confidence": "MED"
+ },
+ "sections": [
+  {
+   "id": "entrance",
+   "size_ft": {
+    "L": 150,
+    "W": 12,
+    "H": 3
+   },
+   "source": "https://elonka.com/kryptos/KryptosAerial.html",
+   "confidence": "MED"
+  },
+  {
+   "id": "courtyard_lawn",
+   "size_ft": {
+    "L": 60,
+    "W": 12,
+    "H": 3
+   },
+   "shape": "semicircular green park",
+   "source": "https://elonka.com/kryptos/KryptosAerial.html",
+   "confidence": "MED"
+  },
+  {
+   "id": "courtyard_plaza",
+   "size_ft": {
+    "L": 20,
+    "W": 10,
+    "H": 12
+   },
+   "source": "https://elonka.com/kryptos/KryptosAerial.html",
+   "confidence": "MED"
+  }
+ ],
+ "elements": [
+  {
+   "id": "entrance_outcroppings",
+   "section": "entrance",
+   "position": "flanking the walkway from the parking deck, parallel to the building facade",
+   "facts": "red granite, 12-inch slabs, tilted; count given as two (CIA) or three (thonky)",
+   "source": [
+    "https://www.cia.gov/legacy/headquarters/kryptos-sculpture/",
+    "https://elonka.com/kryptos/KryptosAerial.html",
+    "https://thonky.com/kryptos/elements"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "id": "morse_copper_seam",
+   "section": "entrance",
+   "position": "north side of walkway, roughly mid-way",
+   "facts": "thin aged copper plate on the second granite layer",
+   "source": [
+    "https://elonka.com/kryptos/KryptosAerial.html",
+    "https://thekryptosproject.com/kryptos/k0-k5/k0.php"
+   ],
+   "confidence": "MED"
+  },
+  {
+   "id": "compass_slab",
+   "section": "entrance",
+   "position": "south side of walkway; behind the photographer in Gillogly's Morse overview photo",
+   "facts": "see compass_rose",
+   "source": [
+    "https://elonka.com/kryptos/KryptosAerial.html",
+    "http://www.voynich.net/Kryptos/",
+    "https://scirealm.org/KryptosDetails.html"
+   ],
+   "confidence": "MED"
+  },
+  {
+   "id": "lodestone",
+   "section": "entrance",
+   "position": "next to the compass slab",
+   "facts": "blackish, naturally magnetised rock",
+   "source": [
+    "https://thekryptosproject.com/kryptos/cia/letter.php",
+    "https://web.archive.org/web/2012/http://www.sfu.ca/~nicolea/kryptos/observationsOriginal.htm"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "id": "plain_block",
+   "section": "entrance",
+   "position": "front lawn near the Morse strata",
+   "facts": "uninscribed; Wilson mentions a flat kite-shaped block with a pyramid design on one corner near the compass",
+   "source": [
+    "http://www.voynich.net/Kryptos/",
+    "https://thekryptosproject.com/kryptos/pok/strata.php",
+    "https://scirealm.org/KryptosDetails.html"
+   ],
+   "confidence": "MED"
+  },
+  {
+   "id": "courtyard_outcroppings",
+   "section": "courtyard_lawn",
+   "position": "either end of the calm pond; parallel to and aligned with the entrance outcroppings",
+   "facts": "two tilted granite slab structures, no inscription found",
+   "source": [
+    "http://www.voynich.net/Kryptos/",
+    "https://thekryptosproject.com/kryptos/pok/strata.php",
+    "https://thonky.com/kryptos/elements"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "id": "calm_pond",
+   "section": "courtyard_lawn",
+   "position": "between the two courtyard outcroppings, right side of the semicircle; directly across from the screen",
+   "facts": "calm reflective water, fish (koi), water lilies, plantings, opposing wooden benches; Sanborn 2015: no symbolism, a place to sit",
+   "source": [
+    "https://thekryptosproject.com/kryptos/cia/letter.php",
+    "https://www.cia.gov/legacy/headquarters/kryptos-sculpture/",
+    "https://en.wikipedia.org/wiki/Kryptos",
+    "https://thekryptosproject.com/kryptos/pok/strata.php",
+    "https://thekryptosproject.com/kryptos/pok/grasses.php"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "id": "triangle_black_slab",
+   "section": null,
+   "position": null,
+   "facts": "triangle-shaped black stone slab listed by Wikipedia from the CIA Intellipedia article",
+   "source": "https://en.wikipedia.org/wiki/Kryptos",
+   "confidence": "MED"
+  },
+  {
+   "id": "copper_screen",
+   "section": "courtyard_plaza",
+   "position": "north-west corner of the courtyard between the Original and New Headquarters buildings, outside the cafeteria",
+   "facts": "see screen",
+   "source": [
+    "https://en.wikipedia.org/wiki/Kryptos",
+    "https://elonka.com/kryptos/faq.html",
+    "http://kryptos.arcticus.com/coords.html"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "id": "petrified_tree",
+   "section": "courtyard_plaza",
+   "position": "at the cipher end of the screen; on the left when the cipher reads normally",
+   "facts": "supports the screen like a flagpole",
+   "source": [
+    "http://www.voynich.net/Kryptos/",
+    "https://www.cia.gov/legacy/headquarters/kryptos-sculpture/",
+    "https://thekryptosproject.com/kryptos/cia/letter.php"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "id": "whirlpool",
+   "section": "courtyard_plaza",
+   "position": "at the base of the screen, partly enclosed by the copper",
+   "facts": "small round pool with pump; water circulates clockwise (1991 CNN clip); intended as turbulent standing waves; replaced a tree that was never planted",
+   "source": [
+    "https://thekryptosproject.com/kryptos/cia/letter.php",
+    "https://elonka.com/kryptos/",
+    "https://thekryptosproject.com/kryptos/pok/whirlpool.php"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "id": "red_granite_stone",
+   "section": "courtyard_plaza",
+   "position": "beside the pool",
+   "facts": "Vermont quarry, part green; Sanborn 2013: green patch has no meaning",
+   "source": "https://thekryptosproject.com/kryptos/pok/stones.php",
+   "confidence": "MED"
+  },
+  {
+   "id": "white_green_stone",
+   "section": "courtyard_plaza",
+   "position": "base of the screen, to the right when the cipher reads normally",
+   "facts": "green stone with white quartz vein, flat top, one sliced face, roughly triangular; said to point at the red rock",
+   "source": [
+    "https://thekryptosproject.com/kryptos/pok/stones.php",
+    "https://elonka.com/kryptos/"
+   ],
+   "confidence": "LOW"
+  },
+  {
+   "id": "manhole_cover",
+   "section": "courtyard",
+   "position": "about 150 ft south-east of the screen",
+   "facts": "seen by Dunin in 2002",
+   "source": "https://elonka.com/kryptos/",
+   "confidence": "LOW"
+  }
+ ],
+ "viewing_geometry": {
+  "text": "Reading the cipher normally, the viewer faces roughly north-west; petrified tree on the left, white rock on the right, New Headquarters Building behind the sculpture, afternoon sun from the left.",
+  "source": [
+   "https://elonka.com/kryptos/",
+   "https://www.cia.gov/legacy/headquarters/kryptos-sculpture/"
+  ],
+  "confidence": "MED"
+ },
+ "screen": {
+  "height_ft": {
+   "value": 12,
+   "alt": "11-12",
+   "source": [
+    "https://web.archive.org/web/2020/https://www.copper.org/consumers/arts/2011/march/Artist_Jim_Sanborn_Cracking_Code_Copper_Art.html",
+    "https://en.wikipedia.org/wiki/Kryptos"
+   ],
+   "confidence": "HIGH"
+  },
+  "width_ft": {
+   "value": 20,
+   "source": "https://en.wikipedia.org/wiki/Kryptos",
+   "confidence": "MED"
+  },
+  "plates": {
+   "value": 4,
+   "joined": "soldered",
+   "source": "https://web.archive.org/web/2020/https://www.copper.org/consumers/arts/2011/march/Artist_Jim_Sanborn_Cracking_Code_Copper_Art.html",
+   "confidence": "HIGH"
+  },
+  "plate_thickness_in": {
+   "value": 0.375,
+   "source": "https://web.archive.org/web/2020/https://www.copper.org/consumers/arts/2011/march/Artist_Jim_Sanborn_Cracking_Code_Copper_Art.html",
+   "confidence": "MED"
+  },
+  "finish": {
+   "value": "verdigris patina",
+   "source": "https://web.archive.org/web/2020/https://www.copper.org/consumers/arts/2011/march/Artist_Jim_Sanborn_Cracking_Code_Copper_Art.html",
+   "confidence": "MED"
+  },
+  "cutting": {
+   "method": "hand jigsaw, each letter drilled four times, cut through the plate",
+   "jigsaws": [
+    {
+     "value": 12,
+     "source": "https://web.archive.org/web/2020/https://www.copper.org/consumers/arts/2011/march/Artist_Jim_Sanborn_Cracking_Code_Copper_Art.html"
+    },
+    {
+     "value": 9,
+     "source": "https://news.lafayette.edu/?p=135805"
+    }
+   ],
+   "blades": {
+    "value": 900,
+    "source": "https://news.lafayette.edu/?p=135805"
+   },
+   "assistants": {
+    "value": 7,
+    "source": "https://web.archive.org/web/2020/https://www.copper.org/consumers/arts/2011/march/Artist_Jim_Sanborn_Cracking_Code_Copper_Art.html"
+   },
+   "duration_years": [
+    {
+     "value": 2,
+     "source": [
+      "https://web.archive.org/web/2020/https://www.copper.org/consumers/arts/2011/march/Artist_Jim_Sanborn_Cracking_Code_Copper_Art.html",
+      "https://news.lafayette.edu/?p=135805"
+     ]
+    },
+    {
+     "value": 2.5,
+     "source": "https://thekryptosproject.com/kryptos/pok/copper_screen.php"
+    }
+   ],
+   "confidence": "MED"
+  },
+  "font": null,
+  "weight": null,
+  "shape": "S-curve; cipher page nearest the petrified tree, tableau page away from it",
+  "tableau_orientation": {
+   "text": "tableau is cut from the opposite face: mirror-reversed when the cipher reads normally, readable from the back",
+   "source": [
+    "http://www.voynich.net/Kryptos/",
+    "https://www.cia.gov/legacy/headquarters/kryptos-sculpture/"
+   ],
+   "confidence": "HIGH"
+  },
+  "left_right_conflict": {
+   "text": "CIA: cipher left, tableau right (tree on left). Sanborn 1989 letter: table left, text right (true from the other side).",
+   "source": [
+    "https://www.cia.gov/legacy/headquarters/kryptos-sculpture/",
+    "https://thekryptosproject.com/kryptos/cia/letter.php",
+    "https://web.archive.org/web/2012/http://www.sfu.ca/~nicolea/kryptos/observationsOriginal.htm"
+   ],
+   "confidence": "MED"
+  },
+  "quadrants": {
+   "cipher_top": "rows 0-13: K1+K2",
+   "cipher_bottom": "rows 14-27: K3, ?, K4",
+   "tableau_top": "header + rows A-M",
+   "tableau_bottom": "rows N-Z + footer",
+   "source": [
+    "https://scirealm.org/KryptosDetails.html",
+    "data/sculpture_layout.json"
+   ],
+   "confidence": "MED"
+  },
+  "cipher_row_lengths": [
+   32,
+   31,
+   31,
+   30,
+   31,
+   32,
+   31,
+   31,
+   32,
+   31,
+   30,
+   31,
+   31,
+   31,
+   32,
+   30,
+   31,
+   30,
+   32,
+   30,
+   32,
+   31,
+   33,
+   29,
+   31,
+   31,
+   31,
+   31
+  ],
+  "tableau_row_lengths": [
+   30,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   32,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   30
+  ],
+  "counts": {
+   "cipher_chars": 869,
+   "cipher_letters": 865,
+   "question_marks": 4,
+   "cipher_top": 435,
+   "cipher_bottom": 434,
+   "tableau_letters": 867,
+   "tableau_top": 433,
+   "tableau_bottom": 434,
+   "wilson_tableau_count_with_two_blank_cells": 869,
+   "cia_stated_letters": 1735,
+   "sanborn_stated": [
+    "approximately 2000 (1989 letter)",
+    "1,800"
+   ],
+   "source": [
+    "data/sculpture_layout.json",
+    "https://en.wikipedia.org/wiki/Kryptos",
+    "https://scirealm.org/KryptosDetails.html",
+    "https://www.cia.gov/legacy/headquarters/kryptos-sculpture/",
+    "https://thekryptosproject.com/kryptos/cia/letter.php"
+   ],
+   "confidence": "HIGH"
+  },
+  "question_marks_row_col_0based": [
+   [
+    3,
+    6
+   ],
+   [
+    7,
+    8
+   ],
+   [
+    9,
+    7
+   ],
+   [
+    24,
+    26
+   ]
+  ],
+  "right_edge": {
+   "text": "rows of K1-K3 ragged (29-33 letters); the last four rows are all 31 wide",
+   "source": [
+    "https://scirealm.org/KryptosDetails.html",
+    "data/sculpture_layout.json"
+   ],
+   "confidence": "MED"
+  },
+  "anomalies": [
+   {
+    "id": "YAR_raised",
+    "row_0based": 14,
+    "cols_0based": [
+     3,
+     4,
+     6
+    ],
+    "letters": "YAR",
+    "text": "raised like superscripts; first row of K3, top line of the bottom plate",
+    "source": [
+     "https://scirealm.org/KryptosDetails.html",
+     "https://en.wikipedia.org/wiki/Kryptos"
+    ],
+    "confidence": "HIGH"
+   },
+   {
+    "id": "DYAHR_offset",
+    "row_0based": 14,
+    "cols_0based": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "letters": "DYAHR",
+    "text": "group set apart by about half a letter space (EN DYAHR). Sanborn 2003: 'They're important'. Alternative reading: only Y and R raised.",
+    "source": [
+     "https://scirealm.org/KryptosDetails.html",
+     "https://kryptos.hoerenberg.com/index.php?cat=Kryptos+K4&page=DYAHR"
+    ],
+    "confidence": "MED"
+   },
+   {
+    "id": "extra_L",
+    "panel": "tableau",
+    "row_0based": 14,
+    "row_label": "N",
+    "col_0based": 31,
+    "text": "row N has 32 letters; HILL is spelled by the last letters of rows L, M, N, O; same height as the YAR row; omitted from Sanborn's small models",
+    "source": [
+     "https://scirealm.org/KryptosDetails.html",
+     "https://en.wikipedia.org/wiki/Kryptos",
+     "data/sculpture_layout.json"
+    ],
+    "confidence": "HIGH"
+   },
+   {
+    "id": "blank_cells",
+    "panel": "tableau",
+    "rows_0based": [
+     0,
+     27
+    ],
+    "text": "header and footer start with a blank cell",
+    "source": "https://scirealm.org/KryptosDetails.html",
+    "confidence": "MED"
+   },
+   {
+    "id": "missing_S",
+    "row_0based": 13,
+    "between_cols_0based": [
+     22,
+     23
+    ],
+    "text": "cipher letter S omitted between E and W of ...GEWJLLAETG; restores X LAYER TWO (announced 19 April 2006)",
+    "source": [
+     "https://elonka.com/kryptos/CorrectedK2Announcement.html",
+     "data/sculpture_layout.json"
+    ],
+    "confidence": "HIGH"
+   }
+  ]
+ },
+ "k2_coordinates": {
+  "dms": "38 57 6.5 N, 77 8 44 W",
+  "decimal": [
+   38.9518056,
+   -77.1455556
+  ],
+  "precision": "latitude to 0.1 arc-second (about 3 m); longitude to 1 arc-second (about 24 m)",
+  "datum_note": "NAD83/WGS84 puts the point in the southern part of the courtyard at the edge of a shadowed area; NAD27 puts it on the cafeteria roof",
+  "what_is_there": "no feature visible on a 1 ft/pixel orthophoto; probably cafe tables nearby",
+  "sanborn_statement": {
+   "text": "points either to the shadowed area south of the plaza or to an area south of the compass at the front entrance",
+   "source": "https://elonka.com/kryptos/KryptosAerial.html",
+   "confidence": "MED"
+  },
+  "offset_from_sculpture": [
+   {
+    "distance_ft": 174,
+    "direction": "south-east",
+    "source": "https://en.wikipedia.org/wiki/Kryptos",
+    "confidence": "MED"
+   },
+   {
+    "distance_ft": 150,
+    "direction": "south-east",
+    "method": "handheld GPS, 2002",
+    "source": "https://elonka.com/kryptos/",
+    "confidence": "MED"
+   },
+   {
+    "distance_ft": 100,
+    "direction": "south-east",
+    "source": "https://elonka.com/kryptos/faq.html",
+    "confidence": "LOW"
+   },
+   {
+    "distance_ft": 177,
+    "distance_m": 53.8,
+    "bearing_deg": 164,
+    "method": "computed here from the Wikipedia infobox point 38.95227,-77.14573",
+    "source": "https://en.wikipedia.org/wiki/Kryptos",
+    "confidence": "MED"
+   }
+  ],
+  "source": [
+   "http://kryptos.arcticus.com/coords.html",
+   "https://en.wikipedia.org/wiki/Kryptos",
+   "https://elonka.com/kryptos/"
+  ],
+  "confidence": "MED"
+ },
+ "general": {
+  "cost_usd": {
+   "value": 250000,
+   "covers": "screen, lawn and entrance pieces",
+   "source": "https://elonka.com/kryptos/faq.html",
+   "confidence": "HIGH"
+  },
+  "dedicated": {
+   "value": "1990-11-03",
+   "source": "https://www.cia.gov/legacy/headquarters/kryptos-sculpture/",
+   "confidence": "HIGH"
+  },
+  "materials": {
+   "value": [
+    "red granite",
+    "green granite",
+    "white quartz",
+    "copper",
+    "lodestone",
+    "petrified wood",
+    "water",
+    "plants"
+   ],
+   "source": [
+    "https://www.cia.gov/legacy/headquarters/kryptos-sculpture/",
+    "https://en.wikipedia.org/wiki/Kryptos",
+    "https://art.gsa.gov/objects/23717/kryptos"
+   ],
+   "confidence": "HIGH"
+  }
+ },
+ "not_found": [
+  "Morse message to slab assignment and sheet order",
+  "text or degree marks on the compass rose; measured needle bearing",
+  "measured site plan",
+  "font name, letter height, screen weight",
+  "any copper text in the courtyard outcropping",
+  "raw dot-dash strings of the Wilson/Hall palindrome file"
+ ]
+}

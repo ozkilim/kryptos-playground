@@ -1,0 +1,1203 @@
+{
+ "generated": "2026-11-27",
+ "note": "Cipher transcriptions come from the cited pages; plaintexts marked 'direct_decrypt' or Cyrillic plaintexts were recomputed locally from those transcriptions with the stated method. Position counts are 1-based unless marked.",
+ "kryptos_reference": {
+  "panel_stream_length": 869,
+  "antipodes_expected_from_kryptos": "K3K4 + gap + K1K2K3K4 + K1K2[:287 of 435]"
+ },
+ "works": [
+  {
+   "name": "Antipodes (large version; also called Covert Balance, Secret Past, Untitled Kryptos Piece, Kryptos II)",
+   "year": "1997 (6-ft first version 1992)",
+   "place": "Hirshhorn Museum and Sculpture Garden, Washington DC (1992 version: private collection, California)",
+   "texts": {
+    "latin_side_order": "K3, K4, [gap], K1, K2, K3, K4, K1, K2 (cut off inside the second K2 copy after ...VIDXFLGGTE)",
+    "latin_side_rows_as_transcribed": [
+     "ENDYAHROHNLSRHEOCPTEOIBIDYSHNAIACH",
+     "TNREYULDSLLSLLNOHSNOSMRWXMNETPRNG",
+     "ATIHNRARPESLNNELEBLPIIACAEWMTWNDITE",
+     "ENRAHCTENEUDRETNHAEOETFOLSEDTIWENH",
+     "AEIOYTEYQHEENCTAYCREIFTBRSPAMHHEWE",
+     "NATAMATEGYEERLBTEEFOASFIOTUETUAEOT",
+     "OARMAEERTNRTIBSEDDNIAAHTTMSTEWPIER",
+     "OAGRIEWFEBAECTDDHILCEIHSITEGOEAOSDD",
+     "RYDLORITRKLMLEHAGTDHARDPNEOHMGFMF",
+     "EUHEECDMRIPFEIMEHNLSSTTRTVDOHW?OBK",
+     "RUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTW",
+     "TQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZF",
+     "PKWGDKZXTJCDIGKUHUAUEKCAR  EMUFPHZL",
+     "RFAXYUSDJKZLDKRNSHGNFIVJYQTQUXQBQV",
+     "YUVLLTREVJYQTMKYRDMFDVFPJUDEEHZWE",
+     "TZYVGWHKKQETGFQJNCEGGWHKK?DQMCPFQ",
+     "ZDQMMIAGPFXHQRLGTIMVMZJANQLVKQEDA",
+     "GDVFRPJUNGEUNAQZGZLECGYUXUEENJTBJL",
+     "BQCETBJDFHRRYIZETKZEMVDUFKSJHKFWHK",
+     "UWQLSZFTIHHDDDUVH?DWKBFUFPWNTDFIYC",
+     "UQZEREEVLDKFEZMOQQJLTTUGSYQPFEUNLA",
+     "VIDXFLGGTEZ?FKZBS.F.DQVGOGIPUFXHHDRKF",
+     "FHQNTGPUAECNUVPDJMQCLQUMUNEDFQELZ",
+     "ZVRRGKFFVOEEXBDMVPNFQXEZLGREDNQFM",
+     "PNZGLFLPMRJQYALMGNUVPDXVKPDQUMEBE",
+     "DMHDAFMJGZNUPLGEWJLLAETGENDYAHROH",
+     "NLSRHEOCPTEOIBIDYSHNAIACHTNREYULDSL",
+     "LSLLNOHSNOSMRWXMNETPRNGATIHNRARPE",
+     "SLNNELEBLPIIACAEWMTWNDITEENRAHCTEN",
+     "EUDRETNHAEOETFOLSEDTIWENHAEIOYTEYQ",
+     "HEENCTAYCREIFTBRSPAMHHEWENATAMATEG",
+     "YEERLBTEEFOASFIOTUETUAEOTOARMAEERT",
+     "NRTIBSEDDNIAAHTTMSTEWPIEROAGRIEWFEB",
+     "AECTDDHILCEIHSITEGOEAOSDDRYDLORITRKL",
+     "MLEHAGTDHARDPNEOHMGFMFEUHEECDMRIP",
+     "FEIMEHNLSSTTRTVDOHW?OBKRUOXOGHULBS",
+     "OLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZ",
+     "WATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJ",
+     "CDIGKUHUAUEKCAREMUFPHZLRFAXYUSDJKZ",
+     "LDKRNSHGNFIVJYQTQUXQBQVYUVLLTREVJY",
+     "QTMKYRDMFDVFPJUDEEHZWETZYVGWHKKQ",
+     "ETGFQJNCEGGWHKK?DQMCPFQZDQMMIAGPF",
+     "XHQRLGTIMVMZJANQLVKQEDAGDVFRPJUNG",
+     "EUNAQZGZLECGYUXUEENJTBJLBQCETBJDFH",
+     "RRYIZETKZEMVDUFKSJHKFWHKUWQLSZFTIH",
+     "HDDDUVH?DWKBFUFPWNTDFIYCUQZEREEVLD",
+     "KFEZMOQQJLTTUGSYQPFEUNLAVIDXFLGGTE"
+    ],
+    "latin_side_stream_length": 1594,
+    "cyrillic_side_rows_as_transcribed": [
+     "ЛТФЕЮТФЯЙЯМПХЦФАЧНЩПВБГЖЧСКЬГГЛЗД",
+     "ЭЙПЪКХСЙРЭАФНФПЩВПЕЦРДФАЩШТКСХСЧЫ",
+     "УХХЕЮКУМЛЕЧЛЫТОБНЕЯЖЖИЬНЭЗЩЦРЛЫБП",
+     "НФОИИАБЬПИКЛЕУРЫСМЪШЛЛБХМХЛЖШРАЩ",
+     "РЙЛПЕООЙЙВЦИЪЛБХЦРЫЧСКАРСРВЯЭФКЮФР",
+     "ЮМОЯЗОЛОДЭШРЗУДХМАЭХОЙГЙЮФМЩХХСВИ",
+     "ИЗХАГЙЯЬПСИБРРШОМКТСУЯГХУЬЛЕУРЫСМЪШ",
+     "СППЯЯЦШУШАЦЧПИМШНРБЧРЯЫМИУРАДФАИ",
+     "ЮЙЫЦЯЛОНУФЖОФШХФЖСБВЪЧДЦСФБМДЭШ",
+     "РЗУДХУРБШТОКЩЪМХПОТОХОЩЧЖАЦДЩРАЮГ",
+     "ОЙВРБГЮБЗГЕЖРЙЛПЕООЙЙВЦНЗПГФЦЗАИВЯЮ",
+     "ФЛЪЦХСЧЫШЬБЕОМЩШЖТЭДЙОТТФХПРПЛОД",
+     "ЭЩРЗУДХКПГФОЦБЩЪММЭКЧЕРЛМКЪЦЦЗЩЛФ",
+     "ЦЧЪЩКВНФАЕСДПТДФПРЯЙКЮНХВЦБЮЕИСЧЯ",
+     "ЧЦХМЖЛСПРЧУЛЭШЖЫИИИНХЕЗЛЧЗРЗЙКЛПП",
+     "ЕВЛЧСХЦЫОЙВРБУДХСВЪГЖЧСКАРСРВЯЭФРЩФ",
+     "ЯЦЩПЪЗЫТФОЙЙУСДТЮТВСБРХСПБЩЛШКУВЙЙ",
+     "ГЗЙАЧЛЬРЙЭМДЧЧРЬСТНКЙЕКДОБЖБЛШИЫЙБ",
+     "ЙИДРРЦХОЩЖВЪКБЧКЖНФПШЦЗУЙДЯГАЧЙКУ",
+     "ЗФЕЦИЯИЙФЭБЛСДТГЗШРЖЕДФЩЖЙЯНБООЬШ",
+     "ФПЮКЗЦУДИНХЕОХПОЙАХДЭСБЩЙЖЭШВЪОДЩ",
+     "ВУСЛМЩГЖШУДИГЛЕШКПУУЕЧДЛСУЦЮТЮНХ",
+     "ЪПБУПРЬГИУСБЙЙПЮГАФФЕШБФБМЙПИМЪЮК",
+     "ЩХХТНФЩШПЕЯБЧККЩВЙЩЗЛЮСВЮЙКУКФС",
+     "ЫТЫСВЛСЛЬЗУЦИКЩДРСУРЗХРФЙРЭМРХФЛКФ",
+     "АЙЙКУАЛЩГМЙЖШЪЙЬЩКФНФИДЙРФГКУКАЯ",
+     "ЙОУМАТЭТЦКВЕЖОЙИДЦДКГЩФЕЖБЮХЛЕССЭ",
+     "СНЩЩХПОЬДЖЙЙЗГЕИТЙМАШЙЙУМФСЫТЫСВ",
+     "СИДСДРБФНУОРУШТБЗПЪДЗЯЫААЧКУМАЯХТМЦ",
+     "РИЦЗЩЛЛЕУУПФЖТЭДУХРШЙОРБЭЦЙОПЙЛЪЙТ",
+     "ЧШЙАФНПШФЭМБЩЪЖТПДЛРШБШБЧРЖЫМНЧ",
+     "ЗЫТЙЖЪСМЪЧДХКЛНЦПЗХРФЙРЭМРХФМЫБВЪЧ",
+     "БШЕФБЖТЩВВЪУБЧКЖАЦПЫГШАМИПРЙЪГОЦК",
+     "ЙГРЛЮБУСПБЮРРХФТЫХЖТГИЙКАФМТНКЙФФ",
+     "НЦЙЫСЧБШЕФБЖБЛСВТЧРЫЙПТМБОЙМСГУМБП",
+     "ЪЦРЙРАЪХКЫХАДГОЩГДЦСТМСГЪЮБЭМЙЩГЯЛ",
+     "ОЬЦЧШЮСФЕЖБЮХЛЕЙЬЩХШШГОЭШВЕХОЩЖ",
+     "РЮКТПШРАЧТЛБХМЦЯСБЛЬНРГПРУТБЭШВЕСМЫ",
+     "ЗФЮЙАЯЗХУФОНСВЩГМЫБВСЮБШСВЦПТЪТХСЙ",
+     "РЭАФЭФЙЪФРЯЙРУФРФГРДЭЙЬФЗЩЗАТЧДЛСЖ",
+     "ТУЛПЖВЪКБЧКЖТГГЙУАШЙДПДРЬЩЗЩГРШМР",
+     "ПОЖЫФЕЛКПНЙРЯЫААЧКУМРФХТМЦРИЦЗЩДР",
+     "ШЖДРЗПЪВНЭОЖНФЙЭОЖШФНЙРЙЪХЛШКХЪП",
+     "БЭХФЬХОЩГРЖМОЯЗХВЮБЧТЧЭЖЙПЭАБЙИДХХ",
+     "ФЩНЩДПВЧОПРПЪЙАПОАТГЦПЛФБШТЧТЙФНП",
+     "ЮЦСЮЙКУАХФЛТБКХВРДНСФВКАПРПЛЫГЙХРФ",
+     "ЙОАЗПЪЙЛЭСБЕФМЙХПЛЫЬЩХШШГОЭШВЦУКГ"
+    ],
+    "cyrillic_side_letters": 1558,
+    "cyrillic_plaintext_section1": "ВЫСОЧАЙЪИМИСКУССТВОМВТАЙНОЙРАЗВЕДКЕСПИТАЕТСЯСПОСОБНОСТЬРАЗРАБОТАТЬИСТОЧНИККОТОРЫМТЫБУДЕШЬВСЕЦЕЛОРАНПОРЯЖАТЬСЯИКОНТРОЛИРОВАТЬПОЭТОСУТАЙНОЙРАЗВЕДЫВАТЕЛЬНОЙСЛУЖБЫКОНТРОЛИРУЕМЫЙИСТОЧНИККАКПРАВИЛОПОСТАЯЛЯЕТСАМУЮНАДЕЖНУЭИНФОРМАЦИЮКОНТРОЛИРУЕМЫМСЧИТАЕТСЯКУПЛЕННЫЙИЛИНАХОДЯЩИЙСЯВЛЮБОЙДРУГОЙЗАВИТИМОСТИИСТОЧНИКПОТРАДИЦИИЦЕЛЬЭПРОФЕССИОНАЛАРАБОТАЮЩЕГОВТАЙНОЙРАЗВЕЫКЕВСЕГДЯБЫЛООПУТАТЬЛЮБОЙПОТЕНЦИАЛЬНОЦЕННЫЙИСХОЧНИКИНФОРМАЦИИПСИХОЛОГИЧЕСКОЙСЕТЫОИВПОДХОДЮЩИЙМОМЕНТЭТУСЕТЬЗАТЯНУТЬВОЗМОЖНОСТЕЙДЛЯЭТОГОНЕОЧЕНВМНОЯОНОТЕХРАБОТНИКОВИАЙНОЙСЛУЖБЫКОТОРЫЕУСПЕШНОРАЗРАБАТЫВАЮТКОНТУОЛИРУЕМЫЕИСТОЧНИКИИНФОРМАЦИИОЖИДАЕТЗЧЯЧИТЕЛЬНОЕПРОДВИЖЕНИЕПОСЛУЖБЕИУВАЖЕНИЕСОСЛУЖИВЦЕВОДНАКЛНЕОБХОДИМЫЕДЛЯДОСТИЖЕНИЯЭТОЙЦЕЛИСПИСОБЗЕЙСТВИЙИОБРАЗПОВЕДНИЯВКОРНЕПРОТИВОРЕЧАТЭТИКЕИМОРАЛИОБЩЕСТВАВОБЛАСТИМЕЖЛИЧНОСТНЫХОТНОШЕНИЙ",
+    "cyrillic_plaintext_section2": "ОБИЗГОТОВЛЕНИИСАХАРОВЫМОЧЕРЕДНОГОАНТЮСОВЕТСКОГООБРАЩЕНИЯКЗАПАДУИЕГОИСПОЛЬЗОВАНИИАМЕРИКАНЦАМИВОВРАЖДЕБНЫХСОВЕТСКОМУСОЮЗУЦЕЛЯХВМАЕГОДААКАДЕМИКСАХАРОВАДИЗГОТОВИЛОБРАЩЕНИБКУЧАСТНИКАМПАГУОШСКОЙКОНФЕРЕНЦИИСОДЕРЖАЩЕЕРЕЗКИЕАНТИСОВЕТСКИЕОЦЕНКИВНУТРЕННЕЙИВНЕШНЕЙПОЛИТИКИКПССЮСОВЕТСКОГОПРАВИТЕЛЬСТВАОБВИНЕНИЕСССРВУСИЛЕНИИАРМИИФЛОТАРАКЕТНОГОАРСЕНАЛАИАВИАЦИИВОВМЗШАТЕЛЬСТВЕВОВНТТРЗННИЕДЗЛААФГАНИСТАНАИПНРСАХАРОВДЕМАГОГИЧЕСКИЗАЯВЛЯЕТЧТОСОВЕТСКОЕГОСУДАРСТВОПРОДОЛЖАЕТОСТАВАТЬСЯЗАКРЫТЫМОБЩЕСТВОМПРЕСЛЕДУЕТБОРЦОВЗАПРАВАЧЕЛОВЕКАПЫТАЕТСЯСКОМПРОМЕТИРОВАТЬШИРОКОЕАНТИВОЕННОЕДВИЖЕНИЕНАЗАПАДЕИЕГОРУКОВОДИТЕЛЕЙОБВИНПЕТУЧАСТНИКОВПАГУОШСКОГОДВИЖЕНИЯВСЛЕПОМСЛЕДОВАНИИПОЛИТИКЕСССРПРОВОЦИРУЕТУЧЕНЫХКВМЕШАТЕЛЬСТВУВОГНУТРЕННИЕДЕЛАНАШЕЙСТРАНЫИВЫСТУПЛЕНИЯТВЗАЩИТУЛИЦОСУЖДЕННЫХЗАСОВЕРШЕНИЕОСОБООПАСНЫХГОСУДАРСТВЕННЫ",
+    "note": "Row transcription is from one hobbyist page (austininc.com, archived 2011). Plaintexts were recomputed here from that transcription (see method)."
+   },
+   "languages": [
+    "English (enciphered)",
+    "Russian (enciphered)"
+   ],
+   "method": "Latin side: Kryptos K1-K4 ciphertext unchanged in method. Cyrillic side: same system as Cyrillic Projector, C = KA[(STD.index(P)+STD.index(K)) mod 32], STD=АБВГДЕЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ, KA=ТЕНЬАБВГДЖЗИЙКЛМОПРСУФХШЦЧЩЪЫЭЮЯ, key МЕДУЗА; key runs unbroken through section 1 (777 letters), restarts at М at letter 778 (start of section 2) and runs unbroken to the end (781 letters).",
+   "keys": {
+    "alphabet_keyword": "ТЕНЬ",
+    "key": "МЕДУЗА",
+    "kryptos_side": "as Kryptos (KRYPTOS alphabet; PALIMPSEST, ABSCISSA; K3 transposition)"
+   },
+   "differences_from_kryptos": [
+    {
+     "position": {
+      "kryptos_cipher_panel_row_1based": 6,
+      "col_1based": 24,
+      "index_in_869_char_panel_stream_1based": 179,
+      "k2_letter_index_1based_excluding_question_marks": 115,
+      "context_kryptos": "BJLBQCRTBJDFH"
+     },
+     "kryptos": "R",
+     "antipodes": "E",
+     "effect": "K2 plaintext UNDERGRUUND (Kryptos) reads UNDERGROUND (Antipodes); occurs in both K2 copies on Antipodes",
+     "confidence": "HIGH",
+     "source": [
+      "https://web.archive.org/web/20110707190819/http://www.austininc.com/SciRealm/Antipodes.html",
+      "https://cryptocrap.blogspot.com/2011/07/kryptos.html",
+      "https://www.numberworld.blog/2018/07/kryptos-cipher-part-3.html"
+     ]
+    },
+    {
+     "position": "Antipodes row 22 (1-based), characters 18 and 20 of that row: a dot after each of the two cipher letters that decrypt to W, W (cipher ...FKZBS.F.DQVGOG..., plain ...ONLYW.W.THISWAS...)",
+     "kryptos": "no dots (FKZBSFDQV)",
+     "antipodes": "S.F.D",
+     "confidence": "HIGH",
+     "source": [
+      "https://elonka.com/kryptos/sanborn/antipodes.html",
+      "https://web.archive.org/web/20110707190819/http://www.austininc.com/SciRealm/Antipodes.html"
+     ],
+     "note": "Only the first K2 copy reaches this spot; the second copy is cut off one letter before the '?' that precedes it."
+    },
+    {
+     "position": "between the first K4 copy and the first K1 copy (Antipodes row 13, about col 26)",
+     "kryptos": "n/a (on Kryptos K4 ends the panel)",
+     "antipodes": "blank gap (transcribed as two spaces): ...UEKCAR  EMUFPHZL...",
+     "confidence": "HIGH",
+     "source": [
+      "https://elonka.com/kryptos/sanborn/antipodes.html",
+      "https://web.archive.org/web/20110707190819/http://www.austininc.com/SciRealm/Antipodes.html"
+     ]
+    },
+    {
+     "position": "between the second K4 copy and the second K1 copy (Antipodes row 39)",
+     "kryptos": "n/a",
+     "antipodes": "no gap: ...UEKCAREMUFPHZL...",
+     "confidence": "HIGH",
+     "source": [
+      "https://elonka.com/kryptos/sanborn/antipodes.html",
+      "https://web.archive.org/web/20110707190819/http://www.austininc.com/SciRealm/Antipodes.html"
+     ]
+    },
+    {
+     "position": "section order",
+     "kryptos": "K1,K2,K3,K4",
+     "antipodes": "K3,K4,gap,K1,K2,K3,K4,K1,K2(truncated)",
+     "confidence": "HIGH",
+     "source": [
+      "https://elonka.com/kryptos/sanborn/antipodes.html"
+     ]
+    },
+    {
+     "position": "line breaks",
+     "kryptos": "28 rows of 29-33 characters",
+     "antipodes": "47 rows of 32-37 characters as transcribed; no row break coincides with a section break",
+     "confidence": "MED",
+     "source": [
+      "https://web.archive.org/web/20110707190819/http://www.austininc.com/SciRealm/Antipodes.html"
+     ]
+    },
+    {
+     "position": "start of K3 (raised/misaligned letters YAR)",
+     "kryptos": "letters out of alignment",
+     "antipodes": "not reported as misaligned",
+     "confidence": "MED",
+     "source": [
+      "https://elonka.com/kryptos/sanborn/antipodes.html"
+     ]
+    },
+    {
+     "position": "K2, 9th cipher letter from the end (the S whose omission turns LAYERTWO into IDBYROWS)",
+     "kryptos": "S omitted",
+     "antipodes": "S also omitted (the one complete K2 copy)",
+     "confidence": "MED",
+     "source": [
+      "https://cryptocrap.blogspot.com/2011/07/kryptos.html",
+      "https://web.archive.org/web/20110707190819/http://www.austininc.com/SciRealm/Antipodes.html"
+     ]
+    },
+    {
+     "position": "K1 (IQLUSION), K3 (DESPARATLY), K4 (97 letters, two copies)",
+     "kryptos": "as carved",
+     "antipodes": "identical in this transcription; the K1 error is reported as present in both K1 copies",
+     "confidence": "MED",
+     "source": [
+      "https://cryptocrap.blogspot.com/2011/07/kryptos.html",
+      "https://web.archive.org/web/20110707190819/http://www.austininc.com/SciRealm/Antipodes.html"
+     ]
+    },
+    {
+     "position": "Cyrillic side vs Cyrillic Projector",
+     "kryptos": "n/a",
+     "antipodes": "the Latin-letter word MEDUSA is absent; 425 further cipher letters follow the Projector text; row breaks differ",
+     "confidence": "MED",
+     "source": [
+      "https://web.archive.org/web/20110707190819/http://www.austininc.com/SciRealm/Antipodes.html"
+     ]
+    }
+   ],
+   "themes": [
+    "petrified wood (tree burned before petrifaction, between the two scrolls)",
+    "copper scrolls",
+    "cut-through letters",
+    "CIA vs KGB opposition",
+    "text repetition and truncation"
+   ],
+   "source": [
+    "https://elonka.com/kryptos/sanborn/antipodes.html",
+    "https://web.archive.org/web/20110707190819/http://www.austininc.com/SciRealm/Antipodes.html",
+    "https://en.wikipedia.org/wiki/Antipodes_(sculpture)",
+    "https://cryptocrap.blogspot.com/2011/07/kryptos.html"
+   ],
+   "confidence": "MED-HIGH"
+  },
+  {
+   "name": "Cyrillic Projector (earlier: Encoded Cylinder; shown in The Code Room)",
+   "year": "c. 1990-1993; installed 1997",
+   "place": "UNC Charlotte, between Friday and Fretwell buildings",
+   "texts": {
+    "cipher_rows_top_panel": [
+     "ЛТФЕЮТФЯЙЯМПХЦФАЧНЩПВБГЖЧСКЬГГЛЗДЭЙП",
+     "ЪКХСЙРЭАФНФПЩВПЕЦРДФАЩШТКСХСЧЫУХХЕЮ",
+     "КУМЛЕЧЛЫТОБНЕЯЖЖИЬНЭЗЩЦРЛЫБПНФОИИАБЬ",
+     "ПИКЛЕУРЫСМЪШЛЛБХМХЛЖШРАЩРЙЛПЕООЙЙВЦ",
+     "ИЪЛБХЦРЫЧСКАРСРВЯЭФКЮФРЮМОЯЗОЛОДЭШРЗУ",
+     "ДХМАЭХОЙГЙЮФМЩХХСВИИЗХАГЙЯЬПСИБРРШОМ",
+     "КТСУЯГХУЬЛЕУРЫСМЪШСППЯЯЦШУШАЦЧПИМШН",
+     "РБЧРЯЫМИУРАДФАИЮЙЫЦЯЛОНУФЖОФШХФЖСБ",
+     "ВЪЧДЦСФБМДЭШРЗУДХУРБШТОКЩЪМХПОТОХОЩЧ",
+     "ЖАЦДЩРАЮГОЙВРБГЮБЗГЕЖРЙЛПЕООЙЙВЦНЗПГФ",
+     "ЦЗАИВЯЮФЛЪЦХСЧЫШЬБЕОМЩШЖТЭДЙОТТФХПР",
+     "ПЛОДЭЩРЗУДХКПГФОЦБЩЪММЭКЧЕРЛМКЪЦЦЗЩЛ",
+     "ФЦЧЪЩКВНФАЕСДПТДФПРЯЙКЮНХВЦБЮЕИСЧЯЧЦ",
+     "ХМЖЛСПРЧУЛЭШЖЫИИ******ИНХЕЗЛЧЗРЗЙКЛ",
+     "ППЕВЛЧСХЦЫОЙВРБУДХСВЪГЖЧСКАРСРВЯЭФРЩФ",
+     "ЯЦЩПЪЗЫТФОЙЙУСДТЮТВСБРХСПБЩЛШКУВЙЙГЗ"
+    ],
+    "cipher_rows_bottom_panel": [
+     "ЙАЧЛЬРЙЭМДЧЧРЬСТНКЙЕКДОБЖБЛШИЫЙБЙИДРР",
+     "ЦХОЩЖВЪКБЧКЖНФПШЦЗУЙДЯГАЧЙКУЗФЕЦИЯИ",
+     "ЙФЭБЛСДТГЗШРЖЕДФЩЖЙЯНБООЬШФПЮКЗЦУДИ",
+     "НХЕОХПОЙАХДЭСБЩЙЖЭШВЪОДЩВУСЛМЩГЖШУД",
+     "ИГЛЕШКПУУЕЧДЛСУЦЮТЮНХЪПБУПРЬГИУСБЙЙПЮ",
+     "ГАФФЕШБФБМЙПИМЪЮКЩХХТНФЩШПЕЯБЧККЩ",
+     "ВЙЩЗЛЮСВЮЙКУКФСЫТЫСВЛСЛЬЗУЦИКЩДРСУРЗ",
+     "ХРФЙРЭМРХФЛКФАЙЙКУАЛЩГМЙЖШЪЙЬЩКФНФ",
+     "ИДЙРФГКУКАЯЙОУМАТЭТЦКВЕЖОЙИДЦДКГЩФЕЖ",
+     "БЮХЛЕССЭСНЩЩХПОЬДЖЙЙЗГЕИТЙМАШЙЙУМФС",
+     "ЫТЫСВСИДСДРБФНУОРУШТБЗПЪДЗЯЫААЧКУМАЯХ",
+     "ТМЦРИЦЗЩЛЛЕУУПФЖТЭДУХРШЙОРБЭЦЙОПЙЛЪЙ",
+     "ТЧШЙАФНПШФЭМБЩЪЖТПДЛРШБШБЧРЖЫМНЧЗЫ",
+     "ТЙЖЪСМЪЧДХКЛНЦПЗХРФЙРЭМРХФМЫБВЪЧБШЕФ",
+     "БЖТЩВВЪУБЧКЖАЦПЫГШАМИПРЙЪГОЦКЙГРЛЮБУ",
+     "СПБЮРРХФТЫХЖТГИЙКАФМТНКЙФФНЦЙЫСЧБШЕ"
+    ],
+    "note_rows": "****** marks the Latin-letter word MEDUSA (row 14, columns 17-22), which is not enciphered. Rows are from the austininc.com page; they agree letter for letter with Elonka Dunin's 2003 transcript outside the MEDUSA row.",
+    "tableau": "32 rows on the sculpture in two blocks of 16; row n = KA rotated left by n-1, each row extended to 35 letters; first row ТЕНЬАБВГДЖЗИЙКЛМОПРСУФХШЦЧЩЪЫЭЮЯТЕН",
+    "plaintext_section1_russian": "ВЫСОЧАЙЪИМИСКУССТВОМВТАЙНОЙРАЗВЕДКЕСПИТАЕТСЯСПОСОБНОСТЬРАЗРАБОТАТЬИСТОЧНИККОТОРЫМТЫБУДЕШЬВСЕЦЕЛОРАНПОРЯЖАТЬСЯИКОНТРОЛИРОВАТЬПОЭТОСУТАЙНОЙРАЗВЕДЫВАТЕЛЬНОЙСЛУЖБЫКОНТРОЛИРУЕМЫЙИСТОЧНИККАКПРАВИЛОПОСТАЯЛЯЕТСАМУЮНАДЕЖНУЭИНФОРМАЦИЮКОНТРОЛИРУЕМЫМСЧИТАЕТСЯКУПЛЕННЫЙИЛИНАХОДЯЩИЙСЯВЛЮБОЙДРУГОЙЗАВИТИМОСТИИСТОЧНИКПОТРАДИЦИИЦЕЛЬЭПРОФЕССИОНАЛАРАБОТАЮЩЕГОВТАЙНОЙРАЗВЕЫКЕВСЕГДЯБЫЛООПУТАТЬЛЮБОЙПОТЕНЦИАЛЬНОЦЕННЫЙИСХОЧНИКИНФОРМАЦИИПСИХОЛОГИЧЕСКОЙСЕТЫОИВПОДХОДЮЩИЙМОМЕНТЭТУСЕТЬЗАТЯНУТЬВОЗМОЖНОСТЕЙДЛЯЭТОГОНЕОЧЕНВМНОЯОНОТЕХРАБОТНИКОВИАЙНОЙСЛУЖБЫКОТОРЫЕУСПЕШНОРАЗРАБАТЫВАЮТКОНТУОЛИРУЕМЫЕИСТОЧНИКИИНФОРМАЦИИОЖИДАЕТЗЧЯЧИТЕЛЬНОЕПРОДВИЖЕНИЕПОСЛУЖБЕИУВАЖЕНИЕСОСЛУЖИВЦЕВОДНАКЛНЕОБХОДИМЫЕДЛЯДОСТИЖЕНИЯЭТОЙЦЕЛИСПИСОБЗЕЙСТВИЙИОБРАЗПОВЕДНИЯВКОРНЕПРОТИВОРЕЧАТЭТИКЕИМОРАЛИОБЩЕСТВАВОБЛАСТИМЕЖЛИЧНОСТНЫХОТНОШЕНИЙ",
+    "plaintext_section2_russian_projector_part": "ОБИЗГОТОВЛЕНИИСАХАРОВЫМОЧЕРЕДНОГОАНТЮСОВЕТСКОГООБРАЩЕНИЯКЗАПАДУИЕГОИСПОЛЬЗОВАНИИАМЕРИКАНЦАМИВОВРАЖДЕБНЫХСОВЕТСКОМУСОЮЗУЦЕЛЯХВМАЕГОДААКАДЕМИКСАХАРОВАДИЗГОТОВИЛОБРАЩЕНИБКУЧАСТНИКАМПАГУОШСКОЙКОНФЕРЕНЦИИСОДЕРЖАЩЕЕРЕЗКИЕАНТИСОВЕТСКИЕОЦЕНКИВНУТРЕННЕЙИВНЕШНЕЙПОЛИТИКИКПССЮСОВЕТСКОГОПРАВИТЕЛЬСТВАОБВИНЕНИЕСССРВУСИЛЕНИИАРМИИФЛОТАРАКЕТНОГОАРСЕНАЛАИАВИАЦИИВОВМЗШАТЕЛЬ",
+    "plaintext_section2_antipodes_only_continuation": "СТВЕВОВНТТРЗННИЕДЗЛААФГАНИСТАНАИПНРСАХАРОВДЕМАГОГИЧЕСКИЗАЯВЛЯЕТЧТОСОВЕТСКОЕГОСУДАРСТВОПРОДОЛЖАЕТОСТАВАТЬСЯЗАКРЫТЫМОБЩЕСТВОМПРЕСЛЕДУЕТБОРЦОВЗАПРАВАЧЕЛОВЕКАПЫТАЕТСЯСКОМПРОМЕТИРОВАТЬШИРОКОЕАНТИВОЕННОЕДВИЖЕНИЕНАЗАПАДЕИЕГОРУКОВОДИТЕЛЕЙОБВИНПЕТУЧАСТНИКОВПАГУОШСКОГОДВИЖЕНИЯВСЛЕПОМСЛЕДОВАНИИПОЛИТИКЕСССРПРОВОЦИРУЕТУЧЕНЫХКВМЕШАТЕЛЬСТВУВОГНУТРЕННИЕДЕЛАНАШЕЙСТРАНЫИВЫСТУПЛЕНИЯТВЗАЩИТУЛИЦОСУЖДЕННЫХЗАСОВЕРШЕНИЕОСОБООПАСНЫХГОСУДАРСТВЕННЫ",
+    "cipher_letters": 1133
+   },
+   "languages": [
+    "Russian"
+   ],
+   "method": "Keyword-mixed cipher alphabet with a straight plaintext alphabet and a repeating key (ACA 'Quagmire II' layout, not Quagmire III): C = KA[(STD.index(P)+STD.index(K)) mod 32]. Key МЕДУЗА runs through section 1 (777 letters, across the panel break, skipping the 6 MEDUSA cells), then restarts at М for section 2.",
+   "keys": {
+    "alphabet_keyword": "ТЕНЬ (shadow)",
+    "key": "МЕДУЗА (MEDUSA, shown on the sculpture in Latin letters)",
+    "STD": "АБВГДЕЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ",
+    "KA": "ТЕНЬАБВГДЖЗИЙКЛМОПРСУФХШЦЧЩЪЫЭЮЯ",
+    "alternative_key_spelling_in_one_source": "ЙБАСГТ (austininc.com, for its own lookup convention)"
+   },
+   "differences_from_kryptos": [],
+   "themes": [
+    "cylinder",
+    "cut-through mirror-reversed letters projected by an internal point light",
+    "tableau shown beside the ciphertext, as on Kryptos",
+    "clue word embedded in ciphertext",
+    "deliberate or tolerated misspellings",
+    "shadow/light keyword"
+   ],
+   "source": [
+    "https://elonka.com/kryptos/cyrillic.html",
+    "https://elonka.com/kryptos/mirrors/CPSolution.html",
+    "https://elonka.com/kryptos/CyrillicProjectorAnnouncement.html",
+    "https://elonka.com/kryptos/KryptosTimeline.html",
+    "https://web.archive.org/web/20110707190819/http://www.austininc.com/SciRealm/CyrillicProjector.html"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "name": "Covert Operations Fragment - English (large; listed by Sanborn as Covert Obsolescence 1)",
+   "year": "1991",
+   "place": "gallery work (exhibitions Covert Obsolescence / Secrets Passed)",
+   "texts": {
+    "cipher_rows": [
+     "HZQJRJZQQJRDUQTFTBFZJLQAUFJIKTLPJK",
+     "SNPIQFXIGIFFQLEMRJRNPQHPTWWMYUQZH",
+     "XHKBLESILTEPPJKSEPUJIEEQKHSUBZPQLQB",
+     "XVDLKUUQGKEIYMXYVBDVYTKHFMXFMCEI",
+     "XTBSNKGGTMZLHHKOLIXJBNQQKSZIQTHIQ",
+     "WRGGZKAXJGJYOLHWKBLIWIVSINIQUNBUPI",
+     "QRVLKKIPIMSKEQJHZQIVTUKYAQUSVNPVB",
+     "HVDLCJZTGVJWLYMVXZEKGGTWHVDVUBAZ",
+     "XQPRLLNKUDUPXTVBUUGJNMUWQUKOLYLS",
+     "JILSHWTWSVIITLLIXJBBXKIHJCWFJPTDPJSK",
+     "BEQJDPVWHLGMNIGVYUTWWMNVXBJKHYV",
+     "DHJSVBMUFGZKCGVDMBBITSKSUMVMJBBZT",
+     "TVZCEMLJSBJZQUZUHTNBXKYEBMUHFKC",
+     "VKWVVLUTMGFEIVOVJAU.TPVGFVBUUJISI",
+     "LMGBPNRVXBVDHZQFKWINHULMLL"
+    ],
+    "plaintext_direct_decrypt": "THEOFFICEOFSECURITYHASOPERATEKAMAILINTERCEPTPROGRAMOFINCOMINGANDOUTGOINGRUSSIANMAILANDATVADIOUSTIMESOTHERSELECTIVEMAILATKENNEDYAIRPORTINNYCITYIHISOPERATIONIDCLUDEDNOTONLYTHEPHOTOGRAPHINGOFSELECTEDTTEMSCFMAILTHEBULKOFTHETAKEINVOLVEDMATTERSQFINTERNALCECURITYINTERESTWHICHWASDISSEMINATEDTOTHEFEDERALBUREAUOFINVESTIGATIONTHISPROGRAMISNOWINADORMANTSTATEPENDINGADECTSIOLASTOWENHERTHEOPERANTONWILLBECONTINUEDORABOLTSHEDDLTNDWCVMKZASDYIKEENFEBDIHPRYTARFOXD.IZFYPENLEOSUKGBYZMTWFGZEUDICPIBECPFSPGA",
+    "plaintext_as_read_by_solver": "THE OFFICE OF SECURITY HAS OPERATED A MAIL INTERCEPT PROGRAM OF INCOMING AND OUTGOING RUSSIAN MAIL AND AT VARIOUS TIMES OTHER SELECTIVE MAIL AT KENNEDY AIRPORT IN NY CITY THIS OPERATION INCLUDED NOT ONLY THE PHOTOGRAPHING OF SELECTED ITEMS OF MAIL THE BULK OF THE TAKE INVOLVED MATTERS OF INTERNAL SECURITY INTEREST WHICH WAS DISSEMINATED TO THE FEDERAL BUREAU OF INVESTIGATION THIS PROGRAM IS NOW IN A DORMANT STATE PENDING A DECISION AS TO WETHER THE OPERATION WILL BE CONTINUED OR ABOLISHED [gap] I DONT THINK [gap] TBDORE OF THE AGENCY WAS EVER PE[dot, gap]NETRATED AT LEAST WHILE I WAS THERE NOBODY HAS",
+    "errors": "17 cipher letters changed in the solver's corrected copy; after ABOLISHED the key falls out of step three times (solver inserts 2, 1 and 5 nulls); a carved dot sits inside PENETRATED where letters must be inserted"
+   },
+   "languages": [
+    "English"
+   ],
+   "method": "Same as Kryptos K1/K2: Quagmire III on the KRYPTOS alphabet, P = KA[(KA.index(C)-KA.index(K)) mod 26], repeating key DECEIT.",
+   "keys": {
+    "alphabet_keyword": "KRYPTOS",
+    "key": "DECEIT"
+   },
+   "differences_from_kryptos": [],
+   "themes": [
+    "pulped CIA documents",
+    "stamped enciphered text",
+    "CIA operations text",
+    "coding errors",
+    "dot marking a break"
+   ],
+   "source": [
+    "https://web.archive.org/web/20110707190819/http://www.austininc.com/SciRealm/COFeng.html",
+    "https://jimsanborn.net/content.html"
+   ],
+   "confidence": "HIGH (decryption re-run here); MED (transcription, single source)"
+  },
+  {
+   "name": "Covert Operations Fragment - English (small)",
+   "year": "c. 1991",
+   "place": "gallery work",
+   "texts": {
+    "cipher_rows": [
+     "RAJIRBAPKMQJDZKHQYZQVJTEL",
+     "QEEDJNLFZXREKUOWTZZGGQYZ",
+     "UQUGMDPEZETZZOLMDLIHHQYZ",
+     "MFJFZDYHHDJWJMEBFEEHWJSE"
+    ],
+    "plaintext_direct_decrypt": "UNCOVERINBINTENTIONSISZHESTRONGPOINTOFHUMANESPIONAGEBUTITISANEXAGGERATIONTOSAYTHATONLYERPIOWAGECO",
+    "plaintext": "UNCOVERING INTENTIONS IS THE STRONG POINT OF HUMAN ESPIONAGE BUT IT IS AN EXAGGERATION TO SAY THAT ONLY ESPIONAGE CO...",
+    "length": 97
+   },
+   "languages": [
+    "English"
+   ],
+   "method": "Quagmire III on the KRYPTOS alphabet, repeating key SHADOW; 4 wrong cipher letters.",
+   "keys": {
+    "alphabet_keyword": "KRYPTOS",
+    "key": "SHADOW"
+   },
+   "differences_from_kryptos": [],
+   "themes": [
+    "pulped CIA documents",
+    "97 cipher letters as transcribed (4 rows of 25,24,24,24)"
+   ],
+   "source": [
+    "https://web.archive.org/web/20110707190819/http://www.austininc.com/SciRealm/COFeng.html"
+   ],
+   "confidence": "HIGH (decryption re-run here); MED (transcription)"
+  },
+  {
+   "name": "Covert Operations Fragment - Zola (two panels)",
+   "year": "2002",
+   "place": "Zola restaurant (International Spy Museum building), Washington DC",
+   "texts": {
+    "cipher_rows_left_panel": [
+     "DINEHYODTTSATEOSL",
+     "EGTTPECLEEHTFESOAT",
+     "NHOWSOUNPBDEHRSLD",
+     "PHSRADDSEICADSEDE",
+     "ELBAEAEALGSTOHASR",
+     "EAEPEECEFAVEWTCED",
+     "IIOIAPSSHDMHYNEAN",
+     "ITLDJYOANIMLEUTECL",
+     "OEASSNEACANDEBEYU",
+     "LIEPCNTAREHOERELD",
+     "SSAEETAIETDCODAWE",
+     "ERDARIWODNREEHNY",
+     "OEHTDLATRBIRULOTT",
+     "HTNOADESNEEETWPEI",
+     "NEIADIEISCWOLRSMGC",
+     "XAEAEELGAITETAADX"
+    ],
+    "cipher_rows_right_panel": [
+     "NSSEBDBHRTSODULL",
+     "PSAYOAUMEWTBAWW",
+     "ESESNLKPLEHEIWYY",
+     "OIEGWRPRNIDOTWEE",
+     "ELPWSACEHIHRATPP",
+     "LFLHMHATNEWAEHR",
+     "TUEDTHFASOOWCDTT",
+     "GAUAWRDMEERMHLL",
+     "ISATDDSODTORERSSS",
+     "NSRLOHNNAARMEMOO",
+     "ENCAFTRRIALVTILLLL",
+     "NTTUELHNAYRADESIII",
+     "DEICETEKRVBNOFSSS",
+     "HWNNLVTEADFIEAEEE",
+     "DGLKRNSHIRAPSEEE",
+     "NNITTARNNHULRGTT"
+    ],
+    "cipher_rows_joined_trimmed_32x16": [
+     "DINEHYODTTSATEOSLNSSEBDBHRTSODUL",
+     "EGTTPECLEEHTFESOATPSAYOAUMEWTBAW",
+     "NHOWSOUNPBDEHRSLDESESNLKPLEHEIWY",
+     "PHSRADDSEICADSEDEOIEGWRPRNIDOTWE",
+     "ELBAEAEALGSTOHASRELPWSACEHIHRATP",
+     "EAEPEECEFAVEWTCEDLFLHMHATNEWAEHR",
+     "IIOIAPSSHDMHYNEANTUEDTHFASOOWCDT",
+     "ITLDJYOANIMLEUTECLGAUAWRDMEERMHL",
+     "OEASSNEACANDEBEYUISATDDSODTORERS",
+     "LIEPCNTAREHOERELDNSRLOHNNAARMEMO",
+     "SSAEETAIETDCODAWEENCAFTRRIALVTIL",
+     "ERDARIWODNREEHNYNTTUELHNAYRADESI",
+     "OEHTDLATRBIRULOTTDEICETEKRVBNOFS",
+     "HTNOADESNEEETWPEIHWNNLVTEADFIEAE",
+     "NEIADIEISCWOLRSMGCDGLKRNSHIRAPSE",
+     "XAEAEELGAITETAADXNNITTARNNHULRGT"
+    ],
+    "plaintext": "SLOWLYDESPERATELYSLOWLYITSEEMEDTOUSASWEWATCHEDTHEREMAINSOFPASSAGEDEBRISTHATENCUMBEREDTHELOWERPARTOFTHEDOORWAYWEREREMOVEDUNTILATLASTWEHADTHEWHOLEDOORCLEARBEFOREUSTHEDECISIVEMOMENTHADARRIVEDWITHTREMBLINGHANDSIMADEATINYBREACHINTHEUPPERLEFTHANDCORNERDARKNESSANDBLANKSPACEASFARASANIRONTESTINGRODCOULDREACHSHOWEDTHATWHATEVERLAYBEYONDWASEMPTYANDNOTFILLEDLIKETHEPASSAGEWEHADJUSTCLEAREDCANDLETESTSWEREAPPLIEDASAPRECAUTIONAGAINSTPOSSIBLEFOULGASESANDTHENWIDENINGTHEHOLEALITTLEIINSERTEDTHECANDLEANDPEEREDINICOULDSEENOTHINGXX",
+    "note": "Right-panel rows end in repeated letters (LL, WW, YY, EE, PP, R, TT, LL, SSS, OO, LLLL, III, SSS, EEE, EEE, TT) that are not part of the message; trimming each joined row to 32 letters gives the 512-letter cipher."
+   },
+   "languages": [
+    "English"
+   ],
+   "method": "Pure transposition, the K3 family with other numbers: plaintext[i] = ciphertext[(16*i + 15) mod 513], i = 0..511 (0-based), on the 512-letter trimmed text. Plaintext is Howard Carter's tomb-opening passage, a longer cut than K3, ending I COULD SEE NOTHING XX.",
+   "keys": {
+    "multiplier": 16,
+    "offset": 15,
+    "modulus": 513,
+    "grid": "32 x 16"
+   },
+   "differences_from_kryptos": [
+    {
+     "position": "plaintext vs K3",
+     "kryptos": "SLOWLY DESPARATLY SLOWLY THE REMAINS OF PASSAGE DEBRIS ... CAN YOU SEE ANYTHING Q",
+     "antipodes": "n/a (Zola): SLOWLY DESPERATELY SLOWLY IT SEEMED TO US AS WE WATCHED THE REMAINS ... I COULD SEE NOTHING XX; DESPERATELY spelled correctly"
+    }
+   ],
+   "themes": [
+    "Howard Carter / Tutankhamun text reused",
+    "pulped documents",
+    "first cipher row begins DINE, contains SATE",
+    "padding letters"
+   ],
+   "source": [
+    "https://web.archive.org/web/20110707190819/http://www.austininc.com/SciRealm/COFzola.html",
+    "https://elonka.com/kryptos/sanborn.html"
+   ],
+   "confidence": "HIGH (decryption re-run here); MED (transcription)"
+  },
+  {
+   "name": "Covert Operations Fragment - Cyrillic (Covert Obsolescence 2) and related Cyrillic pulp fragments",
+   "year": "1991",
+   "place": "gallery works; one 17 x 75 in. fragment in the Federal Reserve Board collection",
+   "texts": {
+    "cipher_rows_large": [
+     "ЬЁЧЪОЬГЛЪСЬВТНАЬЪУЮЩЕСШЯЩРКЖЬЩС",
+     "ВТЖГЬСЖХЙЮЕШИГЖУТСШИУЯЛЬЪДЭЭЯХ",
+     "ЮКЮТКАЭУСГЮУЭВРВЭОИХЪЫМТЪДЭЗСЛЕ",
+     "ЯМЬРРЩЮЗЩЕУЖВЙГЪХДМЙШНААЙЕЖТУВ",
+     "ЯУПКРЯЭХЧТЕНЯВЮУТЁФЬЧНИВШМШУРЮ",
+     "ВХУМХЪНИШЁХУХЩЪКЖХЁЪЧХПОХЛТХАС",
+     "ЁНБМЫЭСТВЬМЖХГАШНСЫСЪЩТЩГУШИВВ",
+     "УЯТКФЯПУЩСУИПФПЁЬЪОЬЛУДКСКЛИШЕГ",
+     "ЦНЫЁБЖТЖЮДЬЪЩЬНЧАЖУЮХЦЯЁТОШЛШ",
+     "УАЬСГРЫФКЖЮЫБЯИТЯСШБХОЮЪРКЩЧГТ",
+     "АКХЬТНЫЯНЗЖЦЦУНСФЬЬНЮЭГШУИРГДФЬ",
+     "САНСЫШДНЛВАЬНСЩЧЯЕЬЩЕЕЖХЭМЧЭХЧТ",
+     "УСЪЯСШТЯМГЭШЦПЧЭЖЖХЦЩКЧТЭЮПБЗДН",
+     "ЙЯРИЩУШТРЫРДТНВЬЧАЪРРШШРТПШЬТЧЕ",
+     "ЯЪТЭБКЯХЭБЙЬМЫГБЬИРЛКЯЮТЬУНЭШЯДЧ"
+    ],
+    "cipher_rows_frb_fragment": [
+     "РГДШФЬСАНСЫЩДНЯВАЬНСЩЧЯЕ",
+     "ЬЩЕЕЖХЭИЧЭХЧТУСЪЯСШТЯМГЭШ",
+     "ЦПЧЭЖЖХЦЩКЧТЭЮДЬЗДНЙЯРИЩУШ",
+     "ТРЫРДТНВЬЧАЪРРШШРТДШЬТЧЕЯ"
+    ],
+    "cipher_rows_small_pulp_fragment": [
+     "ЫЕЦШКЫВЪЩС_",
+     "ЫДПМЙЫЪРЭЫН",
+     "ЪПИЪЯСЕЫЭСДП",
+     "ЯТЫУЁФОЭДЧЭЯ",
+     "ЁРПСЧЧРИШШГЬ",
+     "ЬИФЭСЭПСИЬРУ",
+     "ТЭРЬЖЯБЫЗФЩЪ",
+     "ЛЦЩГЬХСИДЮЛ"
+    ],
+    "note": "Uses the letter Ё (33-letter alphabet), unlike the Projector. The FRB fragment repeats part of rows 11-14 of the large piece with small differences."
+   },
+   "languages": [
+    "Russian (assumed)"
+   ],
+   "method": "UNSOLVED as of the source (2008). Source reports a high index of coincidence at period 5 in the top half.",
+   "keys": {
+    "candidates_listed_by_source": [
+     "ТЕНЬ",
+     "СВЕТ",
+     "ОБМАН",
+     "МЕДУЗА",
+     "КРИПТОЗ",
+     "КОМИТЕТ"
+    ]
+   },
+   "differences_from_kryptos": [],
+   "themes": [
+    "pulped CIA documents",
+    "unsolved"
+   ],
+   "source": [
+    "https://web.archive.org/web/20110707190819/http://www.austininc.com/SciRealm/COFcy.html",
+    "https://elonka.com/kryptos/sanborn/old/list.html"
+   ],
+   "confidence": "MED (single transcription; unsolved status not re-checked after 2008)"
+  },
+  {
+   "name": "Covert Obsolescence 3 / Covert Operations (Arabic) and Arabic fragments",
+   "year": "1991",
+   "place": "gallery works",
+   "texts": "encoded Arabic-script text; no transcription found",
+   "languages": [
+    "Arabic script"
+   ],
+   "method": "not found (source says undecoded)",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "pulped CIA documents"
+   ],
+   "source": [
+    "https://jimsanborn.net/content.html",
+    "https://web.archive.org/web/20110707190819/http://www.austininc.com/SciRealm/COFeng.html"
+   ],
+   "confidence": "MED"
+  },
+  {
+   "name": "Covert Obsolescence: The Code Room",
+   "year": "1990-1993 (sources give 1990, 1992, 1993)",
+   "place": "Corcoran Gallery of Art, Washington DC",
+   "texts": "bronze cylinder pierced with encoded text, half CIA-operations text and half KGB-operations text, with the word MEDUSA embedded; projected over the whole room by a pinpoint light; a 1990 version is described as a half-height illuminated Kryptos Vigenere cylinder",
+   "languages": [
+    "English",
+    "Russian"
+   ],
+   "method": "cylinder later became the Cyrillic Projector",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "cylinder",
+    "projected light",
+    "petrified tree",
+    "Medusa's gaze turning to stone"
+   ],
+   "source": [
+    "https://jimsanborn.net/content.html",
+    "https://elonka.com/kryptos/sanborn/old/list.html",
+    "https://math.ucsd.edu/~crypto/Projects/IrinaDubova/Mynotes.htm"
+   ],
+   "confidence": "MED"
+  },
+  {
+   "name": "Covert Obsolescence: The Listening Post",
+   "year": "1992-1993",
+   "place": "Corcoran Gallery of Art; studio",
+   "texts": "none reported",
+   "languages": [],
+   "method": "none",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "copper screen room",
+    "pulped CIA documents",
+    "35 mm film loop of lava falls"
+   ],
+   "source": [
+    "https://jimsanborn.net/content.html"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "name": "Archeotranscription 1-4; Clandestine Device 1, 3",
+   "year": "1992",
+   "place": "gallery works",
+   "texts": "etched copper microfilm-like plates of KGB documents",
+   "languages": [
+    "Russian"
+   ],
+   "method": "not enciphered as far as sources say",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "KGB documents",
+    "etched copper",
+    "sandstone"
+   ],
+   "source": [
+    "https://jimsanborn.net/content.html",
+    "https://elonka.com/kryptos/sanborn/old/list.html"
+   ],
+   "confidence": "MED"
+  },
+  {
+   "name": "Filter Media series (Deceit, Shadow, Light, Bias, Minutia, Decoding filters)",
+   "year": "1992-1994",
+   "place": "gallery works",
+   "texts": "title words: INGANNO, TROMPERIE, OBMAH (ОБМАН), FALTA, FALLACIA (deceit in Italian/Latin-labelled, French, Russian, Spanish, Latin); LUX, CBET (СВЕТ) (light); OMBRE, TEHb (ТЕНЬ) (shadow); INCLINARE, AEQUUS (bias, unbiased); MINUTIA; KRYPTOS Decoding Filter; CBET Decoding Filter",
+   "languages": [
+    "Latin",
+    "Italian",
+    "French",
+    "Spanish",
+    "Russian",
+    "Greek",
+    "English"
+   ],
+   "method": "etched/cut text with shadow or reflection; no cipher documented",
+   "keys": {
+    "word_list": [
+     "DECEIT",
+     "SHADOW",
+     "LIGHT",
+     "BIAS",
+     "MINUTIA",
+     "LUX",
+     "OMBRE",
+     "INGANNO",
+     "TROMPERIE",
+     "FALTA",
+     "FALLACIA",
+     "INCLINARE",
+     "AEQUUS",
+     "ТЕНЬ",
+     "СВЕТ",
+     "ОБМАН"
+    ]
+   },
+   "differences_from_kryptos": [],
+   "themes": [
+    "light/shadow word pairs",
+    "same concept word in several languages",
+    "shadow as part of the work"
+   ],
+   "source": [
+    "https://elonka.com/kryptos/sanborn/old/list.html",
+    "https://jimsanborn.net/content.html"
+   ],
+   "confidence": "MED (dates differ: 1994 in Dunin's list, 1992 on Sanborn's site)"
+  },
+  {
+   "name": "Indian Run (Indian Run Park)",
+   "year": "1994-1995",
+   "place": "U.S. Courthouse, Greenbelt, Maryland",
+   "texts": "bronze cylinder pierced with a passage of the Iroquois Great Law in Onondaga; English translation published by GSA (begins: THE DIFFERENT NATIONS, WILL BECOME JUST A SINGLE ONE, AND THE GREAT LAW WILL COME INTO BEING)",
+   "languages": [
+    "Onondaga"
+   ],
+   "method": "no cipher; night projection by pinpoint light",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "cylinder",
+    "projection",
+    "buried objects (up to 10,000 seeded arrowheads)",
+    "stone outcrop and water",
+    "four roots to east, west, south, north in the text"
+   ],
+   "source": [
+    "https://art.gsa.gov/objects/22531/indian-run",
+    "https://elonka.com/kryptos/sanborn/IndianRunPark.html"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "name": "Ex Nexum",
+   "year": "1997",
+   "place": "Old U.S. Post Office and Courthouse (bankruptcy court), Little Rock, Arkansas",
+   "texts": "waterjet-cut Greek and Latin text (content not found)",
+   "languages": [
+    "Greek",
+    "Latin"
+   ],
+   "method": "no cipher documented",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "granite",
+    "bronze"
+   ],
+   "source": [
+    "https://art.gsa.gov/objects/23676/ex-nexum",
+    "https://elonka.com/kryptos/sanborn/old/list.html"
+   ],
+   "confidence": "MED"
+  },
+  {
+   "name": "Binary Systems",
+   "year": "1999",
+   "place": "IRS Computing Center, Martinsburg / Kearneysville, West Virginia",
+   "texts": "(1) 4-ft copper screen pierced with the names of U.S. Presidents and Treasury Secretaries, passing through an 11-ton lodestone and emerging as binary; (2) 16 x 16 ft granite paver = 256 squares each sandblasted 0 or 1, described as an encoded message; (3) granite disk inscribed with Social Security numbers",
+   "languages": [
+    "English",
+    "binary"
+   ],
+   "method": "names to binary (code table not published); the 256-bit paver message is not published",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "lodestone as read head",
+    "copper screen with cut letters",
+    "hidden message for staff to decipher",
+    "binary"
+   ],
+   "source": [
+    "https://art.gsa.gov/artworks/20294/binary-systems",
+    "https://elonka.com/kryptos/sanborn/IRS.html"
+   ],
+   "confidence": "HIGH (description); bits not found"
+  },
+  {
+   "name": "Rippawam (UConn Stamford mini-park)",
+   "year": "1999",
+   "place": "University of Connecticut, Stamford",
+   "texts": "rolled copper with Native American texts and English translation; Dunin lists English, Algonquin and binary",
+   "languages": [
+    "Algonquian",
+    "English",
+    "binary"
+   ],
+   "method": "not found",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "copper scroll",
+    "binary"
+   ],
+   "source": [
+    "https://jimsanborn.net/content.html",
+    "https://elonka.com/kryptos/sanborn/old/list.html"
+   ],
+   "confidence": "MED"
+  },
+  {
+   "name": "Lux (Caloosahatchee Manuscripts)",
+   "year": "2001",
+   "place": "Old Post Office Building, Fort Myers, Florida",
+   "texts": "two bronze projection cylinders, 8 ft x 5 ft; Native American and Latin texts; Sanborn is quoted saying he used a Creek/Seminole legend because the Calusa left no written record",
+   "languages": [
+    "Creek (Maskoki)",
+    "Latin",
+    "English (per Dunin)"
+   ],
+   "method": "no cipher documented; pinpoint light projection",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "cylinder",
+    "projection",
+    "LUX = light"
+   ],
+   "source": [
+    "https://jimsanborn.net/content.html",
+    "https://en.wikipedia.org/wiki/Caloosahatchee_Manuscripts",
+    "https://www.artswfl.com/public-art-2/fort-myers-river-district-public-art-2/caloosahatchee-manuscripts/caloosahatchee-manuscripts"
+   ],
+   "confidence": "MED"
+  },
+  {
+   "name": "Lingua",
+   "year": "2002",
+   "place": "Walter E. Washington Convention Center, Washington DC",
+   "texts": "two 16-ft cylinders; historical texts from about 1400 BC on; Russian part is Tolstoy, War and Peace vol. 3 part 1 ch. XXII opening; Chinese part is Wang Xizhi's Lantingji Xu",
+   "languages": [
+    "Russian",
+    "Chinese",
+    "Amharic",
+    "French",
+    "Spanish",
+    "Latin",
+    "Greek",
+    "Iroquois"
+   ],
+   "method": "no cipher documented",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "cylinder",
+    "many languages",
+    "cut-through text"
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Lingua_(sculpture)",
+    "https://elonka.com/kryptos/sanborn.html"
+   ],
+   "confidence": "MED"
+  },
+  {
+   "name": "A Comma, A (also written A,A); companions Pliny's Papyrus and Fragments of Fiction",
+   "year": "2003-2004",
+   "place": "M.D. Anderson Library, University of Houston",
+   "texts": "24 excerpts from poems, novels, letters, legends and oral histories held in the library, on women and men, Sappho to Garcia Marquez; plan view is a comma; companion scroll carries Pliny (AD 77) on papyrus making; railing carries eight lines by or about women. Translations PDF: http://publicartuhs.org/wp-content/uploads/2022/12/Sanborn-Comma-excerpts.pdf (not opened)",
+   "languages": [
+    "Spanish",
+    "French",
+    "Arabic",
+    "Amharic ('Ethiopian')",
+    "Greek",
+    "Chinese",
+    "Classical Latin",
+    "Creek",
+    "Maori",
+    "Russian",
+    "English"
+   ],
+   "method": "no cipher; internal light projects text on the library at night; indoor pieces are lit by the sun through the cut text",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "scroll",
+    "projection",
+    "many languages",
+    "punctuation mark as title"
+   ],
+   "source": [
+    "https://publicartuhs.org/artwork/a-comma-a",
+    "http://uh.edu/uhtoday/2004/06jun/062804sanborn.html",
+    "https://en.wikipedia.org/wiki/A,A"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "name": "Iacto",
+   "year": "2004",
+   "place": "Adler Journalism Building, University of Iowa",
+   "texts": "headlines cut through a metal cylinder and projected at night",
+   "languages": [
+    "not found"
+   ],
+   "method": "no cipher documented",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "cylinder",
+    "projection",
+    "Latin title (iactare, to throw)"
+   ],
+   "source": [
+    "https://facilities.uiowa.edu/node/3766"
+   ],
+   "confidence": "MED"
+  },
+  {
+   "name": "Radiance",
+   "year": "2008",
+   "place": "Energy, Coast and Environment Building, Louisiana State University",
+   "texts": "8-ft bronze cylinders at four entries; waterjet-cut passages in many languages on exploration, environment, earth science, plate tectonics, oil, early inhabitants",
+   "languages": [
+    "many (list not found)"
+   ],
+   "method": "no cipher documented; internal light projection",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "cylinder",
+    "projection"
+   ],
+   "source": [
+    "https://lsu.edu/ces/ence/radiance.php",
+    "https://jimsanborn.net/content.html"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "name": "Adam Smith's Spinning Top; Wealth of Nations",
+   "year": "1996-1998",
+   "place": "UNC Charlotte (beside the Cyrillic Projector); Cleveland State University",
+   "texts": "text from Adam Smith, The Wealth of Nations; the word METAPHORS is visible on the Charlotte piece",
+   "languages": [
+    "English"
+   ],
+   "method": "plain text",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "cut-through text screen",
+    "open readable text paired with a closed coded one"
+   ],
+   "source": [
+    "https://web.archive.org/web/20110707190819/http://www.austininc.com/SciRealm/CyrillicProjector.html",
+    "https://elonka.com/kryptos/sanborn/old/list.html"
+   ],
+   "confidence": "MED"
+  },
+  {
+   "name": "Other projection cylinders: Argentum: Double-Positive (Rochester, 2017); Meridian (Denver Union Station); Luminous (Livermore, 2019-2021); Omnis (Minneapolis plaque, 2020-2021); Santa Clara Cylinder (2024); Bright Stars Memorial (UT Permian Basin, 2023-2024)",
+   "year": "2013-2024",
+   "place": "various",
+   "texts": "Argentum: texts on Rochester suffrage/abolition and photographic history (Anthony, Douglass). Bright Stars: names and quotes of victims of the Odessa shooting. Others: not found",
+   "languages": [
+    "not found"
+   ],
+   "method": "no cipher documented",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "cylinder",
+    "projection"
+   ],
+   "source": [
+    "https://jimsanborn.net/content.html",
+    "https://www.rochester.edu/pr/Review/V79N6/0302_mag.html",
+    "https://sirismm.si.edu/EADpdfs/AAA.sanbojim.pdf"
+   ],
+   "confidence": "MED"
+  },
+  {
+   "name": "Libros; Manuscript Pages; Circulating Capital; Paleos; All the Ships Sailed in Circles",
+   "year": "1990s-2001",
+   "place": "Coral Springs FL; Cleveland State law library; Central Connecticut State Univ.; MIT; Kaohsiung, Taiwan",
+   "texts": "Libros: 28-ft hanging scroll and screen with waterjet-cut texts. All the Ships: Chinese text, lodestone, copper, water channel. Paleos: petrified wood and floor projection of microscope slides. Others: not found",
+   "languages": [
+    "Chinese (Taiwan)",
+    "not found for others"
+   ],
+   "method": "no cipher documented",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "scroll",
+    "lodestone",
+    "petrified wood",
+    "projection"
+   ],
+   "source": [
+    "https://elonka.com/kryptos/sanborn/old/list.html"
+   ],
+   "confidence": "MED"
+  },
+  {
+   "name": "Lodestone and compass works: Find the Lodestone / Hidden under the Three Events (1985-86, Bethesda); Invisible Forces (1987-88, Arlington); North by Northwest (1981); Lightning and Other Earthly Forces (1981-82); Thunderhead Horizon (1985); Sailing Too Close to Magnet Mountain (1986); James Center Plaza (1987)",
+   "year": "1981-1988",
+   "place": "Maryland, Virginia, New York",
+   "texts": "no text; engraved compass roses; lodestones that deflect compass needles",
+   "languages": [],
+   "method": "none",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "lodestone",
+    "compass rose (also at Kryptos)",
+    "strata of sandstone/granite",
+    "shadow as a listed material"
+   ],
+   "source": [
+    "https://elonka.com/kryptos/sanborn/forces.html",
+    "https://elonka.com/kryptos/sanborn/ArteryPlaza.html",
+    "https://elonka.com/kryptos/sanborn/old/list.html",
+    "https://jimsanborn.net/content.html"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "name": "The Mummy Room / Invisible Forces and the Art of the Quest",
+   "year": "1980-1983",
+   "place": "Virginia Museum of Fine Arts, Richmond",
+   "texts": "none",
+   "languages": [],
+   "method": "none",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "Egyptian mummy (Ti Ameny Net, 22nd Dynasty) and case",
+    "compasses",
+    "lodestone"
+   ],
+   "source": [
+    "https://elonka.com/kryptos/sanborn/old/list.html",
+    "https://jimsanborn.net/content.html"
+   ],
+   "confidence": "MED"
+  },
+  {
+   "name": "All Things Turned to Stone",
+   "year": "1987-1988",
+   "place": "Los Angeles County Museum of Art",
+   "texts": "none",
+   "languages": [],
+   "method": "none",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "petrified tree",
+    "dowsing rods"
+   ],
+   "source": [
+    "https://jimsanborn.net/content.html"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "name": "Coastline",
+   "year": "1993",
+   "place": "NOAA, Silver Spring, Maryland",
+   "texts": "none",
+   "languages": [],
+   "method": "none",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "live data feed (Woods Hole wave heights by modem)",
+    "granite"
+   ],
+   "source": [
+    "https://elonka.com/kryptos/sanborn/coastline.html"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "name": "Topographic Projections and Implied Geometries",
+   "year": "1995-1998",
+   "place": "Utah, Wyoming, Arizona, New Mexico, Oregon, Ireland",
+   "texts": "mostly grids, circles, triangles; some project the word LUX (Blue Mesa, Bentonite Hills); titles carry latitude/longitude",
+   "languages": [
+    "Latin (LUX)"
+   ],
+   "method": "large-format light projection photographed by long exposure",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "projected light",
+    "coordinates in titles"
+   ],
+   "source": [
+    "https://elonka.com/kryptos/sanborn/old/list.html",
+    "https://jimsanborn.net/content.html"
+   ],
+   "confidence": "MED"
+  },
+  {
+   "name": "Atomic Time: Critical Assembly; Radium Clocks; Autoradiographs",
+   "year": "1998-2004",
+   "place": "Corcoran Gallery; now National Museum of Nuclear Science & History",
+   "texts": "no cipher; radium clock dials frozen at 5:30 a.m., 16 July 1945",
+   "languages": [],
+   "method": "none",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "clock frozen at a historic instant",
+    "invisible forces made visible"
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Critical_Assembly",
+    "https://jimsanborn.net/content.html"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "name": "Terrestrial Physics",
+   "year": "2009-2010",
+   "place": "MCA Denver; now Intellectual Ventures",
+   "texts": "none",
+   "languages": [],
+   "method": "none",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "rebuilt 1939 Carnegie accelerator, fission on 28 Jan 1939",
+    "reconstruction from original notes"
+   ],
+   "source": [
+    "https://jimsanborn.net/content.html"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "name": "Without Provenance: The Making of Contemporary Antiquity",
+   "year": "2013-2018",
+   "place": "American University Museum, Washington DC",
+   "texts": "mock auction-catalogue pages with invented provenance for newly carved Khmer-style sandstone",
+   "languages": [
+    "English"
+   ],
+   "method": "none",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "deliberate fakes openly declared",
+    "archaeology",
+    "artificially aged sandstone"
+   ],
+   "source": [
+    "https://jimsanborn.net/content.html",
+    "https://sculpturemagazine.art/jim-sanborn/"
+   ],
+   "confidence": "HIGH"
+  },
+  {
+   "name": "Elk Delta; Patapsco Delta",
+   "year": "1976-1980",
+   "place": "Charleston WV; Baltimore MD",
+   "texts": "none",
+   "languages": [],
+   "method": "none",
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [
+    "early metal/concrete works"
+   ],
+   "source": [
+    "https://elonka.com/kryptos/sanborn/old/list.html"
+   ],
+   "confidence": "MED"
+  },
+  {
+   "name": "Kryptos models and proof pieces",
+   "year": "1988 onward",
+   "place": "sold privately; 2025 auction lot",
+   "texts": "small models omit the tableau's extra L; lot included a 12 x 24 in. scale model, a photo of the 1988 model shown to the CIA panel and a copper proof-of-concept piece; no other text differences are documented",
+   "languages": [
+    "English"
+   ],
+   "method": "as Kryptos",
+   "keys": null,
+   "differences_from_kryptos": [
+    {
+     "position": "tableau row with extra L (row N)",
+     "kryptos": "extra L present",
+     "antipodes": "n/a; models: L omitted"
+    }
+   ],
+   "themes": [
+    "copper screen"
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Kryptos",
+    "https://cryptocrap.blogspot.com/2011/07/kryptos.html"
+   ],
+   "confidence": "MED"
+  },
+  {
+   "name": "Works asked about but not found under that name",
+   "year": null,
+   "place": null,
+   "texts": "'Comma' = A Comma, A. 'Lux' = Caloosahatchee Manuscripts and also a 1994 Filter Media piece and projected word. 'Atomic Time' = exhibition title. 'Elk Delta' has no text. No work titled 'Code Breaker' found.",
+   "languages": [],
+   "method": null,
+   "keys": null,
+   "differences_from_kryptos": [],
+   "themes": [],
+   "source": [],
+   "confidence": "n/a"
+  }
+ ]
+}
