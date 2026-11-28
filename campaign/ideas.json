@@ -1112,5 +1112,12 @@
   "script": "attacks/167_sorted_key.py",
   "est_min": 57,
   "why": "docs/CLUES.md: PALIMPSEST and ABSCISSA anagram to P.S. It is as simple as ABC. The simplest long key of all is the alphabet stretched under the message (each letter a few times, or the letters of a text or of the message sorted into ABC order): the key never goes back. The slow-dial test assumed a steady rate on plain alphabets; nobody has asked the cheap exact question whether on SOME tableau the 24 forced key letters are in non-decreasing order, which chance almost never allows."
+ },
+ {
+  "id": "163",
+  "title": "Folded strip: facing letters share one key letter (form A) or the facing plain / cipher letter is the key (form B); every single fold, accordions with panels of 14-49; known tableaux and one hidden alphabet",
+  "script": "attacks/163_folded_strip.py",
+  "est_min": 64,
+  "why": "Fact from the clue positions: EASTNORTHEAST ends at 34 and BERLINCLOCK starts at 64, and 34+64 = 98 = 97+1, so if the 97-letter strip is folded at its middle, letters 24-34 lie exactly on letters 74-64: eleven facing pairs with BOTH plain letters known. PALIMPSEST means one text lying over another, and K2 ends LAYER TWO. A folded strip is the simplest hand way to get a key that never repeats in the usual sense; attack 33 tried only the facing letter as key on A-Z and KRYPTOS, and no test has asked for a key that is merely the same on both layers."
  }
 ]
