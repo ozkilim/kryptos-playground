@@ -1,0 +1,20 @@
+{
+  "id": 168,
+  "title": "Clock dial of n marks geared against the 26-letter ring: fractional-step progressive key floor/round/ceil(phase + i*26m/n), one and two hands, known and hidden alphabets, plus reverse gearing",
+  "verdict": "dead-in-scope",
+  "k4_result": "0 fits on the 24 clue letters in all three parts. (1) Known alphabets: 418,146,360 clock settings (n = 5..120, m = 1..n-1, phase in steps of 1/2n which covers round, floor and ceil; one hand, and hour + minute hand at ratio 12 or 60 with independent phases for every n) collapse to 2,812,662 different key streams on the clue letters; joined against 666,993 alphabets (A-Z, KRYPTOS, every dictionary keyword alphabet and its two transposition-mixed forms) x Vigenere / Beaufort / variant x any added constant x any key word of period 1..8: 0 fits. (2) One hidden alphabet (any order of 26 letters, six idea-92 layouts, distinct places required, no key word): 0 of 2,812,662 streams fit. (3) Reverse gearing (letter -> cell of an n-ring -> turn m cells per letter + c0 -> letter; n = 5..120, 3x3 roundings on 100 alphabets, all 1/52 letter-side phases on A-Z and KRYPTOS): 0 fits. Nothing to decrypt, so no readability score exists.",
+  "controls": "20 shuffled K4s, identical run: 0 fits in every part for all 20. K4's 0 is the usual result; the test is exact, chance fits are not expected (at most 16-23 free comparisons mod 26 per setting).",
+  "planted": "4/4: n=24 m=5 with word SUN on a dictionary tableau (Vigenere) read back 97/97; n=60 two hands (ratio 12) Beaufort on KRYPTOS read back 97/97; n=31 m=4 on a random hidden alphabet found, every letter read agrees; reverse gearing n=40 m=7 on KRYPTOS found, true letter among the candidates at all 97 places. Unit test 5/5.",
+  "tested": 45025344471036,
+  "scope_limits": "One alphabet for plain, cipher and (as a number) key; key word on top only up to period 8 and only with known (dictionary) alphabets; hidden alphabet only without a key word. Two hands: only the sum of an hour hand and a hand 12 or 60 times faster on the same dial. Dials 5..120 marks; the hand speed is constant along the whole text (no restart per line or block, no skipped places). Reverse gearing only on A-Z, KRYPTOS and the first 100 theme/mixed alphabets, same alphabet on both sides, three roundings on the cell side. No transposition before or after. Clue positions taken as exact. 'tested' counts distinct key streams x alphabets x 3 types x 8 periods plus the hidden and gearing settings.",
+  "negative": {
+    "family": "progressive key with a fractional step (clock gearing)",
+    "hypothesis": "K4's key is the letter reached by a clock hand on a dial of n marks geared against the 26-letter ring, k_i = round/floor/ceil(phase + i*26m/n), optionally two hands added or a short key word on top.",
+    "scope": "n = 5..120, m = 1..n-1, every phase in 1/2n steps (round, floor, ceil), one hand and hour+minute hands (ratio 12, 60); 666,993 dictionary alphabets incl. A-Z and KRYPTOS x Vigenere/Beaufort/variant x key word period 1..8; one hidden alphabet in six layouts (no key word); reverse gearing through an n-cell ring on 100 alphabets.",
+    "outcome": "Dead: 0 fits on the 24 clue letters for K4 in every part (controls: 20 shuffled K4s also 0 everywhere; planted 4/4 found and read back).",
+    "confidence": "solid"
+  },
+  "follow_ups": [
+    "A hand that restarts at each line or word break (the ramp phase reset at unknown places): the 13 clue letters in a row would still pin the step, so scan (n, m) on the two clue blocks separately with independent phases and see whether one step fits both."
+  ]
+}
