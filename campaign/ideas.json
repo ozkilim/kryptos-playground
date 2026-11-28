@@ -1063,5 +1063,12 @@
   "script": "attacks/171_translation_key.py",
   "est_min": 38,
   "why": "Berlin 1989 is in the plaintext, Sanborn made the Cyrillic Projector in Russian, and Scheidt asked about using another language. A person can write the German version of the message under the English and use it as the key: no key word to remember, flat output, and K5 would still share coded words in the same places. It is decidable without a German language model, because the key under EASTNORTHEAST must then contain OSTNORDOST / NORDOST and the key under BERLINCLOCK must contain BERLIN, UHR, WELTZEITUHR or BERLINER a few places to either side. Earlier tests used translated clue words only as repeating key words, and idea 80 (German sentence keys) was never run. This is one of the batch's two key-plus-shift ideas."
+ },
+ {
+  "id": "174",
+  "title": "Fewest unrelated alphabets the clue letters allow (exact), and 366,644 drawings (stripes, frames, rings, spirals, checkers, bricks, triangles, folds, quadrants; 2-6 classes; widths 2-49 and the carved layout) that pick the alphabet of each cell, filled with dictionary keyword alphabets",
+  "script": "attacks/174_picture_chart.py",
+  "est_min": 38,
+  "why": "The auction lot held K4's 'coding charts' (plural) and Sanborn spoke of 'visual systems'. A chart with a handful of rows of arbitrary letters, the row chosen by where the cell sits in a drawing on graph paper (stripes, frames, a spiral, a shaded shape: 'between subtle shading and the absence of light'), is not a shift at all, so no tableau test has reached it. Idea 157 covers one alphabet per place in a line (periodic) and idea 164 uses drawings only to pick a shift key letter. The clue letters already demand at least three alphabets (T goes to V, R and S), so a model-free count is possible."
  }
 ]
