@@ -986,5 +986,40 @@
   "script": "attacks/168_clock_gearing.py",
   "est_min": 13,
   "why": "Sanborn: you had better delve into that particular clock; the World Clock has 24 facets and an hour ring of 24 turning against them. Put a dial of n marks (24 hours, 12 hours, 60 minutes) inside the 26-letter alphabet ring: each tick moves the pointer 26/n letters, so the key is a ramp with a fractional step, rounded. It is a progressive key that hiccups at regular places, which neither the integer progressive tests nor the sine wave of idea 161 cover, and a hand does it with two paper discs."
+ },
+ {
+  "id": "157",
+  "title": "Unrelated keyword strips, one per place of the line (period 2-26 and restart-after-W), offset 0 / one offset / one offset per block, strips from theme words, K1-K3 and Morse words, consecutive words, the World Clock facets and the dictionary",
+  "script": "attacks/157_unrelated_strips.py",
+  "est_min": 16,
+  "why": "Scheidt: a cipher like those given to agents or pilots, simple, run with the correct key word/s; the lot held coding CHARTS (plural). In a strip device every strip is its own mixed alphabet, not a shift of one alphabet, which no tableau test here covers. K4 clue letters allow unrelated alphabets at periods 8, 11, 12, 13, 16, 18-20, 22-24, 26 (8 = ABSCISSA). Also: W stands just before EASTNORTHEAST (21) and just after BERLINCLOCK (75), and if strips restart after each W the two R->P land on the same strip (place 6)."
+ },
+ {
+  "id": "164",
+  "title": "Key drawn as a picture on the worksheet: rings (Euclid), diamonds, square frames, edge distance, key word repeated outward (3-12), and mirror / point / four-fold symmetry round every cell, corner and edge mid-point; widths 4-49",
+  "script": "attacks/164_drawn_pattern_key.py",
+  "est_min": 16,
+  "why": "Sanborn spoke of his own visual systems and the site has a compass rose, a lodestone and a pool; a pair of compasses on graph paper draws rings round a point. Territory: the key depends only on where a cell lies in a drawn symmetric pattern (its distance from a centre, or its mirror image), not on a word running along the lines. Formula mining used row and column linearly; distance and mirror symmetry are not linear, and no idea has tested them. By hand: write the message in a grid, draw rings round one cell, give each ring one key letter."
+ },
+ {
+  "id": "165",
+  "title": "Message written as a pyramid (705 triangular layouts): one key letter per upright column or slanted line, and column letter plus a free letter per line; no-alphabet test, then exact on 220,318 keyword tableaux x 5 tableau layouts, Vigenere/Beaufort/variant",
+  "script": "attacks/165_pyramid_columns.py",
+  "est_min": 20,
+  "why": "Sanborn (Nov 2025): his 1986 trip to Egypt figures in the solution, and K3 is the opening of the tomb. Every worksheet tested so far has lines of equal length. In a pyramid (lines of 1, 3, 5, ... or 1, 2, 3, ... letters, centred) the letter under a given letter is a growing distance away, so a key word written across the base and carried up the columns gives a key that never repeats with a fixed period. 97 fits: 1+3+...+19 = 100 with three cells over, and 1+2+...+13 = 91 with a short last line. Easy by hand on graph paper."
+ },
+ {
+  "id": "166",
+  "title": "Phrase numbered in alphabetical order, numbers mod 26 as the shift key: 1.28M phrases of 27-97 letters from the sculpture texts and recited lists (12 numberings) on A-Z/KRYPTOS and 220,318 keyword tableaux; text-free tests for K4's own plaintext and for any phrase",
+  "script": "attacks/166_phrase_numbering_shift_key.py",
+  "est_min": 16,
+  "why": "Scheidt (2011, via Bean): K4 is like the ciphers given to agents or pilots in case of capture, simple, can be remembered, run years later with the correct key word/s. The standard agent trick for turning a remembered line into a long number key is to number its letters in alphabetical order (first A is 1, next A is 2, ...). Those numbers were used here only to order columns or mix alphabets, never as the shifts themselves. A phrase of 30-97 letters gives a key that is a permutation of 1..L, flat and non-repeating, which matches K4's flat counts."
+ },
+ {
+  "id": "172",
+  "title": "World Clock plates as a code book: carved letter picks a city on the facet (by its 1st-5th or last letter), the plain letter is read off that city or its neighbour; facet = a + b*i and a + b*row column; both roles",
+  "script": "attacks/172_clock_codebook.py",
+  "est_min": 5,
+  "why": "Sanborn: 'You'd better delve into that particular clock', and the theme is 'delivering a message'. All earlier clock ideas turned the clock into a shift key (city names, offsets, hands). Here the clock is a look-up table with no arithmetic ('who says it is even a math solution', 'just to be able to read'): walk round the 24 facets one per letter, and the carved letter picks one of the cities cut on that facet (by its initial); the plain letter is read off that city or its neighbour. It needs only the plates in data/weltzeituhr_1989.json and uses all 97 cipher letters, not just the clues."
  }
 ]
