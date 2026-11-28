@@ -1098,5 +1098,12 @@
   "script": "attacks/181_overlay_dictionary.py",
   "est_min": 6,
   "why": "PALIMPSEST: write the K1-K3 plaintext over the carved K1-K3 cipher rows and every carved column holds a small list of cipher/plain pairs. Sanborn: 'the answers to the first three passages contain clues to the fourth' and you need 'just to be able to read'. No earlier idea used the cipher panel and its plaintext TOGETHER as a dictionary (160 stepped inside one text; 85/106 counted through one text). By hand: find the K4 letter higher up in its column, read the solved letter written on that cell."
+ },
+ {
+  "id": "182",
+  "title": "Key restarts at every word: number(C) = +-number(P) + k[place in word] + d[word], k free, d free per word (covers d = 0 and d = step x word number, Ragbaby included), on A-Z, KRYPTOS and 220,318 dictionary keyword alphabets, 16 word splits of the clues",
+  "script": "attacks/182_key_restarts_each_word.py",
+  "est_min": 7,
+  "why": "Sanborn (Nov 2025): K5 'shares coded words with K4 in the same positions', and R->P happens exactly twice, both times with R as the THIRD letter of its word (NORTHEAST, BERLIN). A word-by-word code where the n-th letter of every word gets the n-th key letter (and each word moves the whole key on by its number or by a free amount) is what a person coding word by word would do; Ragbaby (shift = word number + place) is one special case and was only closed in its textbook form. This is one of the batch's two key-and-shift ideas."
  }
 ]
