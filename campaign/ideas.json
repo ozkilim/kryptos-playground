@@ -1014,5 +1014,12 @@
   "script": "attacks/166_phrase_numbering_shift_key.py",
   "est_min": 16,
   "why": "Scheidt (2011, via Bean): K4 is like the ciphers given to agents or pilots in case of capture, simple, can be remembered, run years later with the correct key word/s. The standard agent trick for turning a remembered line into a long number key is to number its letters in alphabetical order (first A is 1, next A is 2, ...). Those numbers were used here only to order columns or mix alphabets, never as the shifts themselves. A phrase of 30-97 letters gives a key that is a permutation of 1..L, flat and non-repeating, which matches K4's flat counts."
+ },
+ {
+  "id": "172",
+  "title": "World Clock plates as a code book: carved letter picks a city on the facet (by its 1st-5th or last letter), the plain letter is read off that city or its neighbour; facet = a + b*i and a + b*row column; both roles",
+  "script": "attacks/172_clock_codebook.py",
+  "est_min": 5,
+  "why": "Sanborn: 'You'd better delve into that particular clock', and the theme is 'delivering a message'. All earlier clock ideas turned the clock into a shift key (city names, offsets, hands). Here the clock is a look-up table with no arithmetic ('who says it is even a math solution', 'just to be able to read'): walk round the 24 facets one per letter, and the carved letter picks one of the cities cut on that facet (by its initial); the plain letter is read off that city or its neighbour. It needs only the plates in data/weltzeituhr_1989.json and uses all 97 cipher letters, not just the clues."
  }
 ]
