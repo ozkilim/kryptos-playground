@@ -1056,5 +1056,12 @@
   "script": "attacks/169_stretched_strip.py",
   "est_min": 46,
   "why": "Clue facts: plain N,O give Q,Q at 26-27 and plain S,T give S,S at 33-34, both times two NEIGHBOURING letters landing on one cipher letter. That is what happens when one alphabet strip is drawn at a different scale from the other (a projected or enlarged copy, Sanborn's own craft with projected text and screen layouts): several plain letters face one cipher letter and the reader settles it by reading, which fits Scheidt's masked English and Sanborn's you only need to be able to read. Every test so far assumed a one-to-one alphabet at each position; a many-to-one scale is new ground."
+ },
+ {
+  "id": "171",
+  "title": "Message keyed by its own translation: translated clue words (German, Russian, French, Latin, Arabic, Spanish, Italian) looked for inside the forced key letters under EASTNORTHEAST and BERLINCLOCK at any drift, on 666,993 known tableaux; plus placement-pair consistency on one hidden alphabet",
+  "script": "attacks/171_translation_key.py",
+  "est_min": 38,
+  "why": "Berlin 1989 is in the plaintext, Sanborn made the Cyrillic Projector in Russian, and Scheidt asked about using another language. A person can write the German version of the message under the English and use it as the key: no key word to remember, flat output, and K5 would still share coded words in the same places. It is decidable without a German language model, because the key under EASTNORTHEAST must then contain OSTNORDOST / NORDOST and the key under BERLINCLOCK must contain BERLIN, UHR, WELTZEITUHR or BERLINER a few places to either side. Earlier tests used translated clue words only as repeating key words, and idea 80 (German sentence keys) was never run. This is one of the batch's two key-plus-shift ideas."
  }
 ]
