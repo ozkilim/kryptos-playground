@@ -28,6 +28,9 @@ Nobody is watching; do not ask questions. You have about {{HOURS}} hours of wall
 * Run the full version through the CPU queue so the swarm does not overload the machine:
   `{{SWARM}} slot -- python3 attacks/{{ID}}_<name>.py > /tmp/idea_{{ID}}.log 2>&1`
   Design the full run to finish within about 30 minutes; cut the scope and say so rather than run for hours.
+* **At most 8 processes.** Other attacks run beside yours on the same cores. Use `kryptos.round11.pmap`, or
+  `Pool(kryptos.round11.PROCS)` if you need your own pool. Never `Pool()` with no size and never `os.cpu_count()`:
+  on this machine that starts 80 processes and slows every attack down.
 * Write `tests/test_idea_{{ID}}.py`: a fast planted test (under 10 seconds) in the style of `tests/test_round11.py`,
   ending with `if __name__ == "__main__": _runner.run(globals())`.
 

@@ -214,9 +214,20 @@ def _residues(d, q):
     return len(d) - len(seen)
 
 
+def _procs():
+    """How many processes one attack may use: the cores this process is allowed (not every core of the machine),
+    at most $KRYPTOS_PROCS (default 8). Several attacks run side by side in the swarm; Pool() with no size would
+    start one process per core of the whole machine for each of them."""
+    allowed = len(os.sched_getaffinity(0)) if hasattr(os, "sched_getaffinity") else (os.cpu_count() or 1)
+    return max(1, min(allowed, int(os.environ.get("KRYPTOS_PROCS", 8))))
+
+
+PROCS = _procs()
+
+
 def pmap(work, items, init, initargs, chunk=1500, procs=None):
-    """Run work(chunk) over chunks of items in a pool; yields each chunk's result."""
+    """Run work(chunk) over chunks of items in a pool of PROCS processes; yields each chunk's result."""
     chunks = [items[i:i + chunk] for i in range(0, len(items), chunk)]
-    with Pool(procs, initializer=init, initargs=initargs) as pool:
+    with Pool(procs or PROCS, initializer=init, initargs=initargs) as pool:
         for r in pool.imap_unordered(work, chunks):
             yield r
