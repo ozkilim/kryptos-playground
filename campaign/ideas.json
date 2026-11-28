@@ -1070,5 +1070,12 @@
   "script": "attacks/174_picture_chart.py",
   "est_min": 38,
   "why": "The auction lot held K4's 'coding charts' (plural) and Sanborn spoke of 'visual systems'. A chart with a handful of rows of arbitrary letters, the row chosen by where the cell sits in a drawing on graph paper (stripes, frames, a spiral, a shaded shape: 'between subtle shading and the absence of light'), is not a shift at all, so no tableau test has reached it. Idea 157 covers one alphabet per place in a line (periodic) and idea 164 uses drawings only to pick a shift key letter. The clue letters already demand at least three alphabets (T goes to V, R and S), so a model-free count is possible."
+ },
+ {
+  "id": "178",
+  "title": "The cipher panel as a 26-row chart: plain letter = carved row label, place in the message = column (and the reverse: plain letter = header column, place = row), exact on the 24 clue letters, best settings read in full",
+  "script": "attacks/178_panel_as_chart.py",
+  "est_min": 7,
+  "why": "On the copper the tableau's row letters A-Z stand at the same heights as cipher-panel rows 1-26, so the K1-K3 ciphertext is a ready 26-row chart that is not a shifted alphabet (Sanborn: 'matrix codes' plus his own 'visual systems'; 'instructions in the earlier text refer to later text'). Earlier ideas searched the panel for a letter and stepped from it (160) or slid an overlay; none used the plain letter as a ROW label with the column given by place. By hand: go to the row named by the plain letter, count along to the column, copy the letter."
  }
 ]
