@@ -1133,5 +1133,12 @@
   "script": "attacks/184_shifting_rows.py",
   "est_min": 6,
   "why": "Scheidt taught Sanborn 'shifting matrices' and Sanborn used 'matrix codes Ed gave me'. In the old Phillips hand cipher one letter grid is used as a plain one-letter code (write the letter one step diagonally down-right), and after every block of letters one ROW of the grid is moved down a place; no earlier idea moved the rows of a single grid (ideas 103/139/162/176 used fixed grids, pairs or coordinates). One sheet of graph paper and scissors."
+ },
+ {
+  "id": "183",
+  "title": "Route feedback: the key letter for each place is the cipher (or plain) letter at its partner cell under K3's grid rotation, a column route or a decimation; 50,216 routes on A-Z, KRYPTOS and 220,317 keyword alphabets, plus one hidden alphabet",
+  "script": "attacks/183_route_feedback.py",
+  "est_min": 13,
+  "why": "K2 ends 'LAYER TWO' and K3 is a double grid rotation: lay the rotated sheet over the unrotated one and combine the letter pairs on the tableau, 'two separate systems' in one move. Feedback so far was only straight (a fixed number of letters back or ahead); a partner cell given by a ROUTE (rotation, column reading, decimation of the 97 or 98 cells) was not tested with the cipher as the feed, and with all 97 cipher letters known every such route is decided by the 24 clues exactly. Second and last key-and-shift idea of the batch."
  }
 ]
