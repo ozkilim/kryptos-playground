@@ -1049,5 +1049,61 @@
   "script": "attacks/177_morse_edit.py",
   "est_min": 11,
   "why": "The site has carved Morse slabs, and the clue pairs look odd in Morse: K->K, S->S, R->P (twice) and O->Q are all 'insert one mark in the middle' or palindromes, and about 16 of 24 pairs are one code contained in the other. No earlier idea compared plain and cipher letters as Morse strings (Morse was only used as a key, an alphabet order or a switch). Simple by hand: tap the letter, add or drop a dot or dash, write the letter you get."
+ },
+ {
+  "id": "169",
+  "title": "Stretched alphabet strip C = round(a * x(P) + k[i]) with neighbours merging: 277 scales x 3 strip ends x 1,600 alphabet pairs x repeating / row / progressive keys, exact key-interval test",
+  "script": "attacks/169_stretched_strip.py",
+  "est_min": 46,
+  "why": "Clue facts: plain N,O give Q,Q at 26-27 and plain S,T give S,S at 33-34, both times two NEIGHBOURING letters landing on one cipher letter. That is what happens when one alphabet strip is drawn at a different scale from the other (a projected or enlarged copy, Sanborn's own craft with projected text and screen layouts): several plain letters face one cipher letter and the reader settles it by reading, which fits Scheidt's masked English and Sanborn's you only need to be able to read. Every test so far assumed a one-to-one alphabet at each position; a many-to-one scale is new ground."
+ },
+ {
+  "id": "171",
+  "title": "Message keyed by its own translation: translated clue words (German, Russian, French, Latin, Arabic, Spanish, Italian) looked for inside the forced key letters under EASTNORTHEAST and BERLINCLOCK at any drift, on 666,993 known tableaux; plus placement-pair consistency on one hidden alphabet",
+  "script": "attacks/171_translation_key.py",
+  "est_min": 38,
+  "why": "Berlin 1989 is in the plaintext, Sanborn made the Cyrillic Projector in Russian, and Scheidt asked about using another language. A person can write the German version of the message under the English and use it as the key: no key word to remember, flat output, and K5 would still share coded words in the same places. It is decidable without a German language model, because the key under EASTNORTHEAST must then contain OSTNORDOST / NORDOST and the key under BERLINCLOCK must contain BERLIN, UHR, WELTZEITUHR or BERLINER a few places to either side. Earlier tests used translated clue words only as repeating key words, and idea 80 (German sentence keys) was never run. This is one of the batch's two key-plus-shift ideas."
+ },
+ {
+  "id": "174",
+  "title": "Fewest unrelated alphabets the clue letters allow (exact), and 366,644 drawings (stripes, frames, rings, spirals, checkers, bricks, triangles, folds, quadrants; 2-6 classes; widths 2-49 and the carved layout) that pick the alphabet of each cell, filled with dictionary keyword alphabets",
+  "script": "attacks/174_picture_chart.py",
+  "est_min": 38,
+  "why": "The auction lot held K4's 'coding charts' (plural) and Sanborn spoke of 'visual systems'. A chart with a handful of rows of arbitrary letters, the row chosen by where the cell sits in a drawing on graph paper (stripes, frames, a spiral, a shaded shape: 'between subtle shading and the absence of light'), is not a shift at all, so no tableau test has reached it. Idea 157 covers one alphabet per place in a line (periodic) and idea 164 uses drawings only to pick a shift key letter. The clue letters already demand at least three alphabets (T goes to V, R and S), so a model-free count is possible."
+ },
+ {
+  "id": "178",
+  "title": "The cipher panel as a 26-row chart: plain letter = carved row label, place in the message = column (and the reverse: plain letter = header column, place = row), exact on the 24 clue letters, best settings read in full",
+  "script": "attacks/178_panel_as_chart.py",
+  "est_min": 7,
+  "why": "On the copper the tableau's row letters A-Z stand at the same heights as cipher-panel rows 1-26, so the K1-K3 ciphertext is a ready 26-row chart that is not a shifted alphabet (Sanborn: 'matrix codes' plus his own 'visual systems'; 'instructions in the earlier text refer to later text'). Earlier ideas searched the panel for a letter and stepped from it (160) or slid an overlay; none used the plain letter as a ROW label with the column given by place. By hand: go to the row named by the plain letter, count along to the column, copy the letter."
+ },
+ {
+  "id": "179",
+  "title": "Window smear: cipher letter = weighted total of up to 6 neighbouring plain letters with free coefficients (any offset), the reverse direction, 2-D worksheet windows, and the running total with a hidden numbering; 666,993 keyword alphabets",
+  "script": "attacks/179_window_smear.py",
+  "est_min": 11,
+  "why": "Scheidt 'masked the English language' and said it is 'not mathematical', 'simple, can be remembered': a running total over a short window (add the new letter, drop the one that left) flattens English completely and needs no key at all, or only a width. Earlier ideas used one fed letter plus a key (autokey) or linear rules on the KEY or the CIPHER (110, 121); a free-coefficient sum over several PLAIN letters was never solved. The letters are blended, not shifted, so letter-shift tests do not decide it."
+ },
+ {
+  "id": "180",
+  "title": "Hole mask: a visible property of a carved letter (closed loop, straight strokes only, mirror letter; of the K4 letter, the tableau cell behind it or the letter above it) picks one of two repeating-key keyword-tableau systems, key 1-10 counted over all letters or over the class's own letters",
+  "script": "attacks/180_hole_mask_two_systems.py",
+  "est_min": 10,
+  "why": "Sanborn said the lower half uses 'two separate systems' and that he added his own 'visual systems'; the letters are cut through copper, and letters with an enclosed island (A, B, D, O, P, Q, R) are visibly different stencil letters. A mask the reader can SEE on the cipher text tells him which system each letter used, with no key needed for the choice. Earlier two-system ideas switched by parity, by an outside sequence or by free choice (87); none let a visible property of the carved letter (or the cell behind it) pick the system."
+ },
+ {
+  "id": "181",
+  "title": "K1-K3 plaintext laid over its carved cipher rows as a column dictionary for K4: 2 directions x 7 row sets x 4 alignments x shifts -3..+3 x 11 pick rules (4,312 settings), clue letters and letters-found exact, beam decode of the multi-valued settings",
+  "script": "attacks/181_overlay_dictionary.py",
+  "est_min": 6,
+  "why": "PALIMPSEST: write the K1-K3 plaintext over the carved K1-K3 cipher rows and every carved column holds a small list of cipher/plain pairs. Sanborn: 'the answers to the first three passages contain clues to the fourth' and you need 'just to be able to read'. No earlier idea used the cipher panel and its plaintext TOGETHER as a dictionary (160 stepped inside one text; 85/106 counted through one text). By hand: find the K4 letter higher up in its column, read the solved letter written on that cell."
+ },
+ {
+  "id": "182",
+  "title": "Key restarts at every word: number(C) = +-number(P) + k[place in word] + d[word], k free, d free per word (covers d = 0 and d = step x word number, Ragbaby included), on A-Z, KRYPTOS and 220,318 dictionary keyword alphabets, 16 word splits of the clues",
+  "script": "attacks/182_key_restarts_each_word.py",
+  "est_min": 7,
+  "why": "Sanborn (Nov 2025): K5 'shares coded words with K4 in the same positions', and R->P happens exactly twice, both times with R as the THIRD letter of its word (NORTHEAST, BERLIN). A word-by-word code where the n-th letter of every word gets the n-th key letter (and each word moves the whole key on by its number or by a free amount) is what a person coding word by word would do; Ragbaby (shift = word number + place) is one special case and was only closed in its textbook form. This is one of the batch's two key-and-shift ideas."
  }
 ]

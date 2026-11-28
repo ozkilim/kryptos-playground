@@ -87,7 +87,7 @@ Scheidt statements first used in round 10 (sources in `research_notes/sanborn_sc
   * the earth's magnetic field, a buried location, coordinates near CIA HQ, and WW = William Webster (K2);
   * Carter opening Tutankhamun's tomb (K3).
 * **The site:** a lodestone, a compass rose pointing roughly east-northeast, Morse code slabs, a reflecting pool, petrified wood.
-* **Sanborn's other works:** the **Cyrillic Projector** (solved 2003) used a keyed Vigenère (mixed alphabet ТЕНЬ = "shadow", key МЕДУЗА) with the **key restarting at each block**. Sanborn says K4 is "a very different animal" in theme.
+* **Sanborn's other works:** the **Cyrillic Projector** (solved 2003) used a keyed Vigenère (mixed alphabet ТЕНЬ = "shadow", key МЕДУЗА) with the **key restarting at each block**. *Correction 2026-11-27:* the key does not restart per block (it runs on and restarts once, where the second message begins), only the cipher alphabet is keyed, and his pulped-document fragments reuse the K1/K2 system with keys DECEIT and SHADOW; see `research_notes/NEW_SOURCES_2026-11-27.md`. Sanborn says K4 is "a very different animal" in theme.
 
 ## 7. Statistical oddities (ours / Bean / Stehle)
 

@@ -1,5 +1,6 @@
 # The handshake between Kryptos K4 and the swarmlab harness (github.com/ozkilim/swarmlab).
-# Run from this directory:  swarm up --setup classic --workers 3 --agent fable --slots 2
+# Run from this directory:  swarm up --setup panel --workers 3 --agent fable --slots 2
+# (panel = the four ideators below + a critic; --setup classic still runs the single ideator.)
 [problem]
 name = "kryptos-k4"
 description = "Find the method and plaintext of Kryptos K4 (97 letters; clues EASTNORTHEAST and BERLINCLOCK)."
@@ -7,6 +8,25 @@ description = "Find the method and plaintext of Kryptos K4 (97 letters; clues EA
 [prompts]
 worker = "swarm/WORKER_PROMPT.md"
 ideator = "swarm/IDEATOR_PROMPT.md"
+critic = "swarm/CRITIC_PROMPT.md"
+
+# The panel of idea generators (swarmlab's `panel` setup). Each has its own brief and its own reading list, and adds
+# `batch` ideas per round, so the queue is always the same mix. Add `agent = "opus"` to one to give it another model.
+[ideators.sculptor]                    # starts from the object and the site; has not read what was tried
+prompt = "swarm/ideators/sculptor.md"
+batch = 3
+
+[ideators.officer]                     # Scheidt's point of view: two- and three-step paper systems, nulls, masking
+prompt = "swarm/ideators/officer.md"
+batch = 3
+
+[ideators.statistician]                # no method guesses: tests of whole classes of method (see campaign/CLASSES.md)
+prompt = "swarm/ideators/statistician.md"
+batch = 3
+
+[ideators.outsider]                    # reads one page and nothing else
+prompt = "swarm/ideators/outsider.md"
+batch = 3
 
 [ideas]
 seed = "swarm/seed_ideas.json"
@@ -15,7 +35,8 @@ id_globs = ["attacks/[0-9]*_*.py"]     # never reuse an attack script's number
 [result]
 card = "campaign/swarm/{id}.json"
 required = ["id", "title", "verdict", "k4_result", "controls", "planted", "tested", "scope_limits", "negative"]
-verdicts = ["dead", "dead-in-scope", "no-signal", "signal", "duplicate", "untestable"]
+verdicts = ["dead", "dead-in-scope", "no-signal", "signal", "duplicate", "untestable",
+            "class-closed", "class-open", "class-undecided"]       # the last three: a test of a whole class of methods
 alert = ["signal"]
 no_code = ["duplicate", "untestable"]
 needs = ["attacks/{id}_*.py"]

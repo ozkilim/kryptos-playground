@@ -47,6 +47,40 @@ could not do by hand: test the idea as stated, faithfully, with its natural vari
 * If the idea needs information that is not in the repository (a photograph, a measurement you do not have), write
   the card as `untestable` and say exactly what data would make it testable.
 
+## Structural ideas: a test of a whole class of methods
+
+Some ideas do not name one method. They ask whether ANY method of a class could have produced K4 (for example
+"every route on the carved rows followed by any single-alphabet substitution"). First read `campaign/CLASSES.md`:
+if your class is inside one already closed, write the card as `duplicate`.
+
+* **Define the class exactly** before coding: which methods are in it, which are not. If the idea's class is too
+  large to decide, cut it down to the largest part you can decide and say so; do not sample a huge class and call it
+  closed.
+* **Decide it for all members at once**: a solver, a consistency or counting argument on the 24 known letters, or
+  a statistic whose behaviour on true members you have measured. Do not loop over members one by one unless the
+  loop is complete.
+* **Planted members are the proof that the test works**: build at least three messages with different members of
+  the class (English text, the clue words at their places) and show the test accepts every one. A test that
+  rejects a true member closes nothing.
+* **Controls**: for an exact test, say how many of 20 shuffled K4s the class can produce (if it can produce
+  everything, the result is `class-undecided`, not open). For a statistical test, give the false positive rate.
+* Use the verdicts `class-closed` (no member can produce K4), `class-open` (members survive: say how many and
+  show one) or `class-undecided` (the known letters cannot settle it), and add to the card:
+
+```json
+  "class": {
+    "name": "short name of the class",
+    "definition": "exactly which methods are in the class, in two or three sentences",
+    "proof": "exact | statistical",
+    "planted": "3/3 planted members accepted",
+    "false_positive": "statistical only: how often a true member would be rejected",
+    "survivors": "class-open only: how many members survive, and one example",
+    "stops": "what the swarm can stop proposing or testing because of this result"
+  }
+```
+
+The `negative` entry is still required (family = the class name; outcome starts with Closed / Open / Undecided).
+
 ## Files you may change
 
 Only these. Anything else you change is thrown away:
@@ -66,7 +100,7 @@ Write `campaign/swarm/{{ID}}.json`:
 {
   "id": {{ID}},
   "title": "short title of what was actually tested",
-  "verdict": "dead | dead-in-scope | no-signal | signal | duplicate | untestable",
+  "verdict": "dead | dead-in-scope | no-signal | signal | duplicate | untestable (or class-closed | class-open | class-undecided, see above)",
   "k4_result": "what K4 gave, with numbers",
   "controls": "what the shuffled K4s gave, with numbers",
   "planted": "planted answers recovered, e.g. 3/3",

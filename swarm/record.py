@@ -1,5 +1,5 @@
 """After swarmlab merges idea N into main and its test passes: file its negative, list it in
-campaign/ideas.json, rebuild the negatives index and campaign/SWARM.md.  python swarm/record.py N"""
+campaign/ideas.json, rebuild the negatives index, campaign/SWARM.md and the class registry (campaign/CLASSES.md).  python swarm/record.py N"""
 import json
 import os
 import subprocess
@@ -25,6 +25,38 @@ def write_board():
         lines.append("| %s | %s | %s | %s | %s | %s |" % (c["id"], cell(c["title"]), c["verdict"], cell(c["k4_result"]),
                                                        cell(c["controls"]), cell(c["planted"])))
     (ROOT / "campaign" / "SWARM.md").write_text("\n".join(lines) + "\n")
+    write_classes(cards)
+
+
+def classes(cards):
+    """The class registry: one entry per structural test, from the cards that carry a "class" entry."""
+    return [{"idea": c["id"], "status": c["verdict"][6:], "name": c["class"]["name"], "definition": c["class"]["definition"],
+             "proof": c["class"]["proof"], "planted": c["class"]["planted"], "survivors": c["class"].get("survivors", ""),
+             "stops": c["class"]["stops"]} for c in cards if c.get("class") and c["verdict"].startswith("class-")]
+
+
+def classes_text(reg):
+    cell = lambda s: " ".join(str(s).split())  # noqa: E731
+    lines = ["# Classes of method: what is proven", "",
+             "One entry per structural test (a test of every method in a class at once, not of one method). Built by",
+             "`swarm/record.py` from the result cards; do not edit. Details in `campaign/swarm/<idea>.md`.", "",
+             "**Closed** = no method in the class can produce K4 with the known letters in place: do not propose or test",
+             "members of it. **Open** = members survive. **Undecided** = the known letters cannot settle it.", ""]
+    for status, head in (("closed", "Closed"), ("open", "Open"), ("undecided", "Undecided")):
+        lines += ["## %s" % head, ""]
+        rows = [r for r in reg if r["status"] == status]
+        for r in rows:
+            lines.append("- **%s** (idea %s, %s, planted %s). %s%s *So:* %s" % (
+                cell(r["name"]), r["idea"], r["proof"], cell(r["planted"]), cell(r["definition"]),
+                " *Survivors:* %s." % cell(r["survivors"]) if r["survivors"] else "", cell(r["stops"])))
+        lines += ["- (none yet)" if not rows else "", ""] if not rows else [""]
+    return "\n".join(lines).rstrip() + "\n"
+
+
+def write_classes(cards):
+    reg = classes(cards)
+    (ROOT / "campaign" / "classes.json").write_text(json.dumps(reg, indent=1, ensure_ascii=False) + "\n")
+    (ROOT / "campaign" / "CLASSES.md").write_text(classes_text(reg))
 
 
 def main(i):

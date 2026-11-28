@@ -44,6 +44,45 @@ def test_seed_ideas_and_prompts_are_complete():
     assert "swarm/swarm.py" not in w + i
 
 
+def test_panel_and_critic_prompts():
+    m = read_manifest()
+    if m is None:
+        return
+    assert (ROOT / m["prompts"]["critic"]).exists()
+    c = (ROOT / m["prompts"]["critic"]).read_text()
+    assert all("{{%s}}" % k in c for k in ("N", "PROPOSED", "DONE", "SWARM")) and "CLASSES.md" in c
+    panel = m.get("ideators") or {k.split(".", 1)[1]: v for k, v in m.items() if k.startswith("ideators.")}
+    assert set(panel) == {"sculptor", "officer", "statistician", "outsider"}
+    for name, cfg in panel.items():
+        text = (ROOT / cfg["prompt"]).read_text()
+        assert all("{{%s}}" % k in text for k in ("N", "QUEUE", "SWARM")), name
+        assert "idea generator" in text and "propose --title" in text, name
+    assert {"class-closed", "class-open", "class-undecided"} <= set(m["result"]["verdicts"])
+
+
+def test_judge_on_structural_cards_and_the_class_registry():
+    sys.path.insert(0, str(ROOT / "swarm"))
+    import check_card
+    import record
+    neg = {"family": "f", "hypothesis": "h", "scope": "s", "outcome": "Closed: o", "confidence": "solid"}
+    cls = {"name": "routes then one alphabet", "proof": "exact", "planted": "3/3 planted members accepted",
+           "definition": "Every reading order from the 14 route families on the carved rows, followed by any single-alphabet substitution.",
+           "stops": "no more single route + simple substitution ideas"}
+    card = {"id": 200, "title": "t", "verdict": "class-closed", "negative": neg, "class": cls}
+    assert check_card.problems(card) == []
+    assert check_card.problems(dict(card, **{"class": dict(cls, planted="2/3")}))          # a missed planted member
+    assert check_card.problems(dict(card, **{"class": dict(cls, definition="all ciphers")}))
+    assert check_card.problems(dict(card, **{"class": dict(cls, proof="statistical")}))     # no false positive rate
+    assert check_card.problems(dict(card, **{"class": {}}))
+    assert check_card.problems(dict(card, verdict="class-open"))                            # no survivors given
+    assert check_card.problems(dict(card, verdict="class-open", **{"class": dict(cls, survivors="12, e.g. route 3")})) == []
+    assert check_card.problems(dict(card, verdict="dead"))                                  # class entry, method verdict
+    reg = record.classes([card, {"id": 1, "verdict": "dead"}, dict(card, id=201, verdict="class-undecided")])
+    assert [(r["idea"], r["status"]) for r in reg] == [(200, "closed"), (201, "undecided")]
+    text = record.classes_text(reg)
+    assert "## Closed" in text and "routes then one alphabet" in text and text.count("(none yet)") == 1
+
+
 def test_judge_wants_a_complete_negative():
     card = {"id": 90, "title": "t", "verdict": "dead", "k4_result": "0", "controls": "0", "planted": "3/3", "tested": 1,
             "scope_limits": "", "negative": {"family": "f", "hypothesis": "h", "scope": "s", "outcome": "o", "confidence": "solid"}}
