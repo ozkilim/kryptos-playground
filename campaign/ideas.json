@@ -986,5 +986,12 @@
   "script": "attacks/168_clock_gearing.py",
   "est_min": 13,
   "why": "Sanborn: you had better delve into that particular clock; the World Clock has 24 facets and an hour ring of 24 turning against them. Put a dial of n marks (24 hours, 12 hours, 60 minutes) inside the 26-letter alphabet ring: each tick moves the pointer 26/n letters, so the key is a ramp with a fractional step, rounded. It is a progressive key that hiccups at regular places, which neither the integer progressive tests nor the sine wave of idea 161 cover, and a hand does it with two paper discs."
+ },
+ {
+  "id": "157",
+  "title": "Unrelated keyword strips, one per place of the line (period 2-26 and restart-after-W), offset 0 / one offset / one offset per block, strips from theme words, K1-K3 and Morse words, consecutive words, the World Clock facets and the dictionary",
+  "script": "attacks/157_unrelated_strips.py",
+  "est_min": 16,
+  "why": "Scheidt: a cipher like those given to agents or pilots, simple, run with the correct key word/s; the lot held coding CHARTS (plural). In a strip device every strip is its own mixed alphabet, not a shift of one alphabet, which no tableau test here covers. K4 clue letters allow unrelated alphabets at periods 8, 11, 12, 13, 16, 18-20, 22-24, 26 (8 = ABSCISSA). Also: W stands just before EASTNORTHEAST (21) and just after BERLINCLOCK (75), and if strips restart after each W the two R->P land on the same strip (place 6)."
  }
 ]
