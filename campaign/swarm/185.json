@@ -1,0 +1,29 @@
+{
+  "id": 185,
+  "title": "Flip the stencil: two hidden letter charts, the see-through one flipped or turned per letter (rectangles with 4 positions, 6x6 with 8): exact any-chart test, plus keyword charts read by Viterbi",
+  "verdict": "class-closed",
+  "k4_result": "Part A (both charts hidden, any filling): on every rectangle (1x26, 2x13, 2x14, 2x15, 3x9, 3x10, 4x7, 5x6) and on 6x6 with its 4 flips, K4 cannot be made with ANY sequence of positions: the clue pairs tie E,O,N,I to the five cipher letters F,G,Y,Q,T, which would have to share one orbit of at most 4 cells. On 6x6 with all 8 positions: 0 flip lists of period 1-7 fit and 0 with one position per clue word (3 word splits; N and O both give Q). Period 8 fits (2000+ lists, search capped) and a free position per letter fits: capacity only. Part B (8 keyword alphabets x 3 fillings, every ordered pair of charts, 8 grids, free position): best clue fit 10/24, no chart pair at 24/24; best Viterbi reading -4.346 (6x6), not English, no clue words.",
+  "controls": "Part A, 50 shuffled K4s: rectangles and 6x6-with-4-flips, free position: 4-5/50 fit (K4 0); 6x6 with 8 positions: period 1-5 0/50, period 6 12/50, period 7 15/50, period 8 14/50, free 42/50, per word 0/50. Part B, 20 shuffled K4s: best clue fit up to 14/24 (K4 10), none at 24/24; on every grid 3 to 14 of 20 controls read at least as well as K4 (6x6: 6/20).",
+  "planted": "Part A 8/8 true members accepted (period 3 on 2x13, 4x7, 5x6, 6x6; period 8 on 6x6; per word on 3x9; free on 6x6 and 2x14) with explicit charts rebuilt and checked; Part B 3/3 keyword-chart plants found at 24/24 with 72-80 of 97 letters read right",
+  "tested": 102896,
+  "scope_limits": "Each chart holds every letter exactly once (no repeated letters in the spare cells). Only the listed grids: no 5x5 with a merged letter, no squares larger than 6x6, no sheet that slides as well as flips. 6x6 with 8 positions is NOT decided for a repeating list of 8 or more positions or for a free position per letter (some shuffled K4s fit too: capacity result). Per-word lists were tested only on the clue words. Part B covers 8 keyword alphabets (A-Z, KRYPTOS, PALIMPSEST, ABSCISSA, BERLINCLOCK, SHADOW, SANBORN, SCHEIDT) written by rows, columns or boustrophedon; with 4-8 candidates per letter the Viterbi reading is weak evidence (it beats the true text's own score on plants), the clue-fit count is the real filter there.",
+  "class": {
+    "name": "flipped see-through chart over a second chart",
+    "definition": "Two charts, each holding the 26 letters once in a grid; cipher letter = the letter of the bottom chart under the plain letter of the top sheet, the top sheet being laid as-is, flipped left-right, flipped top-bottom or turned half round (a square also flipped on a diagonal or quarter-turned). Members decided: (a) any grid whose positions are the 4 rectangle flips (1x26, 2x13, 2x14, 2x15, 3x9, 3x10, 4x7, 5x6, 6x6), both charts arbitrary, ANY sequence of positions; (b) 6x6 with all 8 positions, both charts arbitrary, positions following a repeating list of length 1-7 or constant within each clue word.",
+    "proof": "exact",
+    "planted": "8/8 planted members accepted",
+    "survivors": "none in the closed part; outside it, 6x6 with 8 positions fits at period 8 (2000+ lists) and with a free position, as do 14/50 and 42/50 shuffled K4s",
+    "stops": "Stop proposing flip/mirror/half-turn overlays of two letter charts on rectangles (any chart fillings, any flip schedule): impossible. A square with quarter turns needs a list of 8+ positions or a free choice, where the clue letters cannot decide; only a concrete rule for the positions plus concrete charts would be testable."
+  },
+  "negative": {
+    "family": "flipped see-through chart over a second chart",
+    "hypothesis": "K4 was made with two letter charts, one see-through and flipped or turned before each letter, the plain letter on top showing the cipher letter beneath.",
+    "scope": "Both charts arbitrary (26 letters once each): rectangles 1x26 to 5x6 and 6x6 with the 4 flips, any sequence of positions; 6x6 with 8 positions, repeating list of 1-8 positions, one position per clue word, or free. Plus keyword charts (8 alphabets x 3 fillings, all ordered pairs, 8 grids) with free position, clue fit and quadgram Viterbi.",
+    "outcome": "Closed: no rectangle can make K4 with any flip sequence (E,O,N,I share five cipher letters F,G,Y,Q,T, an orbit has 4 cells); 6x6 with quarter turns has 0 fits at period 1-7 and per clue word; period 8 and free position on 6x6 are undecided (capacity: 14/50 and 42/50 shuffled K4s fit). Keyword charts: best 10/24, none at 24/24 (controls up to 14/24; 6/20 read at least as well). Planted 8/8 accepted, 3/3 keyword plants found.",
+    "confidence": "solid"
+  },
+  "follow_ups": [
+    "The same orbit argument kills any two-chart system where one plain letter can reach at most 4 cipher letters through a fixed set of chart moves: check a proposed move set first by asking whether E,O,N,I and F,G,Y,Q,T can share one orbit.",
+    "6x6 with quarter turns only becomes testable with a concrete rule for the positions (for example the position taken from the clock hour or from a key word of 8+ letters) and concrete chart fillings."
+  ]
+}
