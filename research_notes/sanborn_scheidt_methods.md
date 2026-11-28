@@ -33,6 +33,10 @@ K4 facts used below: 97 letters. Known plaintext EASTNORTHEAST at positions 22-3
 
 ## 1. Sanborn's other cipher works
 
+> **Correction 2026-11-27.** Parts of 1a and 1b below are superseded by `research_notes/sanborn_other_works.md`: the Cyrillic
+> Projector key does NOT restart at each block, only its cipher alphabet is keyed, and Antipodes has one variant
+> letter (E for R, giving UNDERGROUND). See `research_notes/NEW_SOURCES_2026-11-27.md`.
+
 ### 1a. Cyrillic Projector (early 1990s; UNC Charlotte, bought 1997). Solved 2003.
 
 - **Solvers / dates:** Frank Corr found the method in early July 2003 but did not announce it (the output

@@ -46,3 +46,6 @@ WALL
 BERLINWALL
 CHECKPOINT
 CHARLIE
+# Keys of Sanborn's other ciphers (research_notes/sanborn_other_works.md)
+DECEIT
+MEDUSA
