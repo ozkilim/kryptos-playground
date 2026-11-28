@@ -1,0 +1,27 @@
+{
+  "id": 184,
+  "title": "One hidden letter grid, fixed king-move step, rows or columns re-stacked every 1-8 letters (Phillips style): exact any-grid test",
+  "verdict": "class-closed",
+  "k4_result": "0 of 558,747 settings fit ANY grid (0 undecided), on 15 shapes (2x13, 3x9, 4x7, 5x6, 5x5, 2x14, 2x15, 3x10 and transposes), 8 king-move steps, block lengths 1-8, every block start, schedules Phillips / sink / bubble / walk / rotate / every two-row swap from every starting square (columns = rows of the transposed shape). Hand reason, which needs no solver and no schedule: a king move with wrap never lands on its own cell, however the rows and columns are stacked, so no letter can stand for itself; in K4 letter 33 is S for S (EAST) and letter 74 is K for K (CLOCK). Keyword grids run directly (16 words incl. KRYPTOS, PALIMPSEST, ABSCISSA, by rows and by columns, 8 shapes, 7,840,512 settings): best 8 of 24 clue letters (7x4 KRYPTOS by rows, Phillips), decryption unreadable (word coverage 0.04).",
+  "controls": "50 shuffled K4s through the same solver: 0 of 50 have any surviving setting (0 undecided). 33 of the 50 have a clue letter standing for itself; the other 17 die on the row/column constraints alone, so the test is sharp even without the hand argument. Keyword grids on 10 shuffled K4s: best 7-9 of 24 clue letters (K4: 8, inside the range).",
+  "planted": "6/6 planted members accepted (English text with both clue words in place, random grid; 2x13 swap, 13x2 Phillips, 3x9 sink, 9x3 bubble, 4x7 walk, 5x5 Phillips): true setting passes the any-grid test and reads back 97/97. In the full scan the planted messages keep 24 to 444,075 of 558,747 settings (2x13 is one alphabet whatever the schedule, so it fits many). Unit test 3/3.",
+  "tested": 118094212,
+  "scope_limits": "Closed only for a grid in which every letter appears once and the step is the same nonzero king move for the whole message. Not covered: a grid with a letter written twice (spare cells holding repeats), a step that changes along the message, a step of zero in some blocks, two or more grids (Phillips with digraphs, four-square etc.), any transposition before or after, or a null/skipped letter that moves the clue positions. Clue positions taken as exact. The solver run covers blocks of 1-8 letters and the six named schedules (walk phases capped at 240); the hand argument covers every schedule and block length.",
+  "class": {
+    "name": "single grid, fixed king-move step, rows/columns re-stacked",
+    "definition": "One letter grid (any arrangement of the letters on its cells, spare cells blank), used as a one-letter code: the cipher letter is the letter one fixed king move (with wrap) from the plain letter. Between letters the rows of the grid, or its columns, may be re-stacked in any way at all. Proven by hand for every such method (any grid shape with at least 2 rows and 2 columns, any schedule); checked by an exact solver for 15 shapes of 25-30 cells, 8 steps, blocks of 1-8 letters, every block start, and the schedules Phillips, sink, bubble, walk, rotate and every two-row swap from every starting square.",
+    "proof": "exact",
+    "planted": "6/6 planted members accepted",
+    "stops": "Any Phillips-type idea: one grid read as a one-letter code by a fixed neighbour step (down-right, right, down, any king move, with wrap), whatever is done to the order of its rows and columns during the message. More generally any one-letter code in which a letter can never stand for itself (like Enigma) is out, because K4 has S=S at letter 33 and K=K at letter 74."
+  },
+  "negative": {
+    "family": "single grid, fixed king-move step, rows/columns re-stacked",
+    "hypothesis": "K4 was made Phillips-style: one hidden letter grid, each letter replaced by its neighbour one fixed king move away, with the grid's rows (or columns) re-stacked after every few letters.",
+    "scope": "Exact any-grid placing test on 15 shapes of 25-30 cells, 8 steps, blocks of 1-8 letters, every block start, Phillips / sink / bubble / walk / rotate / every two-row swap schedules from every phase, rows and columns (558,747 settings); 16 keyword grids by rows and columns run directly (7.8M settings); plus a hand proof for every grid shape and every re-stacking schedule.",
+    "outcome": "Closed: 0 of 558,747 settings fit any grid; a fixed king move with wrap never returns a letter to itself, and K4 has S=S (letter 33) and K=K (letter 74) (controls: 0 of 50 shuffled K4s have a surviving setting, 17 of them without any self-standing letter; planted 6/6 accepted and read back).",
+    "confidence": "solid"
+  },
+  "follow_ups": [
+    "A grid with spare cells holding REPEATS of letters (5x6 with four doubled letters): a letter next to its own copy can stand for itself, so S and K doubled and adjacent would escape this proof. The same placing solver decides it if each letter may take one or two cells."
+  ]
+}
