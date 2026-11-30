@@ -26,3 +26,11 @@ swarm down
 The state (queue, worktrees, logs) lives in `.swarm/`, the same place and format the old `swarm/swarm.py` used,
 so an existing queue carries over. Results are committed to `main`; nothing is ever pushed, and the paid K4 check
 is never run. See the swarmlab README for setups, options and the usage-limit handling.
+
+## Local models (tried November 2026: not strong enough)
+
+The whole swarm was run once on a local open model (Inkling 2 Mini on one GPU; ideators and critic through
+swarmlab's `local` agent, workers through OpenCode). Ideators and the critic ran, but the ideas were weak repeats,
+the critic rejected everything, and no worker wrote an attack or a result card in 110 minutes. Nothing from that
+run was merged. Details are in the swarmlab README ("Local models"). Every result in this repository so far comes
+from Claude-backed workers.
